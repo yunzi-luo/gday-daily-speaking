@@ -1,0 +1,316 @@
+{
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "category": "工作",
+  "title": "带新入职同事熟悉办公室和第一天安排",
+  "titleEn": "Showing a new starter around on their first day",
+  "scene": [
+    "周一早上，公司来了一位新同事 Ollie（新的 BA，本地年轻人），经理 Fiona 安排你做他的 buddy（入职伙伴）。8:45 你去一楼前台接他，带他熟悉办公室。Ollie 很紧张，说话又快又爱用口语，比如 chockers、what's the go、fried、a bit of a goose。",
+    "你的目标：① 听懂他的快语速和俚语，没听清就礼貌追问；② 用简单清楚的英语介绍共享工位、储物柜、厨房规矩和今天的日程；③ 让他放松下来，告诉他有问题随时在 Teams 上找你。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "周一 8:45 前台接人；10:00 和经理入职谈话；11:00 团队站会；12:30 团队请吃午饭"
+    },
+    {
+      "k": "Where",
+      "v": "办公室在三楼，共享工位（hot desking）用 app 订座；IT 台在二楼；楼宇管理处在一楼"
+    },
+    {
+      "k": "To do",
+      "v": "周三前去一楼换正式门禁卡（临时卡周三失效）；入职两周内完成在线培训"
+    },
+    {
+      "k": "Dress",
+      "v": "平时商务休闲（smart casual），周五可穿牛仔裤，有客户来会提前通知"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "new starter",
+      "zh": "新入职员工",
+      "ex": "We've got a new starter on Monday, so can you show him around?"
+    },
+    {
+      "en": "buddy",
+      "zh": "入职伙伴（带新人的同事）",
+      "ex": "Fiona asked me to be Ollie's buddy for his first few weeks."
+    },
+    {
+      "en": "hot desking",
+      "zh": "共享工位（不固定座位）",
+      "ex": "We do hot desking, so just book a free desk on the app."
+    },
+    {
+      "en": "temp pass / swipe card",
+      "zh": "临时通行卡 / 门禁卡",
+      "ex": "The temp pass only gets you through the ground floor gates."
+    },
+    {
+      "en": "chase up",
+      "zh": "跟进、催办",
+      "ex": "You'll need to chase up a proper swipe card with building management."
+    },
+    {
+      "en": "chockers",
+      "zh": "挤爆了、满满的",
+      "ex": "The bus was chockers this morning, so I had to stand."
+    },
+    {
+      "en": "rock up",
+      "zh": "（随意地）到、来",
+      "ex": "If you rock up after nine-thirty, most desks are gone."
+    },
+    {
+      "en": "what's the go (with …)",
+      "zh": "……是什么情况、怎么安排",
+      "ex": "What's the go with lunch today?"
+    },
+    {
+      "en": "have a (quick) squiz",
+      "zh": "看一眼",
+      "ex": "I only had a quick squiz at the agenda on the bus."
+    },
+    {
+      "en": "shout (someone lunch)",
+      "zh": "请客",
+      "ex": "Don't bring your wallet, the team's shouting lunch."
+    },
+    {
+      "en": "fried",
+      "zh": "（脑子）累坏了、转不动了",
+      "ex": "After all that training, my brain's completely fried."
+    },
+    {
+      "en": "give someone a heads-up",
+      "zh": "提前告诉某人一声",
+      "ex": "If clients are coming in, I'll give you a heads-up."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Fiona said someone'd come and grab me from reception. Hope I'm not too early, I was a bit keen.",
+      "sound": "“someone'd” = someone would，'d 很轻几乎听不到；“grab me” 连读成 /ɡræbmi/，这里 grab 是“来接（人）”；“keen” 是“积极、迫不及待”。",
+      "zh": "Fiona 说会有人来前台接我。希望我没来太早，我有点太积极了。",
+      "reply": "Not at all, perfect timing. Welcome!"
+    },
+    {
+      "en": "Didn't sleep a wink, and the bus was chockers, so I ended up walkin' in from the city end.",
+      "sound": "开头省掉主语 I；“didn't sleep a wink” = 一点没睡着；“chockers” /ˈtʃɒkəz/ = 挤满了；“ended up” 连成 /endɪdʌp/；“walkin'” 吞掉 g。",
+      "zh": "一晚没睡着，公交又挤爆了，最后只好从市中心那头走过来。",
+      "reply": "Oh no, that's a rough start. Don't worry, you're here now."
+    },
+    {
+      "en": "I've gotta chase up a proper one with buildin' management before Wednesdee.",
+      "sound": "“I've gotta” 读成 /aɪv ˈɡɒtə/ = I have got to；“chase up” = 去跟进办理；“Wednesdee” 是澳洲口音 Wednesday 的常见读法，尾音 -day 读成 -dee。",
+      "zh": "我得在周三前去找楼宇管理处跟进办正式卡。",
+      "reply": "Sorry, who do you need to see? I can show you where it is."
+    },
+    {
+      "en": "So what's the go with the rest of the day? I only had a quick squiz on the bus.",
+      "sound": "“what's the go” 连读成 /wɒtsðəˈɡəʊ/ = 是什么安排；“squiz” /skwɪz/ = 看一眼，“had a quick squiz” 就是匆匆看了一下。",
+      "zh": "那今天剩下的安排是怎样的？我只在公交上扫了一眼。",
+      "reply": "IT first, then your chat with Fiona at ten, and stand-up at eleven."
+    },
+    {
+      "en": "Oh, legend, that's nice of 'em. I reckon I'll be pretty fried by then, to be honest.",
+      "sound": "“legend” 在这里是“太好了/你们真棒”的感谢语；“of 'em” = of them，读成 /əvəm/；“reckon” = 觉得、估计；“fried” = 累到脑子转不动。",
+      "zh": "哇，太好了，大家真好。说实话，我估计那时候我已经累瘫了。",
+      "reply": "Don't worry, the afternoon's easy. Just some online training."
+    },
+    {
+      "en": "I sort of panicked and wore a tie, and now I feel like a bit of a goose.",
+      "sound": "“sort of” 读成 /sɔːtə/；“a bit of a” 连成 /əbɪtəvə/；“goose” 在澳洲口语里是“傻瓜”，自嘲用，不算骂人。",
+      "zh": "我一紧张就打了领带，现在觉得自己有点傻。",
+      "reply": "Ha, you look fine! It's smart casual most days."
+    }
+  ],
+  "speech": {
+    "topic": "我在澳洲上班的第一天",
+    "paragraphs": [
+      "I still remember my first day at work in Australia. I was so nervous that I got to the office forty minutes early. I sat in a café downstairs and read my notes again and again. I was worried about two things: my English, and making a bad first impression.",
+      "When I went up to the office, my manager introduced me to a colleague who was my buddy for the first week. She showed me where to sit, how to book a desk, and where to put my lunch. She also told me small things that nobody writes down, like which milk in the fridge is shared, and that people say \"arvo\" for afternoon. Those small things helped me feel less like an outsider.",
+      "The hardest part was the team meeting. Everyone spoke very fast, and I only understood about half of it. After the meeting, I asked my buddy to explain a few words, and she was happy to help. That was when I learnt that asking questions is normal here. People would much rather you ask than guess.",
+      "Now I've been in Australia for a few years, and sometimes I'm the buddy for new starters. I try to remember how I felt on my first day. I speak a bit slower, I write down the important things, and I tell them, \"There are no silly questions.\" I think a friendly welcome makes a huge difference. It can turn a scary first day into a good start."
+    ],
+    "zh": "我还记得在澳洲上班的第一天：紧张到提前四十分钟到，担心英语和第一印象。经理给我安排了一位 buddy，她带我认识工位、订座、放午饭的地方，还告诉我很多没人写下来的小规矩，让我不那么像外人。最难的是团队会议，大家语速很快，我只听懂一半。会后我请 buddy 解释，她很乐意，我也明白了在这里提问很正常——大家宁愿你问，也不希望你乱猜。现在我有时也给新人当 buddy，我会放慢语速、把重点写下来，并告诉他们“没有傻问题”。友好的欢迎能把吓人的第一天变成一个好的开始。",
+    "patterns": [
+      {
+        "en": "I was so ___ that I ___.",
+        "zh": "我太……了，以至于……（描述当时的感受和结果）"
+      },
+      {
+        "en": "She also told me small things that nobody ___, like ___.",
+        "zh": "她还告诉我一些没人……的小事，比如……"
+      },
+      {
+        "en": "People would much rather you ___ than ___.",
+        "zh": "大家更希望你……，而不是……"
+      },
+      {
+        "en": "I try to remember how I felt when ___.",
+        "zh": "我会尽量记住自己……时的感受"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Ollie",
+      "role": "第一天入职的新同事",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "G'day! You must be my buddy. I'm Ollie. Fiona said someone'd come and grab me from reception. Hope I'm not too early, I was a bit keen.",
+        "zh": "你好！你一定是我的 buddy 吧。我是 Ollie。Fiona 说会有人来前台接我。希望我没来太早，我有点太积极了。"
+      },
+      {
+        "s": "y",
+        "en": "Hi Ollie, welcome! Not at all, perfect timing. I'm Amy, one of the BAs on the team.",
+        "zh": "你好 Ollie，欢迎！一点都不早，时间刚好。我叫 Amy，是组里的 BA 之一。"
+      },
+      {
+        "s": "o",
+        "en": "Nice one. Sorry, I'm a bit all over the place. First-day nerves. Didn't sleep a wink, and the bus was chockers, so I ended up walkin' in from the city end.",
+        "zh": "太好了。不好意思，我有点乱。第一天紧张。一晚没睡着，公交又挤爆了，最后只好从市中心那头走过来。"
+      },
+      {
+        "s": "y",
+        "en": "Oh no, that's a rough start. Don't worry, everyone's pretty relaxed here. Have you got your swipe card yet?",
+        "zh": "哎呀，开头不太顺。别担心，这里大家都挺随和的。你拿到门禁卡了吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, the lady at the front desk gave me this temp pass, but it only gets me through the ground floor gates, and I've gotta chase up a proper one with buildin' management before Wednesdee.",
+        "zh": "拿了，前台的女士给了我这张临时卡，但只能刷一楼闸机，我得在周三前去找楼宇管理处跟进办正式卡。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? Who do you need to see?",
+        "zh": "不好意思，能说慢一点再说一遍吗？你需要去找谁？"
+      },
+      {
+        "s": "o",
+        "en": "Ha, sorry, I talk a million miles an hour. Building management. Their office is on level one. The temp pass runs out Wednesday.",
+        "zh": "哈，抱歉，我说话太快了。楼宇管理处，办公室在一楼。临时卡周三就失效了。"
+      },
+      {
+        "s": "y",
+        "en": "Got it. I'll show you where that is later. So, we're on level three. We do hot desking here, so there are no assigned desks. You just book a free one on the app.",
+        "zh": "明白了。我等下带你去。我们在三楼。这里是共享工位，没有固定座位，在 app 上订一个空位就行。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, righto. So if I rock up at nine-thirty, am I stuck down the back next to the printer?",
+        "zh": "哦，好吧。那如果我九点半才到，是不是就只能坐到后面打印机旁边了？"
+      },
+      {
+        "s": "y",
+        "en": "Probably! Tuesdays and Wednesdays are our office days, so it's busy. Mondays and Fridays are pretty quiet, so you'll have heaps of choice.",
+        "zh": "很可能！周二周三是我们的到岗日，人多。周一周五挺空的，位置随便挑。"
+      },
+      {
+        "s": "o",
+        "en": "Gotcha. And where do I chuck my bag? I don't wanna be luggin' it round all day.",
+        "zh": "懂了。那我的包放哪？我可不想一整天背着它到处走。"
+      },
+      {
+        "s": "y",
+        "en": "The lockers are just past the kitchen. Use any one without a name on it. Oh, and one small thing: put your mug in the dishwasher, not in the sink. People are a bit funny about that.",
+        "zh": "储物柜就在厨房过去一点。没写名字的随便用。哦对了，有个小事：杯子放洗碗机，别放水槽里。大家对这事有点在意。"
+      },
+      {
+        "s": "o",
+        "en": "Ha, the classic. Is there a passive-aggressive note on the fridge?",
+        "zh": "哈，经典问题。冰箱上是不是贴着一张阴阳怪气的纸条？"
+      },
+      {
+        "s": "y",
+        "en": "There is, actually. It's been there for two years.",
+        "zh": "还真有，已经贴了两年了。"
+      },
+      {
+        "s": "o",
+        "en": "Love it. So what's the go with the rest of the day? Fiona sent through an agenda, but I only had a quick squiz on the bus.",
+        "zh": "太好笑了。那今天剩下的安排是怎样的？Fiona 发过一个日程，但我只在公交上扫了一眼。"
+      },
+      {
+        "s": "y",
+        "en": "IT first. Your laptop's on the IT bench on level two, so bring your phone for the Authenticator app. At ten you've got your onboarding chat with Fiona, then team stand-up at eleven. I'll take you to lunch at half twelve. The team's shouting.",
+        "zh": "先去 IT。你的电脑在二楼 IT 台，带上手机装验证器 app。十点和 Fiona 做入职谈话，十一点团队站会。十二点半我带你去吃午饭，团队请客。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, legend, that's nice of 'em. And after lunch? I reckon I'll be pretty fried by then, to be honest.",
+        "zh": "哇，太好了，大家真好。那午饭后呢？说实话，我估计那时候我已经累瘫了。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean tired? Don't worry, the afternoon's easy. Just the online training modules, like privacy and WHS. They're due by the end of your first fortnight.",
+        "zh": "确认一下，你是说累了吗？别担心，下午很轻松。就是在线培训课程，比如隐私和工作安全，入职头两周内完成就行。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, tired. Brain's already fried. Oh, one more thing: is there a dress code? I sort of panicked and wore a tie, and now I feel like a bit of a goose.",
+        "zh": "对，累。脑子已经转不动了。哦还有一件事：有着装要求吗？我一紧张就打了领带，现在觉得自己有点傻。"
+      },
+      {
+        "s": "y",
+        "en": "Ha, you look fine! It's smart casual most days, and some people wear jeans on Fridays. If clients are coming in, Fiona will give you a heads-up.",
+        "zh": "哈，你看起来挺好的！平时就是商务休闲，有人周五穿牛仔裤。如果有客户来，Fiona 会提前告诉你。"
+      },
+      {
+        "s": "o",
+        "en": "Too easy. Sorry for all the questions, I'm just tryin' to get my head around everything.",
+        "zh": "没问题。不好意思问了这么多，我只是想把所有事情都搞清楚。"
+      },
+      {
+        "s": "y",
+        "en": "No worries at all, that's what I'm here for. If anything comes up, just flick me a message on Teams, or tap me on the shoulder.",
+        "zh": "完全没关系，我就是来帮你的。有任何事，在 Teams 上给我发个消息，或者直接拍拍我肩膀。"
+      },
+      {
+        "s": "o",
+        "en": "Cheers, I really appreciate it. Righto, lead the way. Lockers first?",
+        "zh": "谢谢，真的很感激。好，你带路。先去储物柜？"
+      },
+      {
+        "s": "y",
+        "en": "Lockers first, then IT. Let's go.",
+        "zh": "先去储物柜，再去 IT。走吧。"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再说一遍吗？"
+    },
+    {
+      "en": "Just to confirm, you mean ___?",
+      "zh": "确认一下，你的意思是……？"
+    },
+    {
+      "en": "Sorry, I didn't quite catch the name. Could you spell it for me?",
+      "zh": "抱歉，我没听清名字，能拼一下吗？"
+    },
+    {
+      "en": "Sorry, what does \"___\" mean? I haven't heard that one before.",
+      "zh": "不好意思，“……”是什么意思？我没听过这个说法。"
+    },
+    {
+      "en": "I'll flick you the details on Teams so you've got them in writing.",
+      "zh": "我把细节在 Teams 上发给你，这样你有文字记录。"
+    }
+  ],
+  "checklist": [
+    "能听懂 chockers、what's the go、squiz、fried、a bit of a goose 这些口语",
+    "能用两三句话讲清楚 hot desking 和订座方法",
+    "能按时间顺序说出今天的日程（IT → 10 点 → 11 点 → 12:30 午饭）",
+    "没听清 building management 时，能礼貌请对方放慢重复",
+    "能用 Just to confirm, you mean…? 核对一个不懂的俚语",
+    "结尾能主动说 flick me a message on Teams，让新人放心"
+  ]
+}
