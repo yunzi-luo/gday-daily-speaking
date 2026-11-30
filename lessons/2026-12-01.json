@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-01",
+  "date": "2026-12-01",
+  "category": "房屋",
+  "title": "搬家前致电能源公司为新家开通电和燃气",
+  "titleEn": "Setting up power and gas before you move in",
+  "scene": [
+    "你们家 12 月 12 日（周六）要搬进新租的房子 9 Banksia Avenue, Prospect。中介提醒你：电和燃气要租客自己找能源公司开通，否则搬进去当晚可能没电、没热水。周二午休时你打给能源公司 Brightside Energy 的客服热线，接线的是 Corey。他会核实身份、问新地址和搬入日期、问电表箱能不能进得去，还会顺便推销优惠和账单方式。他说话快，满嘴 'connection fee'、'meter read'、'pay-on-time discount' 这类词，还夹着澳洲口语。",
+    "你的目标：① 把新地址、搬入日期说清楚，约在搬家前一天（11 日周五）通电通气；② 问清楚开通费多少、是否需要有人在家、电表箱有没有锁；③ 同时把旧地址 14 Wattle Street 的服务在 12 日停掉（final meter read），并请他把所有安排用邮件书面确认。"
+  ],
+  "facts": [
+    {"k": "Move-in", "v": "12 月 12 日（周六）搬进 9 Banksia Avenue, Prospect"},
+    {"k": "Connection", "v": "11 日（周五）电和燃气都开通；开通费各约 $50，记在第一张账单上"},
+    {"k": "Old place", "v": "14 Wattle Street, Prospect：12 日抄最终读数（final read）后停止服务"},
+    {"k": "Contact", "v": "手机 0491 570 156；确认邮件 + 参考号"}
+  ],
+  "vocab": [
+    {"en": "connect / a move-in connection", "zh": "开通（电、燃气）/ 新入住开通", "ex": "I'd like to book a move-in connection for my new place."},
+    {"en": "a connection fee", "zh": "开通费", "ex": "There's a connection fee of about fifty bucks for each fuel."},
+    {"en": "the meter box / a smart meter", "zh": "电表箱 / 智能电表（可远程读数）", "ex": "Is the meter box locked, or can the tech get to it?"},
+    {"en": "a meter read / a final read", "zh": "抄表读数 / 搬走时的最终读数", "ex": "We'll do a final read at the old place on the twelfth."},
+    {"en": "a retailer / the distributor", "zh": "电力零售商（你付钱的公司）/ 电网公司（负责线路和电表）", "ex": "We're the retailer — the distributor sends someone out to the meter."},
+    {"en": "clear access", "zh": "（电表、燃气表）畅通无阻，能直接走到", "ex": "Just make sure there's clear access to the gas meter — no locked gates."},
+    {"en": "a pay-on-time discount", "zh": "按时付款折扣", "ex": "You get a pay-on-time discount if you pay by the due date."},
+    {"en": "set up a direct debit", "zh": "设置自动扣款", "ex": "Do you want to set up a direct debit while I've got you?"},
+    {"en": "monthly bills / bill smoothing", "zh": "按月账单 / 平均分摊账单（每月付差不多的钱）", "ex": "Bill smoothing spreads the cost evenly, so winter doesn't hit as hard."},
+    {"en": "a concession", "zh": "（政府的）水电费减免、优惠", "ex": "Have you got a concession card I should pop on the account?"},
+    {"en": "a cooling-off period", "zh": "冷静期（签约后可以无条件取消的天数）", "ex": "There's a ten-day cooling-off period if you change your mind."},
+    {"en": "a reference number", "zh": "参考号、工单号", "ex": "Could I grab a reference number for both bookings?"}
+  ],
+  "listening": [
+    {"en": "Thanks for calling Brightside, you're speaking with Corey — how're you going today?", "sound": "you're speaking with 连成 “yer-speakin-with”；how're you going 读 “how-ya-goin” = How are you，不是问你去哪儿。", "zh": "感谢致电 Brightside，我是 Corey——你今天好吗？", "reply": "Good thanks, Corey. I'm moving house soon and I need to get the power and gas connected."},
+    {"en": "No worries. Before I jump in, can I just grab your full name and date of birth for security?", "sound": "jump in = 开始（办）；grab 读得很轻，“c'n I jus' grab-yer”= 我能要一下……；for security = 为了核实身份。", "zh": "没问题。开始之前，我先要一下你的全名和出生日期，核实身份。", "reply": "Sure. It's Amy Chen, and my date of birth is the third of May, 1988."},
+    {"en": "Is the meter box locked, or will the tech be able to get to it without anyone home?", "sound": "meter box = 电表箱；tech = technician 技术员；get to it 连成 “ged-to-it” = 走得到、够得着。", "zh": "电表箱上锁了吗？没人在家的话技术员能进去吗？", "reply": "I'm not sure. Can I check with the property manager and get back to you?"},
+    {"en": "If it's a smart meter we can do it remotely, otherwise someone'll pop out sometime between eight and six.", "sound": "remotely = 远程；someone'll 读 “some-wun-ul”；pop out = 过来一趟；between eight and six = 早八点到晚六点之间（只给一整天的时段）。", "zh": "如果是智能电表我们可以远程开通，不然会有人在早八点到晚六点之间过去一趟。", "reply": "Sorry, could you say that again a bit slower? Do I need to be there?"},
+    {"en": "The connection fee's about fifty bucks a fuel — it'll just come through on your first bill.", "sound": "fee's = fee is；fifty bucks = 50 澳元；a fuel = 每种能源（电是一种、燃气是一种）；come through on 你的第一张账单 = 记在第一张账单上。", "zh": "开通费每种大概 50 澳元——直接记在你的第一张账单上。", "reply": "So that's about a hundred all up for power and gas?"},
+    {"en": "While I've got you, do you want to set up a direct debit? You'd get the pay-on-time discount automatically.", "sound": "While I've got you = 趁着在电话上（顺便推销）；direct debit 读 “di-reck-debbit”；automatically 重音在 “-MAT-”。", "zh": "趁您在线，要不要设置自动扣款？这样自动享受按时付款折扣。", "reply": "Not right now, thanks. I'll have a look at it once we've moved in."}
+  ],
+  "speech": {
+    "topic": "说说我搬家时最头疼的事和我的准备方法",
+    "paragraphs": [
+      "Moving house is one of the most stressful things I do, and in Australia my family seems to move every couple of years. Most people think the hardest part is packing, but for me, the hardest part is all the phone calls.",
+      "Before every move, I have to call a lot of different companies. I need to connect the power and gas at the new place and disconnect them at the old place. I have to update my address with the bank, the school, the doctor and the car registration. And I have to book the removalist and arrange the bond. Each call takes at least twenty minutes, and the people on the phone talk very fast.",
+      "This year I'm trying something different. I've made a checklist with every company, their phone number and what I need to say. Before each call, I write down my key details, like the new address, the move-in date and my phone number, so I can read them out clearly. I also prepare a few questions, like 'Is there a fee?' and 'Do I need to be home?'",
+      "Another thing that helps is asking for everything in writing. If I don't catch something on the phone, I just say, 'Could you send me an email to confirm that?' Then I can read it slowly later and check the dates.",
+      "I've learned that it's okay to ask people to slow down. Most Australians are very relaxed about it. They usually say 'No worries' and repeat it. Moving will never be fun, but with a bit of planning, the phone calls aren't as scary as they used to be."
+    ],
+    "zh": "搬家是我最有压力的事之一，在澳洲我们家好像每隔两年就要搬一次。很多人觉得最难的是打包，但对我来说最难的是打一堆电话：新家开通电和燃气、旧家停掉，跟银行、学校、医生、车辆注册改地址，还要订搬家公司、处理押金。每个电话至少二十分钟，对方语速还很快。今年我换了个办法：做一张清单，写下每家公司、电话和要说的话；打电话前把新地址、入住日期、电话号码写好，照着念；再准备几个问题，比如有没有费用、需不需要在家。另一个好办法是要求书面确认——没听清就请对方发邮件，之后慢慢看、核对日期。我也学会了可以请别人说慢一点，大多数澳洲人都很随和，会说 No worries 再说一遍。搬家永远不好玩，但有了准备，电话就没以前那么可怕了。",
+    "patterns": [
+      {"en": "Most people think the hardest part is ___, but for me, it's ___.", "zh": "大多数人觉得最难的是……，但对我来说是……（对比观点）"},
+      {"en": "Before each ___, I write down ___ so I can ___.", "zh": "每次……之前，我会写下……，这样就能……（说习惯和目的）"},
+      {"en": "If I don't catch something, I just say, '___'.", "zh": "如果我没听清，我就说……（说应对办法）"},
+      {"en": "___ will never be fun, but with a bit of ___, it isn't as ___ as it used to be.", "zh": "……永远不会有趣，但有了一点……，就没以前那么……了（收尾）"}
+    ]
+  },
+  "dialogue": {
+    "other": {"name": "Corey", "role": "能源公司客服", "voice": "m"},
+    "lines": [
+      {"s": "o", "en": "Thanks for calling Brightside Energy, you're speaking with Corey. How're you going today?", "zh": "感谢致电 Brightside Energy，我是 Corey。你今天好吗？"},
+      {"s": "y", "en": "Good thanks, Corey. I'm moving house next week, and I need to get the power and gas connected at the new place.", "zh": "挺好的，谢谢。我下周搬家，需要给新家开通电和燃气。"},
+      {"s": "o", "en": "Too easy, we can sort that out. Are you an existing customer with us, or are you new to Brightside?", "zh": "没问题，这个能办。你是我们的老客户，还是新客户？"},
+      {"s": "y", "en": "I'm an existing customer. You do the power and gas at my current place.", "zh": "老客户。我现在住的地方电和燃气都是你们的。"},
+      {"s": "o", "en": "Lovely. Before I jump in, can I just grab your full name and date of birth for security?", "zh": "好嘞。开始之前，我先要一下你的全名和出生日期，核实身份。"},
+      {"s": "y", "en": "Sure. It's Amy Chen, and my date of birth is the third of May, 1988. The current address is 14 Wattle Street, Prospect.", "zh": "好的。Amy Chen，出生日期 1988 年 5 月 3 日。现在的地址是 Prospect 区 Wattle Street 14 号。"},
+      {"s": "o", "en": "Yep, got you here. And whereabouts are you heading to?", "zh": "嗯，找到你了。那你要搬到哪儿？"},
+      {"s": "y", "en": "9 Banksia Avenue, also in Prospect. B-A-N-K-S-I-A. We're moving in on Saturday the twelfth.", "zh": "Banksia Avenue 9 号，也在 Prospect。拼写 B-A-N-K-S-I-A。我们 12 号周六搬进去。"},
+      {"s": "o", "en": "Righto, I've found the property. Now, Saturdays are a bit tricky for the distributor, so we normally recommend connecting the business day before, so you're not sitting there in the dark. Would Friday the eleventh suit?", "zh": "好，找到房子了。周六电网公司那边不太好安排，所以我们一般建议在前一个工作日开通，免得你搬进去黑灯瞎火的。11 号周五可以吗？"},
+      {"s": "y", "en": "Sorry, could you say that again a bit slower? You mean you'd turn it on the day before we move in?", "zh": "不好意思，能说慢一点吗？你是说在我们搬进去前一天开通？"},
+      {"s": "o", "en": "No worries — yeah, exactly. We'd connect on Friday the eleventh, so when you rock up on Saturday, the lights and the hot water are already on.", "zh": "没事——对，就是这样。我们 11 号周五开通，你周六到的时候灯和热水都已经有了。"},
+      {"s": "y", "en": "Great, Friday works. Do I need to be home for that? I'll still be at the old place packing.", "zh": "好，周五可以。我需要在场吗？那天我还在旧家打包。"},
+      {"s": "o", "en": "Shouldn't need to be. If it's a smart meter we can do it remotely; otherwise someone'll pop out sometime between eight and six. Is the meter box locked, and is there a dog in the yard?", "zh": "应该不用。如果是智能电表我们远程就能开；不然会有人在早八点到晚六点之间过去一趟。电表箱有锁吗？院子里有狗吗？"},
+      {"s": "y", "en": "No dog. I'm not sure about the meter box, though. Can I check with the property manager and let you know?", "zh": "没有狗。不过电表箱我不确定。我问一下物业经理再告诉你，可以吗？"},
+      {"s": "o", "en": "Yep, just shoot us an email if it is. As long as the tech's got clear access, you're right. Now, the connection fee's about fifty bucks a fuel, and it'll just come through on your first bill.", "zh": "可以，如果有锁就给我们发个邮件。只要技术员能直接走到电表就行。另外开通费每种大概 50 块，直接记在你的第一张账单上。"},
+      {"s": "y", "en": "Just to confirm, that's about a hundred dollars all up, for both power and gas?", "zh": "确认一下，电和燃气加起来一共大概 100 澳元？"},
+      {"s": "o", "en": "Yeah, give or take a few bucks. And what do you want to do with Wattle Street? Disconnect it on the twelfth?", "zh": "对，上下差几块钱。那 Wattle Street 那边你想怎么办？12 号停掉？"},
+      {"s": "y", "en": "Yes, please. Can you do a final meter read there on the twelfth, so I'm not paying for the next tenant?", "zh": "是的，麻烦了。能在 12 号给那边抄最终读数吗？这样我就不用替下一个租客付钱了。"},
+      {"s": "o", "en": "Absolutely. Final read on the twelfth, and your last bill for Wattle Street'll come through a week or so after. While I've got you, do you want to set up a direct debit? You'd get the pay-on-time discount automatically.", "zh": "当然。12 号抄最终读数，Wattle Street 的最后一张账单大概一周后出来。趁您在线，要不要设个自动扣款？这样自动享受按时付款折扣。"},
+      {"s": "y", "en": "Not right now, thanks. I'll have a look at that once we've moved in. Could you send me an email to confirm everything?", "zh": "暂时不用，谢谢。等搬进去以后我再看看。能发封邮件把这些都确认一下吗？"},
+      {"s": "o", "en": "Course. It'll go to the email on file, and I'll text you both reference numbers. Is 0491 570 156 still the best number?", "zh": "当然。会发到你登记的邮箱，两个参考号我也短信发给你。0491 570 156 还是最好联系的号码吗？"},
+      {"s": "y", "en": "Yes, that's right. So, just to recap: power and gas on at Banksia Avenue on Friday the eleventh, and a final read at Wattle Street on the twelfth.", "zh": "对，没错。那我总结一下：Banksia Avenue 的电和燃气 11 号周五开通，Wattle Street 12 号抄最终读数。"},
+      {"s": "o", "en": "Spot on. You're all sorted. Anything else I can help with today?", "zh": "完全正确。都办好了。今天还有别的需要帮忙的吗？"},
+      {"s": "y", "en": "No, that's everything. Thanks so much for your help, Corey.", "zh": "没有了，就这些。非常感谢你的帮助，Corey。"},
+      {"s": "o", "en": "No worries at all. Good luck with the move, and enjoy the new place!", "zh": "不客气。搬家顺利，祝你住得开心！"}
+    ]
+  },
+  "rescue": [
+    {"en": "Sorry, could you say that again a bit slower?", "zh": "不好意思，能说慢一点再说一遍吗？"},
+    {"en": "Sorry, what's a 'final read'? Could you explain that?", "zh": "不好意思，“final read”是什么意思？能解释一下吗？"},
+    {"en": "Could you spell that for me, please?", "zh": "能帮我拼一下吗？"},
+    {"en": "Just to confirm, you mean ___?", "zh": "确认一下，你的意思是……？"},
+    {"en": "Could you send me an email or a text to confirm that?", "zh": "能发邮件或短信确认一下吗？"}
+  ],
+  "checklist": [
+    "我能清楚说出新地址、搬入日期，并在需要时拼出街道名",
+    "我听懂了为什么建议在搬家前一天（工作日）开通",
+    "我能问出是否需要有人在家、电表箱有没有锁、技术员能不能进去",
+    "我能确认开通费和总共大概多少钱（all up / give or take）",
+    "我记得同时安排旧地址的 final meter read，不替下一个租客付钱",
+    "我礼貌拒绝了额外推销，并要求邮件和短信书面确认"
+  ]
+}
