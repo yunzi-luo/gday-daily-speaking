@@ -1,0 +1,313 @@
+{
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "category": "求职",
+  "title": "招聘顾问来电安排案例题和小组面试",
+  "titleEn": "Getting the details for a case study and panel interview",
+  "scene": [
+    "你上周一面了一家医疗机构 Coastline Health 的 BA 合同岗，感觉还不错。周三午休时，招聘公司 Bluegum Recruitment 的顾问 Hannah 打来电话：好消息，你进了第二轮。第二轮是三个人的 panel 面试，开头要你先做一个 case study（案例题）的 15 分钟演示。Hannah 语速很快，一口气讲时间、地点、谁在 panel、案例要求、要带什么，还夹着 'you're through'、'pre-read'、'no right or wrong answer' 这些说法。",
+    "你的目标：① 确认面试的日期、时间和形式（面对面还是 Teams）、地址和停车；② 问清楚案例题什么时候发、要不要做 PPT、演示多长、有没有可以提前问的人；③ 请她把所有细节用邮件发给你，并顺便问一下 panel 都是谁、他们最看重什么。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "下周二 12 月 8 日上午 10:30，全程约 1 小时"
+    },
+    {
+      "k": "Where",
+      "v": "面对面：Coastline Health 办公室 3 楼，市中心 King William Street；可停 Wakefield Street 收费停车场"
+    },
+    {
+      "k": "Case study",
+      "v": "周四中午前邮件发来；15 分钟演示 + 10 分钟提问，最多 5 页幻灯片，可带 U 盘或打印稿"
+    },
+    {
+      "k": "Panel",
+      "v": "项目经理 Craig、数字团队负责人 Priya、HR 一人"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "you're through to the next round",
+      "zh": "你进入下一轮了",
+      "ex": "Good news — you're through to the next round."
+    },
+    {
+      "en": "a panel interview",
+      "zh": "小组面试（几位面试官一起面）",
+      "ex": "It's a panel interview with three people from the project team."
+    },
+    {
+      "en": "a case study",
+      "zh": "案例题（给一个业务场景让你分析）",
+      "ex": "They'll send you a short case study to work through before the interview."
+    },
+    {
+      "en": "a pre-read",
+      "zh": "提前要读的材料",
+      "ex": "The pre-read is only two pages, so it won't take long."
+    },
+    {
+      "en": "walk them through",
+      "zh": "一步步给他们讲清楚",
+      "ex": "Just walk them through how you'd tackle the problem."
+    },
+    {
+      "en": "there's no right or wrong answer",
+      "zh": "没有标准答案",
+      "ex": "There's no right or wrong answer — they want to see how you think."
+    },
+    {
+      "en": "keep it high level",
+      "zh": "讲大方向，不用太细",
+      "ex": "Keep it high level; you don't need to write full requirements."
+    },
+    {
+      "en": "a curveball",
+      "zh": "出其不意的问题",
+      "ex": "They might throw you a curveball about the budget."
+    },
+    {
+      "en": "be across something",
+      "zh": "熟悉、掌握某事",
+      "ex": "It helps if you're across how a hospital booking system works."
+    },
+    {
+      "en": "put your best foot forward",
+      "zh": "拿出最好的状态",
+      "ex": "Have a good look at the pre-read so you can put your best foot forward."
+    },
+    {
+      "en": "in the mix",
+      "zh": "在候选人之中、还在竞争中",
+      "ex": "There are three people still in the mix for this role."
+    },
+    {
+      "en": "touch base",
+      "zh": "联系一下、沟通一下",
+      "ex": "I'll touch base on Monday to see how you're going with it."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Hey, it's Hannah from Bluegum — have you got a sec? I've got some good news for ya.",
+      "sound": "have you got a sec 连成 “av-ya-got-a-sec”，sec = second，一会儿；for ya = for you。",
+      "zh": "嗨，我是 Bluegum 的 Hannah——你现在方便吗？我有个好消息告诉你。",
+      "reply": "Hi Hannah, yes, I've got a few minutes. Go ahead."
+    },
+    {
+      "en": "So they were really happy with ya, you're through to the second round — it's a panel this time, three of 'em.",
+      "sound": "three of 'em = three of them，'em 只发一个弱的 “um”；panel 读 “pan-uhl”。",
+      "zh": "他们对你挺满意的，你进第二轮了——这次是小组面试，三个人。",
+      "reply": "That's great news, thanks! Who will be on the panel?"
+    },
+    {
+      "en": "They'll flick the case study through by Thursdee lunchtime — it's a bit of a pre-read, then you present for fifteen.",
+      "sound": "flick ... through = 发过来；Thursdee = Thursday 澳洲读法；for fifteen = 15 分钟，minutes 被省掉了。",
+      "zh": "他们周四中午前会把案例题发过来——先读一份材料，然后你做 15 分钟演示。",
+      "reply": "Just to confirm, I present for fifteen minutes, and then they ask questions?"
+    },
+    {
+      "en": "Honestly, there's no right or wrong answer, they just wanna see how you'd tackle it.",
+      "sound": "wanna = want to；how you'd tackle it 连读 “how-yood-tackle-it”，tackle = 处理、着手解决。",
+      "zh": "说实话没有标准答案，他们就是想看你会怎么着手解决。",
+      "reply": "Okay, so it's more about my approach than the final answer."
+    },
+    {
+      "en": "Parking's a nightmare round there, so I'd give yourself a good half hour, to be honest.",
+      "sound": "round there = around there；a good half hour = 至少半小时，good 表示“足足”。",
+      "zh": "那边停车特别难，说实话你最好预留足足半小时。",
+      "reply": "Thanks for the heads-up. Is there a car park nearby?"
+    },
+    {
+      "en": "You're one of three still in the mix, so I reckon you're in with a real shot.",
+      "sound": "in the mix = 还在候选名单里；in with a real shot = 很有机会；reckon 读 “reck-n”。",
+      "zh": "还剩三个人在竞争，你是其中之一，我觉得你很有希望。",
+      "reply": "That's good to hear. Is there anything they'll be looking for in particular?"
+    }
+  ],
+  "speech": {
+    "topic": "说说我遇到一个复杂问题时是怎么一步步分析的",
+    "paragraphs": [
+      "When I get a complex problem at work, I try not to jump straight to a solution. I've learned that the first idea is not always the best one. So I follow a few simple steps, and they help me stay calm and clear.",
+      "First, I make sure I really understand the problem. I ask a lot of questions. Who is affected? What is happening now, and what should happen instead? I also ask why the problem matters. Is it costing money, wasting time, or making customers unhappy? This gives me the big picture.",
+      "Second, I talk to the right people. In my role as a business analyst, I usually speak with the people who do the work every day. They often know things that managers don't. I listen carefully, and I write everything down. If I'm not sure about something, I say, \"Just to confirm, do you mean…?\"",
+      "Third, I look for two or three possible options, not just one. For each option, I think about the cost, the risk, and how long it would take. I try to keep it high level at the start, because the details can come later.",
+      "Finally, I share my thinking with the team and ask for feedback. Sometimes someone points out a problem I didn't see, and that's fine. It makes the final solution stronger.",
+      "For example, last year our booking system was creating double bookings. By following these steps, we found the real cause in two weeks, and the fix was much simpler than we expected. For me, the key is to slow down at the start, so we can move faster later."
+    ],
+    "zh": "遇到复杂问题时，我不会马上跳到解决方案。我先确认真正理解了问题：谁受影响、现状和理想状态是什么、为什么重要。然后去找每天做这件事的人聊，认真听、做记录，不确定就当场确认。接着我会想两三个方案，比较成本、风险和时间，开始时只讲大方向。最后把思路分享给团队，听取反馈，让方案更扎实。比如去年预约系统出现重复预约，按这个方法两周就找到根本原因，修复也比预想简单。关键是开头慢一点，后面才能快。",
+    "patterns": [
+      {
+        "en": "I try not to jump straight to ___.",
+        "zh": "我尽量不直接跳到……（说明自己做事有步骤）"
+      },
+      {
+        "en": "This gives me the big picture of ___.",
+        "zh": "这让我对……有个整体把握"
+      },
+      {
+        "en": "For each option, I think about ___, ___ and ___.",
+        "zh": "每个方案我都会考虑……、……和……"
+      },
+      {
+        "en": "For me, the key is to ___, so we can ___ later.",
+        "zh": "对我来说关键是……，这样后面才能……"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Hannah",
+      "role": "招聘公司顾问",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hey, it's Hannah from Bluegum Recruitment. Have you got a sec? I've got some good news for ya.",
+        "zh": "嗨，我是 Bluegum 招聘的 Hannah。你现在方便吗？有好消息告诉你。"
+      },
+      {
+        "s": "y",
+        "en": "Hi Hannah! Yes, I'm on my lunch break, so now's good.",
+        "zh": "嗨 Hannah！方便，我正在午休，现在可以。"
+      },
+      {
+        "s": "o",
+        "en": "Lovely. So I had a chat with Craig at Coastline this morning, and they were really happy with ya. You're through to the second round!",
+        "zh": "太好了。我今早和 Coastline 的 Craig 聊了，他们对你挺满意的。你进第二轮了！"
+      },
+      {
+        "s": "y",
+        "en": "Oh, that's fantastic. Thanks for letting me know. What does the second round look like?",
+        "zh": "哇，太棒了。谢谢你通知我。第二轮是什么形式？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, so it's a panel this time, three of 'em — Craig, the project manager, Priya, who heads up the digital team, and someone from HR. And they'll want you to kick off with a case study, so you'll present for fifteen and then they'll fire questions at ya for about ten, and then it's a normal interview after that, so all up it's about an hour.",
+        "zh": "嗯，这次是小组面试，三个人——项目经理 Craig、数字团队负责人 Priya，还有一位 HR。开头他们要你先做个案例题，你讲 15 分钟，然后他们问你大概 10 分钟，之后就是普通面试，总共大约一小时。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? I want to make sure I've got it right.",
+        "zh": "不好意思，你能说慢一点再讲一遍吗？我想确保我理解对了。"
+      },
+      {
+        "s": "o",
+        "en": "Ha, sorry, I talk a million miles an hour. Okay — first, a fifteen-minute presentation on the case study. Then ten minutes of questions about it. Then a regular interview.",
+        "zh": "哈，抱歉，我说话太快了。好——先是 15 分钟的案例演示。然后 10 分钟针对案例的提问。然后是常规面试。"
+      },
+      {
+        "s": "y",
+        "en": "Got it, thanks. When is it, and is it in person or on Teams?",
+        "zh": "明白了，谢谢。什么时候？是面对面还是 Teams？"
+      },
+      {
+        "s": "o",
+        "en": "In person this time. They've pencilled in next Tuesdee, the eighth, at ten-thirty. Does that work for you?",
+        "zh": "这次是面对面。他们暂定下周二 8 号上午十点半。你可以吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, I can make that work. I'll take the morning off. Where's the office?",
+        "zh": "可以，我能安排。我请一上午假。办公室在哪儿？"
+      },
+      {
+        "s": "o",
+        "en": "It's on King William Street in the city, level three. Parking's a nightmare round there, so I'd give yourself a good half hour. There's a paid car park on Wakefield Street that's your best bet.",
+        "zh": "在市中心 King William Street，三楼。那边停车特别难，你最好预留足足半小时。Wakefield Street 有个收费停车场，那是最好的选择。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks for the heads-up. And the case study — when will I get it?",
+        "zh": "谢谢提醒。那案例题——我什么时候能拿到？"
+      },
+      {
+        "s": "o",
+        "en": "They'll flick it through by Thursdee lunchtime. It's a bit of a pre-read, only a couple of pages — something about patients missing appointments and how a new booking system might help.",
+        "zh": "他们周四中午前会发过来。是一份要提前读的材料，就两页左右——讲病人错过预约，以及新的预约系统可以怎么帮忙。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, do they want slides, or can I just talk them through it?",
+        "zh": "我确认一下，他们要我做幻灯片，还是我直接口头讲就行？"
+      },
+      {
+        "s": "o",
+        "en": "Slides are good, but keep it short — five max. You can bring it on a USB, or print a few copies if you're worried about the tech. Honestly, there's no right or wrong answer. They just wanna see how you'd tackle it.",
+        "zh": "做幻灯片挺好，但要简短——最多 5 页。你可以用 U 盘带，或者担心设备出问题就打印几份。说实话没有标准答案，他们就是想看你会怎么着手。"
+      },
+      {
+        "s": "y",
+        "en": "That makes sense. If I have questions about the case study, can I ask someone?",
+        "zh": "明白。如果我对案例有疑问，可以问人吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, just shoot 'em to me and I'll pass 'em on to Craig. But keep it high level — they don't expect full requirements, just your approach and maybe a couple of quick wins.",
+        "zh": "可以，直接发给我，我转给 Craig。不过讲大方向就好——他们不要求写完整需求，只看你的思路，再提几个能快速见效的点。"
+      },
+      {
+        "s": "y",
+        "en": "Okay. Is there anything the panel will be looking for in particular?",
+        "zh": "好的。小组面试官有没有特别看重的东西？"
+      },
+      {
+        "s": "o",
+        "en": "Priya's big on stakeholders, so she might throw you a curveball about a doctor who doesn't want to change. Have a think about that one. You're one of three still in the mix, so I reckon you're in with a real shot.",
+        "zh": "Priya 很看重利益相关方，所以她可能会出个难题，比如有个医生不想改变。你提前想想。现在还剩三个人在竞争，你是其中之一，我觉得你很有希望。"
+      },
+      {
+        "s": "y",
+        "en": "That's really helpful, thank you. Could you please send all the details in an email, so I've got them in writing?",
+        "zh": "这很有帮助，谢谢。能麻烦你把所有细节用邮件发我吗？这样我有书面记录。"
+      },
+      {
+        "s": "o",
+        "en": "Absolutely, I'll pop it all in an email this arvo — time, address, parking, the lot. And I'll touch base on Monday to see how you're going with it.",
+        "zh": "当然，我今天下午用邮件把所有信息发你——时间、地址、停车，全部都写上。周一我再联系你，看看你准备得怎么样。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect. Thanks so much, Hannah. I'll keep an eye out for it.",
+        "zh": "太好了。非常感谢你，Hannah。我会留意邮件的。"
+      },
+      {
+        "s": "o",
+        "en": "No worries at all. Good luck — you'll smash it!",
+        "zh": "不客气。祝你好运——你一定能表现得很棒！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再讲一遍吗？"
+    },
+    {
+      "en": "Sorry, I didn't quite catch the time. Was that ten or ten-thirty?",
+      "zh": "抱歉，时间我没听清，是十点还是十点半？"
+    },
+    {
+      "en": "Could you spell the street name for me, please?",
+      "zh": "能帮我拼一下街道名吗？"
+    },
+    {
+      "en": "Just to confirm, you mean I present first, and then the interview?",
+      "zh": "确认一下，你的意思是我先演示，然后再面试？"
+    },
+    {
+      "en": "Would you mind sending that in an email or a text, so I've got it in writing?",
+      "zh": "能麻烦你用邮件或短信发一下吗？这样我有书面记录。"
+    }
+  ],
+  "checklist": [
+    "我能听懂 you're through、panel、case study、pre-read 这几个词，并说出第二轮的流程",
+    "我记下了面试日期、时间、地址和停车建议，并口头复述确认了一遍",
+    "我问清楚了案例题什么时候发、要不要做幻灯片、演示多长",
+    "Hannah 说太快时，我至少礼貌追问了 2 次（要求放慢或确认意思）",
+    "我问到了面试官看重什么，并听懂了 throw you a curveball、in the mix 的意思",
+    "挂电话前，我请对方把所有细节用邮件书面发给我"
+  ]
+}

@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "lessons": [
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "category": "求职",
+      "title": "招聘顾问来电安排案例题和小组面试",
+      "titleEn": "Getting the details for a case study and panel interview"
+    },
     {
       "id": "2026-12-01",
       "date": "2026-12-01",
