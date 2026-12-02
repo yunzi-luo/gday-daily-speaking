@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "lessons": [
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "category": "保险/医疗",
+      "title": "牙科诊所来电约年底前洗牙用完额度",
+      "titleEn": "Booking a check-up and clean before your extras reset"
+    },
     {
       "id": "2026-12-02",
       "date": "2026-12-02",

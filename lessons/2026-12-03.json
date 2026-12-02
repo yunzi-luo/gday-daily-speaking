@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "category": "保险/医疗",
+  "title": "牙科诊所来电约年底前洗牙用完额度",
+  "titleEn": "Booking a check-up and clean before your extras reset",
+  "scene": [
+    "周四下午你在上班，家附近的牙科诊所 Prospect Smiles Dental 的前台 Renee 打来电话：系统显示你和孩子都已经超过半年没来做 check-up and clean（检查加洗牙）了。她提醒你，你的私人保险 Extras 里的牙科额度按自然年算，1 月 1 日就清零重来，而且诊所圣诞节前后要关门将近两周，年底前的号已经快排满了。Renee 说话很快，还夹着 overdue、no-gap、bitewings、CDBS、back-to-back 这些词。",
+    "你的目标：① 给你和孩子约在同一天、前后连着的两个号，时间要在放学以后；② 问清楚哪些项目保险全包（no gap）、哪些要自己补差价、孩子能不能走政府的儿童牙科福利；③ 顺便说一下你有一颗牙喝冷水会酸，并请她用短信把预约时间和费用确认发给你。"
+  ],
+  "facts": [
+    {"k": "When", "v": "12 月 16 日周三：孩子 3:45，你 4:15（back-to-back），提前 10 分钟到"},
+    {"k": "Where", "v": "Prospect Smiles Dental，Prospect Road 上，后面有免费停车"},
+    {"k": "Cost", "v": "你：检查 + 洗牙保险 no gap；X 光（bitewings）可能补差价约 $40；孩子：有 CDBS 信就 bulk bill"},
+    {"k": "Closed", "v": "诊所 12 月 24 日至 1 月 5 日休息；改约需提前 24 小时"}
+  ],
+  "vocab": [
+    {"en": "check-up and clean", "zh": "口腔检查加洗牙（澳洲最常见的预约项目）", "ex": "You're both overdue for a check-up and clean."},
+    {"en": "overdue", "zh": "过期了、该做还没做", "ex": "Our system says it's been about eight months, so you're a bit overdue."},
+    {"en": "extras / dental limit", "zh": "私人保险的附加险 / 牙科年度额度", "ex": "Your dental limit resets on the first of January."},
+    {"en": "use it or lose it", "zh": "不用就作废（额度过期不累计）", "ex": "It's use it or lose it, so it's worth getting in before Christmas."},
+    {"en": "no gap", "zh": "保险全额支付，自己不用补钱", "ex": "With your fund, the check-up and clean is no gap."},
+    {"en": "a small gap / out of pocket", "zh": "自己要补的一点差价 / 自付部分", "ex": "There might be a small gap for the X-rays, about forty bucks out of pocket."},
+    {"en": "bitewings", "zh": "咬翼片（查蛀牙用的小 X 光片）", "ex": "We usually do bitewings every couple of years."},
+    {"en": "back-to-back", "zh": "前后紧挨着的（两个预约）", "ex": "I can pop you both in back-to-back on the sixteenth."},
+    {"en": "CDBS (Child Dental Benefits Schedule)", "zh": "政府儿童牙科福利，符合条件可 bulk bill", "ex": "If you've got the CDBS letter, her check-up's bulk billed."},
+    {"en": "sensitive tooth", "zh": "牙齿敏感（遇冷热会酸痛）", "ex": "One of my bottom teeth is a bit sensitive to cold water."},
+    {"en": "swipe your card / HICAPS", "zh": "现场刷保险卡直接报销", "ex": "Just bring your health fund card and we'll swipe it on the day."},
+    {"en": "slot", "zh": "（预约的）空档、时段", "ex": "I've only got a couple of slots left before we close."}
+  ],
+  "listening": [
+    {"en": "Hi, it's Renee from Prospect Smiles Dental — is now an alright time? Won't keep ya long.", "sound": "is now an alright time 连成 “z-now-an-alright-time”；won't keep ya long = 不会耽误你太久，ya = you。", "zh": "嗨，我是 Prospect Smiles 牙科的 Renee——现在方便吗？不会耽误你太久。", "reply": "Hi Renee, yeah, I've got a couple of minutes. What's up?"},
+    {"en": "Just a heads-up, your extras limit resets on the first, so it's sort of use it or lose it.", "sound": "heads-up = 提前提醒；resets on the first = 1 号清零；use it or lose it 连读成 “use-i-tor-lose-it”。", "zh": "提醒一下，你的附加险额度 1 号清零，基本上是不用就作废。", "reply": "Oh right, I didn't realise. Then I'd better book in before Christmas."},
+    {"en": "We're pretty chockers, but I could squeeze you both in back-to-back on the sixteenth.", "sound": "chockers = 排满了（澳洲口语）；squeeze you in = 挤出时间给你；sixteenth 的 th 很轻，注意别听成 sixtieth。", "zh": "我们挺满的，不过 16 号我可以给你们俩挤出前后连着的两个号。", "reply": "That'd be great. Sorry, was that the sixteenth — Wednesday?"},
+    {"en": "The check-up and clean's no gap with your fund, but bitewings might be forty-odd out of pocket.", "sound": "clean's = clean is；forty-odd = 四十多块；out of pocket = 自己掏的钱。", "zh": "检查和洗牙用你的保险不用补钱，不过咬翼片 X 光可能要自付四十多块。", "reply": "Okay. Could you let me know before you do the X-rays, please?"},
+    {"en": "Has she got the CDBS letter from Medicare? If so, we'll just bulk bill her.", "sound": "CDBS 一个一个字母读：C-D-B-S；bulk bill 连读成 “bul-kbill”，指账单直接给政府，自己不付钱。", "zh": "她有 Medicare 寄的 CDBS 信吗？有的话我们就直接 bulk bill。", "reply": "I'm not sure. How can I check if she's eligible?"},
+    {"en": "No dramas, I'll flick you a text with the times — just reply Y to confirm.", "sound": "no dramas = 没问题；flick you a text = 发你一条短信；reply Y 里 Y 读 “why”。", "zh": "没问题，我把时间短信发给你——回个 Y 确认就行。", "reply": "Perfect, thanks Renee. I'll keep an eye out for it."}
+  ],
+  "speech": {
+    "topic": "我是怎么安排全家看牙的",
+    "paragraphs": [
+      "When I first moved to Australia, I didn't go to the dentist for almost two years. I thought it was too expensive, and I didn't really understand how my private health insurance worked. Then I had a toothache, and the treatment cost me a lot more than a simple check-up would have.",
+      "These days, I try to be more organised. I book a check-up and clean for the whole family every six months. I usually ask for back-to-back appointments after school, so I only need to leave work a little early once. The receptionist sends a text a few days before, and I just reply to confirm.",
+      "I've also learned how my extras cover works. My dental limit resets on the first of January, so if I don't use it, I lose it. That's why I always check in November and try to get in before Christmas, when clinics get really busy. With my fund, the check-up and clean is no gap, but things like X-rays can have a small gap. I always ask about the cost before they start, so there are no surprises.",
+      "For my daughter, I found out she was eligible for a government program for children's dental care, so her check-ups are bulk billed. I wish someone had told me about it earlier!",
+      "My advice is simple: don't wait until something hurts. Ask questions on the phone, ask them to text you the details, and keep track of your limits. A little planning can save you a lot of money and pain."
+    ],
+    "zh": "刚来澳洲时我差不多两年没看牙，觉得贵，也搞不懂私人保险怎么用，结果牙痛治疗花的钱比定期检查多得多。现在我每半年给全家约一次检查和洗牙，尽量约放学后前后连着的号，只需要早下班一次，前台会提前发短信让我确认。我也弄明白了附加险：牙科额度每年 1 月 1 日清零，不用就作废，所以我每年 11 月就会去约，赶在圣诞前的高峰之前。检查和洗牙不用补钱，但 X 光等项目可能要补差价，所以我开始前一定先问价格。我还发现女儿符合政府儿童牙科福利，检查可以 bulk bill。我的建议是：别等牙疼了才去，电话里多问几句，让对方短信确认，记好自己的额度。",
+    "patterns": [
+      {"en": "I try to get in before ___, when ___ get really busy.", "zh": "我尽量赶在……之前去，因为那时……会很忙。"},
+      {"en": "With my fund, ___ is no gap, but ___ can have a small gap.", "zh": "用我的保险，……不用补钱，但……可能要补一点差价。"},
+      {"en": "Could you let me know the cost before you ___?", "zh": "在您……之前，能先告诉我费用吗？"},
+      {"en": "I wish someone had told me about ___ earlier.", "zh": "要是早点有人告诉我……就好了。"}
+    ]
+  },
+  "dialogue": {
+    "other": {"name": "Renee", "role": "牙科诊所前台", "voice": "f"},
+    "lines": [
+      {"s": "o", "en": "Hi, it's Renee from Prospect Smiles Dental. Is now an alright time? Won't keep ya long.", "zh": "嗨，我是 Prospect Smiles 牙科的 Renee。现在方便吗？不会耽误你太久。"},
+      {"s": "y", "en": "Hi Renee. Yeah, I'm at work, but I've got a few minutes. What's up?", "zh": "嗨 Renee。我在上班，不过有几分钟。什么事？"},
+      {"s": "o", "en": "So I was just going through our recalls, and it looks like you and your daughter are both a bit overdue for a check-up and clean. Last time was, um, April?", "zh": "我刚在整理复诊提醒名单，看到你和你女儿都有点过期没来检查洗牙了。上次是……四月？"},
+      {"s": "y", "en": "Oh, yes, that sounds about right. Time flies.", "zh": "哦，对，差不多。时间过得真快。"},
+      {"s": "o", "en": "It does! And just a heads-up, your extras limit resets on the first of January, so it's sort of use it or lose it. Plus we're closed from the twenty-fourth till the fifth, so the next few weeks are getting pretty chockers.", "zh": "是啊！另外提醒一下，你的附加险额度 1 月 1 日清零，基本上不用就作废。而且我们 24 号到 5 号放假，所以接下来几周号挺满的。"},
+      {"s": "y", "en": "Sorry, could you say that again a bit slower? You're closed from when to when?", "zh": "不好意思，能说慢一点再说一遍吗？你们从几号休息到几号？"},
+      {"s": "o", "en": "Sure, sorry. We close on Christmas Eve, the twenty-fourth of December, and we're back on Tuesday the fifth of January.", "zh": "好的，抱歉。我们圣诞夜，也就是 12 月 24 号关门，1 月 5 号周二回来。"},
+      {"s": "y", "en": "Got it. Then I'd like to book both of us before Christmas. Ideally after school, if possible, because I have to pick her up.", "zh": "明白了。那我想给我们俩都约在圣诞前。如果可以的话最好是放学后，因为我要去接她。"},
+      {"s": "o", "en": "Yeah, after school's the hardest, to be honest. Let me have a look... Okay, I could squeeze you both in back-to-back on the sixteenth — her at quarter to four, you at quarter past.", "zh": "说实话放学后的号最难约。我看一下……好，16 号我能给你们挤出前后连着的号——她 3 点 45，你 4 点 15。"},
+      {"s": "y", "en": "Just to confirm, that's Wednesday the sixteenth, three forty-five for her and four fifteen for me?", "zh": "确认一下，是 16 号周三，她 3 点 45，我 4 点 15？"},
+      {"s": "o", "en": "Spot on. I'll lock that in. If you could rock up about ten minutes early, that'd be great, 'cause we'll need to update your medical history.", "zh": "完全正确。我给你定下来。最好提前十分钟左右到，因为要更新一下你们的病史资料。"},
+      {"s": "y", "en": "No problem. Can I ask about the cost? Will I have to pay anything?", "zh": "没问题。我能问一下费用吗？我需要付钱吗？"},
+      {"s": "o", "en": "So we're a preferred provider for your fund, so the check-up and clean's no gap. But you're due for bitewings — the little X-rays — and there might be a small gap on those. Probably forty-odd out of pocket.", "zh": "我们是你那家保险的合作诊所，所以检查和洗牙不用补钱。不过你该拍咬翼片了——就是那种小 X 光——这个可能要补一点差价，大概自付四十多块。"},
+      {"s": "y", "en": "Sorry, bite... what was that word?", "zh": "不好意思，bite……那个词是什么？"},
+      {"s": "o", "en": "Bitewings. B-I-T-E, wings. They just show us if there's any decay between the teeth. We do them every couple of years.", "zh": "Bitewings。B-I-T-E 加 wings。就是看牙缝之间有没有蛀牙，我们大概两年拍一次。"},
+      {"s": "y", "en": "Okay, that's fine. But could the dentist let me know before doing anything extra, please?", "zh": "好的，可以。不过如果要做额外的项目，能请牙医先告诉我吗？"},
+      {"s": "o", "en": "Absolutely, he'll always run it past you first. And for your daughter, has she got the CDBS letter from Medicare? The Child Dental Benefits Schedule? If so, we'll just bulk bill her.", "zh": "当然，他一定会先跟你确认。至于你女儿，她有 Medicare 寄来的 CDBS 信吗？就是儿童牙科福利计划？有的话我们直接 bulk bill。"},
+      {"s": "y", "en": "I'm not sure. How can I check if she's eligible?", "zh": "我不确定。我怎么查她是否符合条件？"},
+      {"s": "o", "en": "Easiest way is to log into your Medicare account through myGov — it'll show up there. If not, no worries, we'll just put her through your fund instead.", "zh": "最简单是通过 myGov 登录你的 Medicare 账户，那里会显示。如果没有也没关系，就用你的保险报。"},
+      {"s": "y", "en": "Great, I'll check tonight. Oh, and one more thing — one of my bottom teeth has been a bit sensitive to cold water lately.", "zh": "好，我今晚查一下。哦，还有一件事——最近我下面有颗牙喝冷水有点酸。"},
+      {"s": "o", "en": "Good on ya for mentioning it. I'll pop a note in so he has a proper look. If it gets worse before then, give us a bell and we'll try and get you in sooner.", "zh": "你提出来很好。我加个备注让他仔细看看。如果在那之前加重了，给我们打电话，我们尽量早点安排你。"},
+      {"s": "y", "en": "Thanks. Could you send me a text with the times and the costs, so I've got it in writing?", "zh": "谢谢。能把时间和费用用短信发给我吗？这样我有书面记录。"},
+      {"s": "o", "en": "No dramas, I'll flick you a text now — just reply Y to confirm. And if you need to change it, we just need twenty-four hours' notice. Bring your health fund card on the day and we'll swipe it here.", "zh": "没问题，我现在就发短信——回 Y 确认就行。如果要改时间，需要提前 24 小时通知。当天带上保险卡，我们在这儿刷。"},
+      {"s": "y", "en": "Perfect. Thanks so much, Renee.", "zh": "太好了。非常感谢，Renee。"},
+      {"s": "o", "en": "Too easy. See you both on the sixteenth. Have a good arvo!", "zh": "小事一桩。16 号见你们俩。下午愉快！"}
+    ]
+  },
+  "rescue": [
+    {"en": "Sorry, could you say that again a bit slower?", "zh": "不好意思，能慢一点再说一遍吗？"},
+    {"en": "Sorry, what was that word? Could you spell it for me?", "zh": "不好意思，那个词是什么？能拼一下吗？"},
+    {"en": "Just to confirm, that's Wednesday the sixteenth at three forty-five?", "zh": "确认一下，是 16 号周三 3 点 45 吗？"},
+    {"en": "Could you let me know the cost before you do anything extra?", "zh": "做额外项目之前能先告诉我费用吗？"},
+    {"en": "Could you text me the details so I've got it in writing?", "zh": "能把细节短信发给我，好让我有书面记录吗？"}
+  ],
+  "checklist": [
+    "我能听懂 overdue、chockers、use it or lose it，知道对方在提醒额度年底清零",
+    "我请对方放慢语速，确认了诊所休息的日期（12 月 24 日至 1 月 5 日）",
+    "我约到了放学后前后连着的两个号，并完整复述了日期和时间",
+    "我听懂了 no gap 和 small gap / out of pocket 的区别，知道 bitewings 是什么",
+    "我问了孩子能否用 CDBS bulk bill，知道去 myGov 的 Medicare 账户查",
+    "我主动说出牙齿敏感，并请对方用短信确认时间和费用"
+  ]
+}
