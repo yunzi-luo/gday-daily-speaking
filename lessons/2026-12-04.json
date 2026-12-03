@@ -1,0 +1,312 @@
+{
+  "id": "2026-12-04",
+  "date": "2026-12-04",
+  "category": "社交",
+  "title": "朋友来电约周日去公园听圣诞颂歌晚会",
+  "titleEn": "Making plans for Carols by Candlelight with a friend",
+  "scene": [
+    "周五傍晚你刚接完孩子回家，朋友 Jess 打来电话。她家孩子和你家孩子在同一个游泳班，两家关系不错。她说这个周日晚上，社区在附近的 oval（椭圆形草地运动场）办 Carols by Candlelight（烛光圣诞颂歌晚会），问你们家要不要一起去。Jess 说话很快，一口气讲了几点开门、几点开唱、停车、天气、带什么吃的，还夹着 bag a spot、bring a plate、chockers、a stinker、glow sticks 这些词。",
+    "你的目标：① 听清楚时间、地点和怎么去（停车还是坐公交）；② 和 Jess 分工：谁去占位、谁带什么吃的喝的；③ 说明孩子第二天要上学，你们可能八点半左右先走，并请她把集合地点用短信发给你。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "本周日 12 月 6 日：5 点开门，7 点半开唱，大约 9 点结束（最后 Santa 出场）"
+    },
+    {
+      "k": "Where",
+      "v": "社区 oval，在 Wattle Street 那头；附近停车会爆满，建议坐公交或走路"
+    },
+    {
+      "k": "Meet",
+      "v": "5:45 在 canteen（小卖部）旁边的大门见；Jess 老公 Dave 5 点先去占位"
+    },
+    {
+      "k": "Bring",
+      "v": "你：野餐毯 + 一盘水果和饼干蘸酱；Jess：三明治和冰桶；场内禁酒；蜡烛 $2 一支（做慈善）"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "Carols by Candlelight",
+      "zh": "烛光圣诞颂歌晚会（澳洲 12 月常见的户外社区活动）",
+      "ex": "The local Carols by Candlelight is on this Sunday down at the oval."
+    },
+    {
+      "en": "the oval",
+      "zh": "椭圆形草地运动场（澳洲学校和社区常见，打板球、footy 用）",
+      "ex": "They set up the stage at the far end of the oval."
+    },
+    {
+      "en": "bag a spot",
+      "zh": "占个好位置",
+      "ex": "Dave's heading down early to bag a spot near the front."
+    },
+    {
+      "en": "rug / picnic rug",
+      "zh": "野餐毯（澳洲常说 rug，不一定说 blanket）",
+      "ex": "Just bring a rug and a couple of chairs if you've got them."
+    },
+    {
+      "en": "bring a plate",
+      "zh": "带一盘吃的来分享（不是真的只带一个空盘子）",
+      "ex": "Everyone's bringing a plate, so we'll have heaps of food."
+    },
+    {
+      "en": "chockers",
+      "zh": "挤满了、爆满",
+      "ex": "Parking gets absolutely chockers by six."
+    },
+    {
+      "en": "a stinker",
+      "zh": "特别热的一天",
+      "ex": "It's meant to be a bit of a stinker on Sunday — thirty-five."
+    },
+    {
+      "en": "cool change",
+      "zh": "（热天后的）降温冷锋",
+      "ex": "There's a cool change coming through around tea time."
+    },
+    {
+      "en": "glow sticks",
+      "zh": "荧光棒",
+      "ex": "They sell glow sticks for the kids — they go nuts for them."
+    },
+    {
+      "en": "gold coin donation",
+      "zh": "随意捐一两块硬币（一般 $1 或 $2）",
+      "ex": "Entry's free, but it's a gold coin donation for the candles."
+    },
+    {
+      "en": "head off / make a move",
+      "zh": "先走、准备离开",
+      "ex": "We might head off around half eight — school night."
+    },
+    {
+      "en": "a school night",
+      "zh": "第二天要上学的晚上",
+      "ex": "It's a school night, so we can't stay too late."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Hey! It's Jess — how're you going? You got a sec? Won't keep ya long.",
+      "sound": "how're you going 连成“hower-ya-goin'”，是“你好吗”；You got a sec = 你有空说几句吗；ya = you。",
+      "zh": "嘿！我是 Jess，最近好吗？有空吗？不会耽误你太久。",
+      "reply": "Hi Jess! Yeah, good thanks. I've got a few minutes — what's up?"
+    },
+    {
+      "en": "Are yous doing anything Sunday arvo? The carols are on down at the oval — reckon the kids'd be keen?",
+      "sound": "yous 是口语里的“你们”；Sunday arvo = 周日下午；reckon the kids'd be keen 连成“reckon-the-kids-d-be-keen”，'d = would。",
+      "zh": "你们周日下午有安排吗？oval 那边有圣诞颂歌晚会，你觉得孩子们会想去吗？",
+      "reply": "Oh, that sounds lovely! I don't think we've got anything on. What time does it start?"
+    },
+    {
+      "en": "Gates open at five, kicks off half seven, but honestly by six the place is chockers, so Dave's gonna duck down early and bag us a spot.",
+      "sound": "kicks off half seven = 7 点半开始；chockers = 爆满；duck down early = 提早去一趟；bag us a spot = 帮我们占位。整句信息量大，抓住数字 five / half seven / six。",
+      "zh": "五点开门，七点半开始，不过说实话六点就挤满了，所以 Dave 会早点过去帮我们占位。",
+      "reply": "Sorry, could you say the times again a bit slower? Gates at five and it starts at seven thirty?"
+    },
+    {
+      "en": "Don't bother driving — you'll be circling for ages. The bus drops you right out the front.",
+      "sound": "Don't bother driving = 别开车了（没必要）；circling for ages = 绕圈找车位找半天；right out the front = 就在大门口。",
+      "zh": "别开车了，你会绕半天找不到车位。公交就停在大门口。",
+      "reply": "Good tip. Which bus is it, and where do we get off?"
+    },
+    {
+      "en": "It's meant to be a stinker, but there's a cool change coming through, so chuck a jumper in just in case.",
+      "sound": "It's meant to be = 天气预报说；a stinker = 大热天；chuck a jumper in = 塞件毛衣/外套进包里。",
+      "zh": "天气预报说会很热，不过晚点有冷锋降温，所以包里塞件外套以防万一。",
+      "reply": "Okay, sunscreen and a jumper. Got it."
+    },
+    {
+      "en": "It's a dry event, so no grog, but the Lions Club do a sausage sizzle and the candles are a gold coin.",
+      "sound": "a dry event = 禁酒活动；grog = 酒（澳洲俚语）；sausage sizzle = 烤香肠夹面包，社区活动标配；a gold coin = 一两块钱硬币。",
+      "zh": "那是禁酒活动，不能带酒，不过 Lions Club 会卖烤香肠，蜡烛投一两块硬币就行。",
+      "reply": "No worries. Should I bring some cash, then?"
+    }
+  ],
+  "speech": {
+    "topic": "我在澳洲过的第一个“夏天的圣诞节”",
+    "paragraphs": [
+      "Before I moved to Australia, Christmas always meant cold weather for me. So my first Christmas here felt really strange. It was thirty-five degrees, people were wearing shorts and thongs, and everyone was talking about going to the beach.",
+      "A friend from my daughter's swimming class invited us to the local Carols by Candlelight. I had no idea what to expect. I thought it would be a church event, but it was actually a big community night at the oval. Families came early with picnic rugs, folding chairs and eskies full of food. Some kids were wearing Santa hats, and almost every child had glow sticks. We sat on our rug, ate sandwiches and watched the sky slowly turn pink.",
+      "When the sun went down, everyone lit a small candle and sang together. I didn't know most of the songs, but my friend shared her song sheet with me, and by the end I was singing too. Then Santa arrived on a fire truck, and the kids went absolutely crazy.",
+      "What I liked most was how relaxed it was. Nobody cared what you were wearing or how well you could sing. People just shared food, chatted with their neighbours and enjoyed the warm evening.",
+      "Now it's one of my favourite parts of the year. If you're new to Australia, my advice is simple: say yes when someone invites you, bring a plate to share, and don't worry about knowing the words. That's how you start to feel at home."
+    ],
+    "zh": "来澳洲之前，圣诞节对我来说就是冬天。所以第一个在澳洲过的圣诞节感觉很奇怪：35 度，大家穿短裤和人字拖，都在聊去海滩。女儿游泳班一位朋友邀请我们去参加社区的烛光圣诞颂歌晚会，我原以为是教堂活动，其实是在 oval 举办的大型社区晚会。各家早早带着野餐毯、折叠椅和装满食物的冰桶来，很多孩子戴圣诞帽、拿荧光棒。太阳下山后大家点上小蜡烛一起唱歌，我大部分歌都不会，朋友把歌词纸分给我看，到最后我也跟着唱了。Santa 坐着消防车出场，孩子们都疯了。我最喜欢的是那种轻松的气氛：没人在乎你穿什么、唱得好不好，大家分享食物、和邻居聊天、享受温暖的夜晚。现在这是我一年里最喜欢的时刻之一。给新来澳洲的人的建议：有人邀请就答应，带一盘吃的去分享，不会唱也别担心——这样慢慢就有家的感觉了。",
+    "patterns": [
+      {
+        "en": "I had no idea what to expect. I thought it would be ___, but it was actually ___.",
+        "zh": "我完全不知道会是什么样。我以为是……，结果其实是……"
+      },
+      {
+        "en": "What I liked most was how ___ it was.",
+        "zh": "我最喜欢的是它有多……"
+      },
+      {
+        "en": "Nobody cared ___ or ___.",
+        "zh": "没人在乎……或……"
+      },
+      {
+        "en": "If you're new to ___, my advice is simple: ___.",
+        "zh": "如果你刚来……，我的建议很简单：……"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Jess",
+      "role": "孩子游泳班同学的妈妈、你的朋友",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hey! It's Jess. How're you going? You got a sec? Won't keep ya long.",
+        "zh": "嘿！我是 Jess。最近好吗？有空吗？不会耽误你太久。"
+      },
+      {
+        "s": "y",
+        "en": "Hi Jess! Yeah, good thanks. I've just got home from school pick-up, so I've got a few minutes. What's up?",
+        "zh": "嗨 Jess！挺好的，谢谢。我刚接完孩子回家，有几分钟。什么事？"
+      },
+      {
+        "s": "o",
+        "en": "So, are yous doing anything Sunday arvo? The carols are on down at the oval, and I reckon the kids'd love it. Ruby's been banging on about it all week.",
+        "zh": "是这样，你们周日下午有安排吗？oval 那边有圣诞颂歌晚会，我觉得孩子们肯定喜欢。Ruby 一整个星期都在念叨这事。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, the Carols by Candlelight? That sounds lovely. I don't think we've got anything on. What time does it start?",
+        "zh": "哦，是烛光颂歌晚会吗？听起来很不错。我们应该没什么安排。几点开始？"
+      },
+      {
+        "s": "o",
+        "en": "Gates open at five, kicks off half seven, but honestly by six the place is chockers, so Dave's gonna duck down early and bag us a spot near the front.",
+        "zh": "五点开门，七点半开始，不过说实话六点就挤满了，所以 Dave 会早点过去，帮我们在前面占个位置。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? The gates open at five, and the singing starts at seven thirty?",
+        "zh": "不好意思，能慢一点再说一遍吗？五点开门，七点半开始唱？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, spot on. Five, then half seven. Santa usually rocks up right at the end, around nine-ish.",
+        "zh": "对，没错。五点，然后七点半。Santa 一般最后才来，大概九点左右。"
+      },
+      {
+        "s": "y",
+        "en": "Great. Should we drive? I'm not sure about parking around there.",
+        "zh": "好的。我们要开车去吗？我不太清楚那边好不好停车。"
+      },
+      {
+        "s": "o",
+        "en": "Nah, don't bother driving, you'll be circling for ages. The number two-two-five drops you right out the front, or it's a fifteen-minute walk from yours.",
+        "zh": "不用，别开车了，你会绕半天找车位。225 路公交就停在大门口，或者从你家走过来十五分钟。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean the two-two-five bus? And it stops right at the oval?",
+        "zh": "确认一下，你是说 225 路公交？它就停在 oval 门口？"
+      },
+      {
+        "s": "o",
+        "en": "That's the one. Get off at the stop after the shops. Then we'll meet you by the canteen gate at quarter to six. Dave'll have the big blue gazebo up, you can't miss it.",
+        "zh": "就是那趟。在商店后面那一站下车。然后我们五点四十五在小卖部旁边的大门接你们。Dave 会搭那个蓝色大遮阳棚，很显眼。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect. Quarter to six at the canteen gate. What should I bring? I'm happy to bring a plate.",
+        "zh": "太好了。五点四十五，小卖部那个门。我该带什么？我可以带一盘吃的。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, legend. Maybe some fruit, or a bit of dip and crackers? I'll do sandwiches and chuck some drinks in the esky. Oh, and it's a dry event, so no grog, sorry!",
+        "zh": "啊，你太好了。带点水果，或者蘸酱配饼干？我做三明治，再往冰桶里放些饮料。哦对了，那是禁酒活动，不能带酒，抱歉啦！"
+      },
+      {
+        "s": "y",
+        "en": "No worries, fruit and dip sounds easy. I'll bring our picnic rug too. Do we need tickets or anything?",
+        "zh": "没关系，水果和蘸酱很简单。我也带上我们的野餐毯。需要买票什么的吗？"
+      },
+      {
+        "s": "o",
+        "en": "Nope, it's free. The candles are a gold coin donation, and they sell glow sticks for the kids, so bring a bit of cash. The Lions Club do a sausage sizzle as well.",
+        "zh": "不用，免费的。蜡烛是投一两块硬币捐款，他们还卖给孩子的荧光棒，所以带点现金。Lions Club 还会卖烤香肠。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, what's a gold coin donation? Is that like one or two dollars?",
+        "zh": "不好意思，gold coin donation 是什么？是一两块钱的意思吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, exactly, a one or two dollar coin. Oh, and it's meant to be a stinker on Sunday, but there's a cool change coming through later, so chuck a jumper in just in case. And sunscreen, obviously.",
+        "zh": "对，就是一块或两块的硬币。哦还有，天气预报说周日会很热，不过晚点有冷锋降温，所以包里塞件外套以防万一。防晒霜当然也要带。"
+      },
+      {
+        "s": "y",
+        "en": "Got it, sunscreen and a jumper. One thing, though. It's a school night, so we might need to head off around half eight. Is that okay?",
+        "zh": "明白，防晒霜和外套。不过有一点：第二天要上学，我们可能八点半左右就得先走。可以吗？"
+      },
+      {
+        "s": "o",
+        "en": "Course, totally fine. Mind you, the kids'll be gutted if they miss Santa. He comes in on the CFS truck. Maybe see how they're going on the night?",
+        "zh": "当然，完全没问题。不过要是错过 Santa，孩子们会很失望。他是坐 CFS 消防车来的。到时候看孩子们状态再说？"
+      },
+      {
+        "s": "y",
+        "en": "Yeah, good idea. We'll play it by ear. Could you text me where to meet, just so I don't get lost?",
+        "zh": "好主意，到时候看情况。能把集合地点短信发给我吗？免得我找不到。"
+      },
+      {
+        "s": "o",
+        "en": "Yep, I'll flick you a message tonight with the bus stop and a pin. Can't wait! It'll be a good night.",
+        "zh": "好，我今晚给你发消息，附上公交站和定位。好期待！会是个很棒的晚上。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks so much for asking us, Jess. See you Sunday!",
+        "zh": "太谢谢你叫上我们了，Jess。周日见！"
+      },
+      {
+        "s": "o",
+        "en": "No worries at all. See ya then! Bye!",
+        "zh": "不客气。到时见！拜拜！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能慢一点再说一遍吗？"
+    },
+    {
+      "en": "Sorry, what does that mean? I haven't heard that one before.",
+      "zh": "不好意思，那是什么意思？我以前没听过这个说法。"
+    },
+    {
+      "en": "Just to confirm, we're meeting at quarter to six at the canteen gate?",
+      "zh": "确认一下，我们五点四十五在小卖部那个门见，对吗？"
+    },
+    {
+      "en": "Could you spell the name of the street for me?",
+      "zh": "能帮我拼一下那条街的名字吗？"
+    },
+    {
+      "en": "Could you text me the details so I don't forget?",
+      "zh": "能把细节短信发给我吗？免得我忘了。"
+    }
+  ],
+  "checklist": [
+    "我听懂了 How're you going、yous、Sunday arvo、reckon 这些口语，自然地回应了寒暄",
+    "我请 Jess 放慢语速，确认了三个时间：五点开门、七点半开唱、五点四十五集合",
+    "我听懂了 chockers、bag a spot、don't bother driving，知道该坐公交去",
+    "我主动说可以 bring a plate，并和对方分好了带什么",
+    "我问懂了 gold coin donation、a dry event、a stinker 和 cool change 的意思",
+    "我礼貌地说明 school night 要提前走，并请对方用短信发集合地点"
+  ]
+}
