@@ -1,0 +1,322 @@
+{
+ "id": "2026-12-05",
+ "date": "2026-12-05",
+ "category": "孩子学校/幼儿园",
+ "title": "打给学校课后班订暑假托管名额",
+ "titleEn": "Booking summer vacation care with the school's OSHC",
+ "scene": [
+  "学校这学期还剩两周就放暑假了，一放就是六七个星期，你和另一半一月份都要上班。学校的 OSHC（课前课后托管班）假期会办 vacation care（假期托管），这周刚开放预订，听说名额抢得很快。你在 app 上看不太明白日期和收费，于是给 OSHC 协调员 Kylie 打电话。Kylie 人很热情，但说话很快，一口气讲了开放日期、哪天有外出活动、收费、补贴、取消规定，还夹着 chockers、excursion day、the gap、no hat no play 这些说法。",
+  "你的目标：① 订下 1 月 12、13、14 日和 19、20、21 日共 6 天，听清楚哪天满员、哪天要另外交钱；② 弄懂每天费用、托儿补贴（CCS）扣完后自己大概付多少、取消要提前几天；③ 问清楚每天几点到几点、要带什么，并请她把确认发到邮箱。"
+ ],
+ "facts": [
+  {
+   "k": "Dates",
+   "v": "Vacation care 1 月 5 日–23 日开放，圣诞到新年关门；你想订 1/12–14、1/19–21"
+  },
+  {
+   "k": "Hours",
+   "v": "早 7:30 到晚 6:00；晚接每分钟罚 $1"
+  },
+  {
+   "k": "Fees",
+   "v": "每天 $72（扣 CCS 前）；1/13 去动物园 excursion 另加 $20；扣完补贴自付约 $25/天"
+  },
+  {
+   "k": "Rules",
+   "v": "取消需提前 7 天，否则照收全费；自带午餐和两份点心（无坚果）、水壶、宽檐帽"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "OSHC (Out of School Hours Care)",
+   "zh": "学校的课前课后托管班，口语常读成“Osh-see”",
+   "ex": "She goes to OSHC after school on Mondays and Wednesdays."
+  },
+  {
+   "en": "vacation care",
+   "zh": "假期托管（学校放假时 OSHC 办的全天托管）",
+   "ex": "Vacation care bookings for January opened on Monday."
+  },
+  {
+   "en": "booked out / chockers",
+   "zh": "订满了 / 爆满（chockers 是澳洲口语）",
+   "ex": "Sorry, the fourteenth is already booked out."
+  },
+  {
+   "en": "put you on the waitlist",
+   "zh": "把你放进候补名单",
+   "ex": "I can put you on the waitlist in case someone drops out."
+  },
+  {
+   "en": "excursion / incursion",
+   "zh": "外出活动 / 请人到学校来办的活动",
+   "ex": "Tuesday's an excursion to the zoo, and Friday's a science incursion."
+  },
+  {
+   "en": "Child Care Subsidy (CCS)",
+   "zh": "政府托儿补贴，直接从账单里扣",
+   "ex": "The CCS comes off the daily fee automatically."
+  },
+  {
+   "en": "the gap (fee)",
+   "zh": "扣完补贴后你自己要付的差额",
+   "ex": "After the subsidy, the gap's about twenty-five bucks a day."
+  },
+  {
+   "en": "linked to your enrolment",
+   "zh": "（补贴）和孩子的托管注册关联上",
+   "ex": "Make sure your CRN is linked to your enrolment, or you'll pay the full fee."
+  },
+  {
+   "en": "give seven days' notice",
+   "zh": "提前七天通知",
+   "ex": "If you need to cancel, just give us seven days' notice."
+  },
+  {
+   "en": "be charged the full fee",
+   "zh": "被收全额费用",
+   "ex": "Late cancellations are charged the full fee."
+  },
+  {
+   "en": "no hat, no play",
+   "zh": "没戴帽子不能去户外玩（澳洲学校防晒规定）",
+   "ex": "It's no hat, no play, so please pack a broad-brim hat."
+  },
+  {
+   "en": "nut-free",
+   "zh": "不含坚果（学校常规要求）",
+   "ex": "We're a nut-free centre, so no peanut butter sandwiches."
+  }
+ ],
+ "listening": [
+  {
+   "en": "OSHC, Kylie speaking — how can I help?",
+   "sound": "OSHC 读成“Osh-see”，第一次听很容易以为是人名；Kylie speaking 是接电话时报自己名字。",
+   "zh": "课后托管班，我是 Kylie，有什么可以帮你？",
+   "reply": "Hi Kylie, I'm calling about booking vacation care for January."
+  },
+  {
+   "en": "Yeah, look, it's been absolutely chockers this week — the fourteenth's already booked out, I'm afraid.",
+   "sound": "Yeah, look 是开场填充词，没实际意思；absolutely chockers 连读成“absolu'ly-chockers”，t 被吞掉 = 非常满；the fourteenth's = the fourteenth is。",
+   "zh": "嗯，这周真的爆满了，恐怕 14 号已经订满了。",
+   "reply": "Oh, no worries. Could you put her on the waitlist for that day?"
+  },
+  {
+   "en": "Tuesdee's an excursion day, so that's an extra twenty on top, and they'll need to be here by half eight sharp 'cause the bus leaves at quarter to.",
+   "sound": "Tuesdee = Tuesday（澳洲口音）；an extra twenty on top = 另外再加 20 块；half eight sharp = 8 点半准时；'cause = because；quarter to = 差一刻（这里指 8:45）。",
+   "zh": "周二是外出活动日，要另加 20 块，而且 8 点半必须到，因为大巴 8:45 出发。",
+   "reply": "Just to confirm, drop-off by eight thirty on the thirteenth, and it's twenty dollars extra?"
+  },
+  {
+   "en": "Is your CRN linked to her enrolment? Otherwise you'll cop the full seventy-two a day till it's sorted.",
+   "sound": "CRN = Customer Reference Number（Centrelink 客户号）；cop 在这里是“得承受、得付”；seventy-two 别听成 seventeen-two；till it's sorted = 直到弄好。",
+   "zh": "你的 CRN 和她的托管注册关联了吗？不然弄好之前你每天得付全价 72 块。",
+   "reply": "I think so, but could you double-check on your end?"
+  },
+  {
+   "en": "Pack a lunch, two snacks — nut-free, mind — a drink bottle and a hat. It's no hat, no play.",
+   "sound": "nut-free, mind 里的 mind 是“注意哦”的语气词；drink bottle = 水壶；no hat, no play 连读很快，像一个词。",
+   "zh": "带一份午餐、两份点心——注意不能有坚果——一个水壶和一顶帽子。没帽子不能出去玩。",
+   "reply": "Got it. Does it need to be a particular kind of hat?"
+  },
+  {
+   "en": "Righto, I'll pop that through and you should get a confirmation email in the next half hour or so.",
+   "sound": "Righto = 好的；pop that through 连读“pop-tha'-through”= 把预订提交；half hour or so = 半小时左右。",
+   "zh": "好嘞，我把它提交了，你半小时左右应该会收到确认邮件。",
+   "reply": "Perfect, thanks so much for your help, Kylie."
+  }
+ ],
+ "speech": {
+  "topic": "我们家怎么安排漫长的暑假",
+  "paragraphs": [
+   "In Australia, the summer school holidays are really long — about six or seven weeks. When my daughter started school, I was excited for her, but I was also a bit worried. Both of us work full-time, so who was going to look after her for all those weeks?",
+   "In the first year, we tried to do everything ourselves. My partner took two weeks off, I took one week, and a friend helped us for a few days. It worked, but by the end of January we were exhausted, and we had no leave left for the rest of the year.",
+   "This year we're doing it differently. I've booked six days of vacation care at her school's OSHC. The staff are lovely, and she already knows them from after-school care. They have a different activity every day — one day there's an excursion to the zoo, and another day someone comes in to run a science show. She actually thinks it's more fun than staying home with me!",
+   "The cost is not small, but the Child Care Subsidy helps a lot. I also learned that you need to book early, because popular days fill up in just a few days.",
+   "For the other weeks, we'll mix things up. We'll take some annual leave, go to the beach, and maybe swap a few days with another family. My tip for other parents is simple: make a plan in early December, book vacation care as soon as it opens, and don't try to do it all on your own."
+  ],
+  "zh": "澳洲的暑假很长，大概六七个星期。女儿刚上学时我既高兴又有点担心：我们俩都全职上班，谁来看孩子？第一年我们全靠自己：另一半请了两周假，我请了一周，朋友帮了几天。虽然撑过去了，但到一月底我们都累坏了，全年的假也用光了。今年换个办法：我在学校的 OSHC 订了六天假期托管。老师都很好，女儿平时上课后班就认识他们。每天活动都不一样，有一天去动物园，有一天有人来做科学表演，她觉得比在家陪我还好玩。费用不低，但托儿补贴帮了很大忙；也学到要早订，热门日子几天就满。其他几周我们会混着安排：休年假、去海边，也许和别的家庭轮流帮忙带孩子。我给其他家长的建议：十二月初就做计划，假期托管一开放就订，别想着全靠自己。",
+  "patterns": [
+   {
+    "en": "Both of us work ___, so who was going to ___?",
+    "zh": "说明家里的实际困难"
+   },
+   {
+    "en": "This year we're doing it differently. I've ___.",
+    "zh": "讲今年换了什么新办法"
+   },
+   {
+    "en": "I also learned that you need to ___, because ___.",
+    "zh": "分享学到的经验和原因"
+   },
+   {
+    "en": "My tip for other parents is simple: ___.",
+    "zh": "最后给别人一个建议"
+   }
+  ]
+ },
+ "dialogue": {
+  "other": {
+   "name": "Kylie",
+   "role": "学校 OSHC（课后托管班）协调员",
+   "voice": "f"
+  },
+  "lines": [
+   {
+    "s": "o",
+    "en": "OSHC, Kylie speaking — how can I help?",
+    "zh": "课后托管班，我是 Kylie，有什么可以帮你？"
+   },
+   {
+    "s": "y",
+    "en": "Hi Kylie. I'm calling about vacation care in January. My daughter Mia is in Year One, and she already comes to after-school care on Mondays.",
+    "zh": "你好 Kylie。我想问一月份假期托管的事。我女儿 Mia 上一年级，她周一已经在这里上课后班了。"
+   },
+   {
+    "s": "o",
+    "en": "Oh, Mia! Yeah, she's a sweetheart. Righto, so the program's up on the app now. We're open from the fifth to the twenty-third, closed over Christmas and New Year. What days were you after?",
+    "zh": "哦，Mia！她可乖了。好的，假期活动安排已经放到 app 上了。我们 5 号到 23 号开，圣诞和新年期间关门。你想订哪几天？"
+   },
+   {
+    "s": "y",
+    "en": "I was hoping to book the twelfth, thirteenth and fourteenth, and then the nineteenth, twentieth and twenty-first.",
+    "zh": "我想订 12、13、14 号，然后是 19、20、21 号。"
+   },
+   {
+    "s": "o",
+    "en": "Yeah, look, it's been absolutely chockers this week — the fourteenth's already booked out, I'm afraid. Everything else should be fine, though.",
+    "zh": "嗯，这周真的爆满了，恐怕 14 号已经订满了。其他几天应该都没问题。"
+   },
+   {
+    "s": "y",
+    "en": "Oh, that's a shame. Could you put her on the waitlist for the fourteenth?",
+    "zh": "哦，真可惜。能把她放进 14 号的候补名单吗？"
+   },
+   {
+    "s": "o",
+    "en": "Yep, no worries. People drop out all the time, so there's a fair chance. I'll give you a buzz if a spot comes up. Now, Tuesdee's an excursion day, so that's an extra twenty on top, and they'll need to be here by half eight sharp 'cause the bus leaves at quarter to.",
+    "zh": "好的，没问题。经常有人退，所以机会挺大的。有空位我给你打电话。还有，周二是外出活动日，要另加 20 块，而且 8 点半必须到，因为大巴 8:45 出发。"
+   },
+   {
+    "s": "y",
+    "en": "Sorry, could you say that again a bit slower? Which day is the excursion?",
+    "zh": "不好意思，能说慢一点再讲一遍吗？哪天是外出活动？"
+   },
+   {
+    "s": "o",
+    "en": "Sorry, I'm talking a hundred miles an hour! Tuesday the thirteenth. They're going to the zoo. It's twenty dollars extra, and drop-off is by eight thirty.",
+    "zh": "不好意思，我说太快了！13 号周二。他们去动物园。另加 20 块，8 点半前送到。"
+   },
+   {
+    "s": "y",
+    "en": "Got it. Just to confirm, drop-off by eight thirty on the thirteenth, and it's twenty dollars extra? And how much is a normal day?",
+    "zh": "明白了。确认一下：13 号 8 点半前送到，另加 20 块，对吗？那平常一天多少钱？"
+   },
+   {
+    "s": "o",
+    "en": "Spot on. It's seventy-two a day before the subsidy. Is your CRN linked to her enrolment? Otherwise you'll cop the full seventy-two a day till it's sorted.",
+    "zh": "完全正确。扣补贴前每天 72。你的 CRN 和她的托管注册关联了吗？不然弄好之前你每天得付全价 72 块。"
+   },
+   {
+    "s": "y",
+    "en": "I think so, because we already get the subsidy for after-school care. Could you double-check on your end?",
+    "zh": "我觉得关联了，因为课后班我们已经在拿补贴了。你能在你那边再查一下吗？"
+   },
+   {
+    "s": "o",
+    "en": "Bear with me... yep, all linked. So for your family, the gap works out roughly twenty-five bucks a day, give or take.",
+    "zh": "稍等……对，都关联好了。按你们家的情况，扣完补贴自付大约每天 25 块左右。"
+   },
+   {
+    "s": "y",
+    "en": "That's good to know. What happens if we need to cancel a day?",
+    "zh": "好的。如果我们要取消某一天怎么办？"
+   },
+   {
+    "s": "o",
+    "en": "Just give us seven days' notice through the app. Anything later than that and you'll be charged the full fee, unless she's crook and you've got a doctor's certificate.",
+    "zh": "在 app 上提前七天通知就行。晚于七天就要收全费，除非她病了而且有医生证明。"
+   },
+   {
+    "s": "y",
+    "en": "Sorry, what does 'crook' mean?",
+    "zh": "不好意思，crook 是什么意思？"
+   },
+   {
+    "s": "o",
+    "en": "Oh, sorry — sick. If she's sick.",
+    "zh": "哦，抱歉——就是生病。如果她生病了。"
+   },
+   {
+    "s": "y",
+    "en": "Ah, okay, thanks. And what are the hours, and what does she need to bring?",
+    "zh": "啊，好的，谢谢。那几点到几点？她要带什么？"
+   },
+   {
+    "s": "o",
+    "en": "We're open seven thirty till six. Late pick-up's a dollar a minute, just so you know. Pack a lunch, two snacks — nut-free, mind — a drink bottle and a hat. It's no hat, no play.",
+    "zh": "早上 7:30 到晚上 6 点。顺便说一下，晚接每分钟一块钱。带一份午餐、两份点心——注意不能有坚果——一个水壶和一顶帽子。没帽子不能出去玩。"
+   },
+   {
+    "s": "y",
+    "en": "Does it need to be a particular kind of hat?",
+    "zh": "帽子有特别要求吗？"
+   },
+   {
+    "s": "o",
+    "en": "Broad-brim or a legionnaire hat. Her school one's perfect.",
+    "zh": "宽檐帽或者后面带遮颈布的帽子。她学校那顶就很好。"
+   },
+   {
+    "s": "y",
+    "en": "Great. Could you send me an email to confirm the days and the waitlist?",
+    "zh": "太好了。能给我发封邮件确认这几天和候补的事吗？"
+   },
+   {
+    "s": "o",
+    "en": "Righto, I'll pop that through and you should get a confirmation email in the next half hour or so. Anything else I can help with?",
+    "zh": "好嘞，我把它提交了，你半小时左右应该会收到确认邮件。还有别的需要帮忙吗？"
+   },
+   {
+    "s": "y",
+    "en": "No, that's everything. Thanks so much for your help, Kylie. Have a good weekend.",
+    "zh": "没有了，就这些。非常感谢你的帮忙，Kylie。周末愉快。"
+   },
+   {
+    "s": "o",
+    "en": "You too! Tell Mia we'll see her on the twelfth. Bye now!",
+    "zh": "你也是！跟 Mia 说 12 号见。拜拜！"
+   }
+  ]
+ },
+ "rescue": [
+  {
+   "en": "Sorry, could you say that again a bit slower?",
+   "zh": "不好意思，能说慢一点再讲一遍吗？"
+  },
+  {
+   "en": "Sorry, what does that word mean?",
+   "zh": "不好意思，那个词是什么意思？"
+  },
+  {
+   "en": "Just to confirm, you mean ___?",
+   "zh": "确认一下，你的意思是 ___ 吗？"
+  },
+  {
+   "en": "Could you spell that for me, please?",
+   "zh": "能帮我拼一下吗？"
+  },
+  {
+   "en": "Could you send me an email to confirm the details?",
+   "zh": "能发封邮件确认一下细节吗？"
+  }
+ ],
+ "checklist": [
+  "我能说清楚要订哪几天（the twelfth, thirteenth…），并听懂哪天 booked out",
+  "听到 chockers / booked out 时，我能马上请她 put her on the waitlist",
+  "我听懂了 excursion day 要另加多少钱、几点前必须到（half eight sharp / quarter to）",
+  "我能问清楚扣完 CCS 后的 gap，以及取消要提前几天、否则 charged the full fee",
+  "遇到 crook 这类听不懂的词，我能礼貌地问意思，而不是假装听懂",
+  "结束前我请对方发邮件确认，并礼貌道别"
+ ]
+}

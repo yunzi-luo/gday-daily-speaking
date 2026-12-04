@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "lessons": [
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "category": "孩子学校/幼儿园",
+      "title": "打给学校课后班订暑假托管名额",
+      "titleEn": "Booking summer vacation care with the school's OSHC"
+    },
     {
       "id": "2026-12-04",
       "date": "2026-12-04",
