@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "lessons": [
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "category": "日常",
+      "title": "修车厂来电说刹车要换，问清报价再批准",
+      "titleEn": "Approving extra work during your car's logbook service"
+    },
     {
       "id": "2026-12-05",
       "date": "2026-12-05",

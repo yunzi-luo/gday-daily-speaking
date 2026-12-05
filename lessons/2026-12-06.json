@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "category": "日常",
+  "title": "修车厂来电说刹车要换，问清报价再批准",
+  "titleEn": "Approving extra work during your car's logbook service",
+  "scene": [
+    "早上你把家里的车送到附近的修车厂 Prospect Auto 做 60,000 公里的 logbook service（按保养手册做的定期保养），报价 $389，说好下午 4 点取车。中午你正在上班，修车师傅 Gav 打来电话：车升起来检查时发现了几个问题，想先问你同不同意再动手。Gav 很友好，但说话快、口音重，满嘴 up on the hoist、had a squiz、three mil、muck around、ballpark、all up 这类修车厂常用说法，还习惯把车叫做 “she/her”。",
+    "你的目标：① 听懂哪些问题是急的（前刹车片和刹车盘）、哪些可以先等等（后轮胎、雨刮），只批准该做的；② 听清并复述价格：额外多少钱、一共多少钱；③ 问清楚取车时间有没有变、几点关门、来不及怎么拿钥匙，并请他先把报价用短信或邮件发给你确认。"
+  ],
+  "facts": [
+    {
+      "k": "Service",
+      "v": "60,000 km logbook service，原报价 $389，原定下午 4 点取车"
+    },
+    {
+      "k": "Extra work",
+      "v": "前刹车片只剩约 3 mm + 刹车盘磨损：换掉共 $420（含零件和人工）→ 合计 $809"
+    },
+    {
+      "k": "Can wait",
+      "v": "后轮胎还能用一两个月，要留意；雨刮换新 $45（你决定自己换）"
+    },
+    {
+      "k": "Pick-up",
+      "v": "改为约 5 点好，5:30 关门；来不及可用门口 after-hours key safe，密码短信发你"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "logbook service",
+      "zh": "按保养手册做的定期保养（做了才不影响保修）",
+      "ex": "I booked the car in for its 60,000 k logbook service."
+    },
+    {
+      "en": "book the car in",
+      "zh": "预约把车送去修/保养",
+      "ex": "Can I book the car in for Monday morning?"
+    },
+    {
+      "en": "up on the hoist",
+      "zh": "车被升降机抬起来了（正在检查）",
+      "ex": "We've got her up on the hoist now."
+    },
+    {
+      "en": "brake pads / rotors",
+      "zh": "刹车片 / 刹车盘",
+      "ex": "The front brake pads and rotors need replacing."
+    },
+    {
+      "en": "three mil",
+      "zh": "三毫米（mil = millimetres，口语）",
+      "ex": "There's only about three mil left on the pads."
+    },
+    {
+      "en": "don't muck around with it",
+      "zh": "别拖着/别不当回事（尤其安全问题）",
+      "ex": "It's your brakes, so I wouldn't muck around with it."
+    },
+    {
+      "en": "ballpark / all up",
+      "zh": "大概数 / 加起来总共",
+      "ex": "Ballpark, it's about four-twenty, so all up you're looking at eight-oh-nine."
+    },
+    {
+      "en": "parts and labour",
+      "zh": "零件费加人工费",
+      "ex": "That price includes parts and labour."
+    },
+    {
+      "en": "get the go-ahead",
+      "zh": "得到批准再开工",
+      "ex": "I didn't want to start until I got the go-ahead from you."
+    },
+    {
+      "en": "hold off on (something)",
+      "zh": "先暂缓某事",
+      "ex": "I'll hold off on the tyres until after Christmas."
+    },
+    {
+      "en": "wear bars",
+      "zh": "轮胎磨损标记（磨到这里就该换胎）",
+      "ex": "Your rear tyres are getting close to the wear bars."
+    },
+    {
+      "en": "stamp the logbook",
+      "zh": "在保养手册上盖章/记录（证明按时保养）",
+      "ex": "I'll stamp the logbook, so your warranty's all sweet."
+    }
+  ],
+  "listening": [
+    {
+      "en": "G'day, it's Gav from Prospect Auto — have you got a sec? It's about your Mazda.",
+      "sound": "G'day 读“g'die”；have you got a sec 连成“av-ya-gotta-sec”，意思是“你现在方便说两句吗”；修车厂打来通常先报店名。",
+      "zh": "你好，我是 Prospect Auto 的 Gav，你现在方便吗？是关于你的马自达。",
+      "reply": "Hi Gav, yes, I've got a minute. Is everything OK with the car?"
+    },
+    {
+      "en": "So we've got her up on the hoist and had a bit of a squiz underneath, and look, the front pads are getting pretty low.",
+      "sound": "her 指车（澳洲人常把车、船叫 she/her）；had a bit of a squiz 连读“hadda-bit-uv-a-squiz”= 看了一眼；look 是填充词，后面通常是坏消息。",
+      "zh": "我们把车升起来，在底下看了一下，嗯，前刹车片磨得挺薄了。",
+      "reply": "Oh, OK. How bad is it?"
+    },
+    {
+      "en": "I wouldn't muck around with it — another month of school runs and you'll be metal on metal.",
+      "sound": "wouldn't muck around 连读“wudn-muck-a-round”；school runs = 接送孩子上下学的车程；metal on metal = 刹车片磨光，金属直接摩擦，很危险也更贵。",
+      "zh": "我建议别拖——再开一个月接送孩子，就要磨到金属对金属了。",
+      "reply": "I see. Is it safe to drive for a few more weeks?"
+    },
+    {
+      "en": "Ballpark, you're lookin' at about four-twenty for pads and rotors, parts and labour.",
+      "sound": "lookin' at 吞掉 g；four-twenty = $420（澳洲人说价钱常省掉 hundred 和 dollars）；parts and labour = 含零件和人工。",
+      "zh": "大概来说，换刹车片和刹车盘要 420 块左右，含零件和人工。",
+      "reply": "Just to confirm, that's four hundred and twenty dollars on top of the service?"
+    },
+    {
+      "en": "There's a couple of months left in 'em, but I'd keep an eye on 'em.",
+      "sound": "in 'em / on 'em：them 弱读成“um”，听起来像“innum”“onnum”；a couple of months left = 还能用一两个月。",
+      "zh": "（轮胎）还能撑一两个月，不过我建议你留意着点。",
+      "reply": "Thanks, I'll hold off on the tyres for now."
+    },
+    {
+      "en": "She'll be ready fiveish — if you can't make it, no dramas, I'll text ya the code for the key safe.",
+      "sound": "fiveish = 五点左右；no dramas = 没问题；text ya = text you；key safe = 门口放钥匙的密码箱。",
+      "zh": "大概五点能好——你赶不过来也没关系，我把钥匙箱密码发短信给你。",
+      "reply": "Great. I should be there just after five."
+    }
+  ],
+  "speech": {
+    "topic": "我这个“不懂车的人”怎么照顾家里的车",
+    "paragraphs": [
+      "I'm not a car person at all. Before I moved to Australia, I didn't even drive. Now I drive almost every day — to work, to the shops, and to school pick-up — so I've had to learn how to look after our car, even though I still don't really understand engines.",
+      "My first rule is simple: never miss a logbook service. Our car gets a service every twelve months or every ten thousand kilometres. I put a reminder in my phone, and I always book the car in about two weeks early, because the good workshops get busy, especially before Christmas.",
+      "My second rule is: always ask for a quote before they start any extra work. The first time a mechanic called me, he talked so fast that I just said yes to everything. Later I realised I had paid for things that could have waited. Now I ask three questions: Is it urgent? How much is it, all up? Can it wait a month or two?",
+      "My third rule is to find one mechanic I trust and stick with him. Our local workshop is small, but they explain things clearly, and they never push me to buy things I don't need. When they say something is a safety issue, like the brakes, I listen.",
+      "Looking after a car here is not cheap, but it's much cheaper than a breakdown on the freeway with two kids in the back. So my advice to other people who aren't car people is: keep it simple, ask questions, and don't be shy about asking the mechanic to slow down."
+    ],
+    "zh": "我完全不是懂车的人，来澳洲之前甚至不开车。现在几乎每天都开：上班、买东西、接孩子，所以虽然还是不太懂发动机，也只好学着照顾家里的车。第一条规矩：按保养手册保养，一次都不漏。我们的车每 12 个月或每一万公里保养一次，我在手机里设了提醒，每次都提前两周左右预约，因为好的修车厂很忙，圣诞前尤其如此。第二条：额外做任何项目前一定先要报价。第一次修车师傅打电话给我，他说得太快，我什么都答应了，后来才发现有些项目其实可以等。现在我会问三个问题：急不急？总共多少钱？能不能等一两个月？第三条：找一个信得过的修车师傅一直用下去。我们附近的修车厂不大，但解释得很清楚，从不硬推我买不需要的东西；他们说是安全问题（比如刹车）时，我就听。在这里养车不便宜，但比在高速上带着两个孩子抛锚便宜多了。所以我给其他不懂车的人的建议是：简单点，多提问，别不好意思请修车师傅说慢一点。",
+    "patterns": [
+      {
+        "en": "I'm not a ___ person at all, but ___.",
+        "zh": "先承认自己不擅长某事，再说现在的情况"
+      },
+      {
+        "en": "My first rule is simple: ___.",
+        "zh": "按条列出自己的做法（first / second / third rule）"
+      },
+      {
+        "en": "Later I realised ___, so now I ___.",
+        "zh": "讲一次教训和之后的改变"
+      },
+      {
+        "en": "It's not cheap, but it's much cheaper than ___.",
+        "zh": "权衡花费和好处"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Gav",
+      "role": "修车厂机修师傅",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "G'day, it's Gav from Prospect Auto. Have you got a sec? It's about your Mazda.",
+        "zh": "你好，我是 Prospect Auto 的 Gav。你现在方便吗？是关于你的马自达。"
+      },
+      {
+        "s": "y",
+        "en": "Hi Gav, yes, I've got a minute. Is everything OK with the car?",
+        "zh": "你好 Gav，方便，我有几分钟。车没什么问题吧？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, yeah, nothing major. So we've got her up on the hoist, we've done most of the logbook service, and we had a bit of a squiz underneath while we were there. Couple of things I just wanted to run past you before we go any further.",
+        "zh": "嗯，没什么大事。车已经升起来了，手册保养大部分做完了，顺便在底下看了看。有几件事想先跟你说一下，再决定要不要继续做。"
+      },
+      {
+        "s": "y",
+        "en": "Sure, go ahead.",
+        "zh": "好的，你说。"
+      },
+      {
+        "s": "o",
+        "en": "Righto. So the front brake pads are getting pretty low — we're down to about three mil, and the rotors have got a bit of a lip on 'em. Honestly, I wouldn't muck around with it. Another month or so of school runs and you'll be metal on metal, and then it gets a lot dearer.",
+        "zh": "好。前刹车片磨得挺薄了，只剩三毫米左右，刹车盘边上也磨出了一道棱。说实话，我建议别拖。再接送孩子开一个月，就磨到金属对金属了，到时候修起来贵得多。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? The pads are at three... what?",
+        "zh": "不好意思，能说慢一点再讲一遍吗？刹车片剩三……什么？"
+      },
+      {
+        "s": "o",
+        "en": "No worries. Three millimetres. New pads are about ten or twelve, so they're nearly worn out. And the rotors — that's the metal discs the pads squeeze — they're worn as well, so I'd replace the lot on the front.",
+        "zh": "没问题。三毫米。新刹车片大概十到十二毫米，所以快磨完了。还有刹车盘，就是刹车片夹住的那个金属盘，也磨损了，所以我建议前面的全换。"
+      },
+      {
+        "s": "y",
+        "en": "OK, that makes sense. How much would that be, roughly?",
+        "zh": "好，明白了。大概要多少钱？"
+      },
+      {
+        "s": "o",
+        "en": "Ballpark, you're lookin' at about four-twenty for pads and rotors, parts and labour. That's on top of the service.",
+        "zh": "大概 420 块，刹车片加刹车盘，含零件和人工。这是保养费之外另加的。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean four hundred and twenty dollars extra, so the total would be around eight hundred?",
+        "zh": "确认一下，你是说额外 420 块，所以总共大概 800 块？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, spot on. The service is three-eighty-nine, so all up you're lookin' at eight-oh-nine.",
+        "zh": "对，没错。保养是 389，加起来一共 809。"
+      },
+      {
+        "s": "y",
+        "en": "Hmm, that's more than I expected. Is it safe to drive for a few more weeks if I wait until after Christmas?",
+        "zh": "嗯，比我想的多。如果等到圣诞节以后再换，再开几个星期安全吗？"
+      },
+      {
+        "s": "o",
+        "en": "Look, I wouldn't. You're doing a fair few k's with the kids, and if you're heading away over Christmas with a full car… it's your call, but I'd get it done today while she's already up on the hoist. Saves you bringing it back in.",
+        "zh": "嗯，我不建议。你带孩子开得挺多的，要是圣诞节满车人出远门……你自己决定，不过我建议趁车已经升起来今天就做了，省得你再送一趟。"
+      },
+      {
+        "s": "y",
+        "en": "Fair enough. OK, please go ahead with the front brakes. Was there anything else?",
+        "zh": "有道理。好，前刹车请做吧。还有别的吗？"
+      },
+      {
+        "s": "o",
+        "en": "Just a couple of small bits. The rear tyres are getting close to the wear bars. Not urgent — there's probably a couple of months left in 'em — but I'd keep an eye on 'em. And the wiper blades are a bit tired. I can chuck new ones on for forty-five if you like.",
+        "zh": "就几件小事。后轮胎快磨到磨损标记了。不急，大概还能用一两个月，但要留意。还有雨刮片有点老化了，你要的话我可以 45 块给你换新的。"
+      },
+      {
+        "s": "y",
+        "en": "I'll hold off on the tyres for now. And the wipers — I think I can change those myself, so I'll leave them, thanks.",
+        "zh": "轮胎我先等等。雨刮我自己应该能换，就先不用了，谢谢。"
+      },
+      {
+        "s": "o",
+        "en": "Too easy. I'll make a note about the tyres on the invoice so you don't forget.",
+        "zh": "没问题。我在发票上备注一下轮胎的事，免得你忘了。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks. Will the extra work change the pick-up time? I was told four o'clock.",
+        "zh": "谢谢。多做这些会影响取车时间吗？之前说是四点。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, it'll push it out a bit. The rotors have to come in from the parts place, so realistically she'll be ready fiveish. We shut at half five.",
+        "zh": "嗯，会晚一点。刹车盘要从配件店送过来，所以实际上大概五点能好。我们五点半关门。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, did you say five or five-thirty?",
+        "zh": "不好意思，你说的是五点还是五点半？"
+      },
+      {
+        "s": "o",
+        "en": "Ready around five, and we close at half five. If you can't make it, no dramas — we've got an after-hours key safe out the front. I'll text you the code and you can grab the keys whenever.",
+        "zh": "五点左右能好，五点半关门。赶不过来也没关系，门口有下班后用的钥匙密码箱。我把密码发短信给你，你随时来拿钥匙就行。"
+      },
+      {
+        "s": "y",
+        "en": "Great. I should be there just after five. Can I pay by card when I pick it up?",
+        "zh": "好的。我应该五点多一点到。取车的时候能刷卡吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, card's fine, or I can send you a link to pay online. And I'll stamp the logbook too, so your warranty's all sweet.",
+        "zh": "可以刷卡，或者我发个链接给你网上付。我也会在保养手册上盖章，你的保修就没问题。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect. Before you start, could you send me the quote by text or email, just so I have it in writing? My mobile is 0491 570 238.",
+        "zh": "太好了。开工前能把报价用短信或邮件发给我吗？我想有个书面的。我的手机是 0491 570 238。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, no worries. I'll flick that through in the next ten minutes, and I'll crack on as soon as you reply OK. Catch ya this arvo.",
+        "zh": "好，没问题。我十分钟内发给你，你回个 OK 我就开工。下午见。"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再讲一遍吗？"
+    },
+    {
+      "en": "Sorry, what does that part actually do?",
+      "zh": "不好意思，那个零件到底是干什么用的？"
+    },
+    {
+      "en": "Is that urgent, or can it wait a month or two?",
+      "zh": "这个急吗，还是可以等一两个月？"
+    },
+    {
+      "en": "Just to confirm, how much is that all up?",
+      "zh": "确认一下，总共是多少钱？"
+    },
+    {
+      "en": "Could you text or email me the quote before you start?",
+      "zh": "开工前能把报价用短信或邮件发给我吗？"
+    }
+  ],
+  "checklist": [
+    "我听懂了 up on the hoist、had a squiz、three mil 是什么意思",
+    "我能分清哪项是急的（前刹车），哪项可以等（后轮胎、雨刮）",
+    "我用 \"Just to confirm…\" 复述了额外费用和总价（$420 / $809）",
+    "我礼貌地暂缓了不急的项目（I'll hold off on…）",
+    "我问清了新的取车时间、关门时间和拿钥匙的办法",
+    "我请对方先把报价用短信或邮件发给我，再批准开工"
+  ]
+}
