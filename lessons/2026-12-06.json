@@ -2,290 +2,290 @@
   "id": "2026-12-06",
   "date": "2026-12-06",
   "category": "日常",
-  "title": "修车厂来电说刹车要换，问清报价再批准",
-  "titleEn": "Approving extra work during your car's logbook service",
+  "title": "带孩子去银行网点开儿童储蓄账户",
+  "titleEn": "Opening a kids' savings account at the bank",
   "scene": [
-    "早上你把家里的车送到附近的修车厂 Prospect Auto 做 60,000 公里的 logbook service（按保养手册做的定期保养），报价 $389，说好下午 4 点取车。中午你正在上班，修车师傅 Gav 打来电话：车升起来检查时发现了几个问题，想先问你同不同意再动手。Gav 很友好，但说话快、口音重，满嘴 up on the hoist、had a squiz、three mil、muck around、ballpark、all up 这类修车厂常用说法，还习惯把车叫做 “she/her”。",
-    "你的目标：① 听懂哪些问题是急的（前刹车片和刹车盘）、哪些可以先等等（后轮胎、雨刮），只批准该做的；② 听清并复述价格：额外多少钱、一共多少钱；③ 问清楚取车时间有没有变、几点关门、来不及怎么拿钥匙，并请他先把报价用短信或邮件发给你确认。"
+    "女儿 Mia 今年 7 岁，生日和圣诞收到的红包、零花钱攒了满满一存钱罐。你想给她开一个儿童储蓄账户，让她学着存钱。周六上午你带着她去家附近银行网点（Prospect 分行），取号排队后，柜员 Courtney 来接待你们。Courtney 很热情，也爱逗孩子，但说话快，一口气讲了证件、利率、bonus 条件、硬币怎么存，还夹着 on ya、pop it through、all up、miss out on 这类说法。",
+    "你的目标：① 开好账户，听懂要带哪些证件，以及利率怎么算（基础利率 + 满足什么条件才有 bonus）；② 问清楚存钱罐里的硬币怎么存、能不能在你的手机银行里看到这个账户并设每月自动转账；③ 确认 BSB 和账号、对账单方式，并请她把账户信息短信发给你。"
   ],
   "facts": [
     {
-      "k": "Service",
-      "v": "60,000 km logbook service，原报价 $389，原定下午 4 点取车"
+      "k": "Bring",
+      "v": "你的驾照 + 孩子的出生证明（或 Medicare 卡）；你本来就是这家银行的客户"
     },
     {
-      "k": "Extra work",
-      "v": "前刹车片只剩约 3 mm + 刹车盘磨损：换掉共 $420（含零件和人工）→ 合计 $809"
+      "k": "Interest",
+      "v": "基础利率 0.5%；每月存入至少 $10 且当月不取钱，再加 3.5% bonus → 合计 4%"
     },
     {
-      "k": "Can wait",
-      "v": "后轮胎还能用一两个月，要留意；雨刮换新 $45（你决定自己换）"
+      "k": "Coins",
+      "v": "柜台不再收散硬币：用大厅的 coin machine，或领硬币袋按面值装好"
     },
     {
-      "k": "Pick-up",
-      "v": "改为约 5 点好，5:30 关门；来不及可用门口 after-hours key safe，密码短信发你"
+      "k": "Extras",
+      "v": "16 岁以下一般不用提供 TFN；10 岁起可以办借记卡；可设每月自动转 $10"
     }
   ],
   "vocab": [
     {
-      "en": "logbook service",
-      "zh": "按保养手册做的定期保养（做了才不影响保修）",
-      "ex": "I booked the car in for its 60,000 k logbook service."
+      "en": "savings account / kids' account",
+      "zh": "储蓄账户 / 儿童账户",
+      "ex": "I'd like to open a kids' savings account for my daughter."
     },
     {
-      "en": "book the car in",
-      "zh": "预约把车送去修/保养",
-      "ex": "Can I book the car in for Monday morning?"
+      "en": "existing customer",
+      "zh": "老客户（已经在这家银行有账户）",
+      "ex": "Are you an existing customer with us?"
     },
     {
-      "en": "up on the hoist",
-      "zh": "车被升降机抬起来了（正在检查）",
-      "ex": "We've got her up on the hoist now."
+      "en": "proof of ID",
+      "zh": "身份证明（驾照、护照等）",
+      "ex": "Have you got some proof of ID on you?"
     },
     {
-      "en": "brake pads / rotors",
-      "zh": "刹车片 / 刹车盘",
-      "ex": "The front brake pads and rotors need replacing."
+      "en": "birth certificate",
+      "zh": "出生证明",
+      "ex": "We just need her birth certificate or her Medicare card."
     },
     {
-      "en": "three mil",
-      "zh": "三毫米（mil = millimetres，口语）",
-      "ex": "There's only about three mil left on the pads."
+      "en": "base rate",
+      "zh": "基础利率（不管怎样都有的那部分）",
+      "ex": "The base rate's only half a per cent."
     },
     {
-      "en": "don't muck around with it",
-      "zh": "别拖着/别不当回事（尤其安全问题）",
-      "ex": "It's your brakes, so I wouldn't muck around with it."
+      "en": "bonus interest",
+      "zh": "额外奖励利息（满足条件才有）",
+      "ex": "You get bonus interest if you deposit ten dollars a month."
     },
     {
-      "en": "ballpark / all up",
-      "zh": "大概数 / 加起来总共",
-      "ex": "Ballpark, it's about four-twenty, so all up you're looking at eight-oh-nine."
+      "en": "meet the conditions",
+      "zh": "满足条件",
+      "ex": "As long as you meet the conditions, you'll get four per cent all up."
     },
     {
-      "en": "parts and labour",
-      "zh": "零件费加人工费",
-      "ex": "That price includes parts and labour."
+      "en": "miss out on (something)",
+      "zh": "错过、拿不到",
+      "ex": "If she takes money out, she'll miss out on the bonus that month."
     },
     {
-      "en": "get the go-ahead",
-      "zh": "得到批准再开工",
-      "ex": "I didn't want to start until I got the go-ahead from you."
+      "en": "set up an automatic transfer",
+      "zh": "设置自动转账",
+      "ex": "I'll set up an automatic transfer of ten dollars on the first of every month."
     },
     {
-      "en": "hold off on (something)",
-      "zh": "先暂缓某事",
-      "ex": "I'll hold off on the tyres until after Christmas."
+      "en": "coin machine / coin bags",
+      "zh": "硬币存款机 / 装硬币的袋子",
+      "ex": "Just pop the coins in the coin machine in the foyer."
     },
     {
-      "en": "wear bars",
-      "zh": "轮胎磨损标记（磨到这里就该换胎）",
-      "ex": "Your rear tyres are getting close to the wear bars."
+      "en": "BSB and account number",
+      "zh": "银行代码 BSB 和账号（转账时要用）",
+      "ex": "Could you text me the BSB and account number?"
     },
     {
-      "en": "stamp the logbook",
-      "zh": "在保养手册上盖章/记录（证明按时保养）",
-      "ex": "I'll stamp the logbook, so your warranty's all sweet."
+      "en": "e-statements",
+      "zh": "电子对账单（不寄纸质）",
+      "ex": "Are you happy with e-statements instead of paper ones?"
     }
   ],
   "listening": [
     {
-      "en": "G'day, it's Gav from Prospect Auto — have you got a sec? It's about your Mazda.",
-      "sound": "G'day 读“g'die”；have you got a sec 连成“av-ya-gotta-sec”，意思是“你现在方便说两句吗”；修车厂打来通常先报店名。",
-      "zh": "你好，我是 Prospect Auto 的 Gav，你现在方便吗？是关于你的马自达。",
-      "reply": "Hi Gav, yes, I've got a minute. Is everything OK with the car?"
+      "en": "Morning! Come on up. What can I do for you two today?",
+      "sound": "Come on up 连读成“c'mon-up”= 请过来柜台；you two 指你和孩子，柜员常这样打招呼。",
+      "zh": "早上好！请过来吧。今天能帮你们俩做点什么？",
+      "reply": "Hi, I'd like to open a savings account for my daughter, please."
     },
     {
-      "en": "So we've got her up on the hoist and had a bit of a squiz underneath, and look, the front pads are getting pretty low.",
-      "sound": "her 指车（澳洲人常把车、船叫 she/her）；had a bit of a squiz 连读“hadda-bit-uv-a-squiz”= 看了一眼；look 是填充词，后面通常是坏消息。",
-      "zh": "我们把车升起来，在底下看了一下，嗯，前刹车片磨得挺薄了。",
-      "reply": "Oh, OK. How bad is it?"
+      "en": "Too easy. Have you got some ID on ya, and something for this little one — a birth certificate or her Medicare card?",
+      "sound": "Too easy = 没问题、很简单；on ya = on you（你身上带着吗）；this little one 指孩子。",
+      "zh": "没问题。你身上带了证件吗？还有这个小朋友的——出生证明或者她的 Medicare 卡？",
+      "reply": "Yes, here's my driver's licence and her birth certificate."
     },
     {
-      "en": "I wouldn't muck around with it — another month of school runs and you'll be metal on metal.",
-      "sound": "wouldn't muck around 连读“wudn-muck-a-round”；school runs = 接送孩子上下学的车程；metal on metal = 刹车片磨光，金属直接摩擦，很危险也更贵。",
-      "zh": "我建议别拖——再开一个月接送孩子，就要磨到金属对金属了。",
-      "reply": "I see. Is it safe to drive for a few more weeks?"
+      "en": "So the base rate's only nought-point-five, but if you meet the conditions you get the bonus on top, so four all up.",
+      "sound": "nought-point-five = 0.5（澳洲人常把 0 读成 nought 或 oh）；on top = 额外加上；four all up = 加起来一共 4%。",
+      "zh": "基础利率只有 0.5%，不过满足条件就再加 bonus，加起来一共 4%。",
+      "reply": "Sorry, what are the conditions exactly?"
     },
     {
-      "en": "Ballpark, you're lookin' at about four-twenty for pads and rotors, parts and labour.",
-      "sound": "lookin' at 吞掉 g；four-twenty = $420（澳洲人说价钱常省掉 hundred 和 dollars）；parts and labour = 含零件和人工。",
-      "zh": "大概来说，换刹车片和刹车盘要 420 块左右，含零件和人工。",
-      "reply": "Just to confirm, that's four hundred and twenty dollars on top of the service?"
+      "en": "Ten bucks in each month and no withdrawals — if she takes any out, she'll miss out on the bonus for that month.",
+      "sound": "ten bucks in = 存进 $10；no withdrawals = 不取钱；miss out on 连读“miss-ow-ton”。",
+      "zh": "每个月存进 10 块并且不取钱——只要她取了钱，那个月就拿不到 bonus。",
+      "reply": "Got it. I'll set up an automatic transfer from my account."
     },
     {
-      "en": "There's a couple of months left in 'em, but I'd keep an eye on 'em.",
-      "sound": "in 'em / on 'em：them 弱读成“um”，听起来像“innum”“onnum”；a couple of months left = 还能用一两个月。",
-      "zh": "（轮胎）还能撑一两个月，不过我建议你留意着点。",
-      "reply": "Thanks, I'll hold off on the tyres for now."
+      "en": "We don't take loose coins over the counter anymore, but there's a coin machine in the foyer — just tip 'em in.",
+      "sound": "loose coins = 散硬币；over the counter = 在柜台；foyer 读“foy-yay”或“foy-ya”= 大厅；tip 'em in = 把硬币倒进去。",
+      "zh": "我们柜台现在不收散硬币了，不过大厅有硬币存款机，直接倒进去就行。",
+      "reply": "Oh, good to know. Can she do that herself?"
     },
     {
-      "en": "She'll be ready fiveish — if you can't make it, no dramas, I'll text ya the code for the key safe.",
-      "sound": "fiveish = 五点左右；no dramas = 没问题；text ya = text you；key safe = 门口放钥匙的密码箱。",
-      "zh": "大概五点能好——你赶不过来也没关系，我把钥匙箱密码发短信给你。",
-      "reply": "Great. I should be there just after five."
+      "en": "I'll just pop it through now, and it'll come up in your app in a tick.",
+      "sound": "pop it through = （在系统里）提交/办好；come up = 显示出来；in a tick = 马上。",
+      "zh": "我现在就帮你办好，马上就会显示在你的手机银行里。",
+      "reply": "Great. Could you text me the BSB and account number as well?"
     }
   ],
   "speech": {
-    "topic": "我这个“不懂车的人”怎么照顾家里的车",
+    "topic": "我怎么教孩子存钱",
     "paragraphs": [
-      "I'm not a car person at all. Before I moved to Australia, I didn't even drive. Now I drive almost every day — to work, to the shops, and to school pick-up — so I've had to learn how to look after our car, even though I still don't really understand engines.",
-      "My first rule is simple: never miss a logbook service. Our car gets a service every twelve months or every ten thousand kilometres. I put a reminder in my phone, and I always book the car in about two weeks early, because the good workshops get busy, especially before Christmas.",
-      "My second rule is: always ask for a quote before they start any extra work. The first time a mechanic called me, he talked so fast that I just said yes to everything. Later I realised I had paid for things that could have waited. Now I ask three questions: Is it urgent? How much is it, all up? Can it wait a month or two?",
-      "My third rule is to find one mechanic I trust and stick with him. Our local workshop is small, but they explain things clearly, and they never push me to buy things I don't need. When they say something is a safety issue, like the brakes, I listen.",
-      "Looking after a car here is not cheap, but it's much cheaper than a breakdown on the freeway with two kids in the back. So my advice to other people who aren't car people is: keep it simple, ask questions, and don't be shy about asking the mechanic to slow down."
+      "When I was a child, I kept my money in a red piggy bank. I loved shaking it to hear the coins. Now my daughter is seven, and I want her to learn about money too — but in a way that makes sense in Australia today.",
+      "First, I gave her a small amount of pocket money every week. She gets five dollars, and she has to help with simple jobs at home, like setting the table and feeding the cat. I want her to understand that money comes from work.",
+      "Second, we use three jars: one for spending, one for saving, and one for giving. Every Saturday she splits her money between the jars. It's a simple idea, but she can see the money growing, and she's very proud of her saving jar.",
+      "Third, I recently opened a kids' savings account for her at our bank. The staff were really friendly, and the bank gives bonus interest if we put in at least ten dollars a month and don't take any out. I explained to her that the bank pays her a little bit for keeping her money there. She thought that was amazing!",
+      "Of course, she still wants to buy toys sometimes, and that's fine. I think it's OK to make small mistakes with small amounts of money now. My goal is not to make her rich. My goal is to help her make good choices, so she can look after herself when she grows up."
     ],
-    "zh": "我完全不是懂车的人，来澳洲之前甚至不开车。现在几乎每天都开：上班、买东西、接孩子，所以虽然还是不太懂发动机，也只好学着照顾家里的车。第一条规矩：按保养手册保养，一次都不漏。我们的车每 12 个月或每一万公里保养一次，我在手机里设了提醒，每次都提前两周左右预约，因为好的修车厂很忙，圣诞前尤其如此。第二条：额外做任何项目前一定先要报价。第一次修车师傅打电话给我，他说得太快，我什么都答应了，后来才发现有些项目其实可以等。现在我会问三个问题：急不急？总共多少钱？能不能等一两个月？第三条：找一个信得过的修车师傅一直用下去。我们附近的修车厂不大，但解释得很清楚，从不硬推我买不需要的东西；他们说是安全问题（比如刹车）时，我就听。在这里养车不便宜，但比在高速上带着两个孩子抛锚便宜多了。所以我给其他不懂车的人的建议是：简单点，多提问，别不好意思请修车师傅说慢一点。",
+    "zh": "我小时候把钱存在一个红色的小猪存钱罐里，最喜欢摇它听硬币响。现在女儿七岁了，我也想让她学着理财，但要用适合今天澳洲的方式。第一，我每周给她一点零花钱，五块钱，她要帮忙做简单的家务，比如摆餐具、喂猫。我想让她明白钱是靠付出换来的。第二，我们用三个罐子：花的、存的、送人的。每周六她把钱分到三个罐子里。办法很简单，但她能看到钱在变多，对自己的存钱罐特别骄傲。第三，最近我在我们的银行给她开了一个儿童储蓄账户。工作人员很友好；只要每月至少存十块并且不取钱，银行就给额外利息。我跟她解释，钱放在银行，银行会付她一点钱，她觉得太神奇了！当然她有时还是想买玩具，这也没关系。我觉得现在用小钱犯点小错是可以的。我的目标不是让她变有钱，而是帮她学会做好的选择，长大后能照顾好自己。",
     "patterns": [
       {
-        "en": "I'm not a ___ person at all, but ___.",
-        "zh": "先承认自己不擅长某事，再说现在的情况"
+        "en": "When I was a child, I ___. Now ___.",
+        "zh": "用小时候和现在做对比来开头"
       },
       {
-        "en": "My first rule is simple: ___.",
-        "zh": "按条列出自己的做法（first / second / third rule）"
+        "en": "First, ___. I want her to understand that ___.",
+        "zh": "讲做法，再说明背后的道理"
       },
       {
-        "en": "Later I realised ___, so now I ___.",
-        "zh": "讲一次教训和之后的改变"
+        "en": "It's a simple idea, but ___.",
+        "zh": "强调简单但有效"
       },
       {
-        "en": "It's not cheap, but it's much cheaper than ___.",
-        "zh": "权衡花费和好处"
+        "en": "My goal is not to ___. My goal is to ___.",
+        "zh": "用对比句收尾，说出真正目的"
       }
     ]
   },
   "dialogue": {
     "other": {
-      "name": "Gav",
-      "role": "修车厂机修师傅",
-      "voice": "m"
+      "name": "Courtney",
+      "role": "银行网点柜员",
+      "voice": "f"
     },
     "lines": [
       {
         "s": "o",
-        "en": "G'day, it's Gav from Prospect Auto. Have you got a sec? It's about your Mazda.",
-        "zh": "你好，我是 Prospect Auto 的 Gav。你现在方便吗？是关于你的马自达。"
+        "en": "Morning! Come on up. What can I do for you two today?",
+        "zh": "早上好！请过来吧。今天能帮你们俩做点什么？"
       },
       {
         "s": "y",
-        "en": "Hi Gav, yes, I've got a minute. Is everything OK with the car?",
-        "zh": "你好 Gav，方便，我有几分钟。车没什么问题吧？"
+        "en": "Hi. I'd like to open a savings account for my daughter, please. She's been saving her birthday money.",
+        "zh": "你好。我想给我女儿开一个储蓄账户。她一直在攒生日收到的钱。"
       },
       {
         "s": "o",
-        "en": "Yeah, yeah, nothing major. So we've got her up on the hoist, we've done most of the logbook service, and we had a bit of a squiz underneath while we were there. Couple of things I just wanted to run past you before we go any further.",
-        "zh": "嗯，没什么大事。车已经升起来了，手册保养大部分做完了，顺便在底下看了看。有几件事想先跟你说一下，再决定要不要继续做。"
+        "en": "Oh, good on ya, sweetheart! Too easy. Are you an existing customer with us?",
+        "zh": "哇，真棒，小宝贝！没问题。你是我们这里的老客户吗？"
       },
       {
         "s": "y",
-        "en": "Sure, go ahead.",
-        "zh": "好的，你说。"
+        "en": "Yes, I've got an everyday account here.",
+        "zh": "是的，我在这儿有一个日常账户。"
       },
       {
         "s": "o",
-        "en": "Righto. So the front brake pads are getting pretty low — we're down to about three mil, and the rotors have got a bit of a lip on 'em. Honestly, I wouldn't muck around with it. Another month or so of school runs and you'll be metal on metal, and then it gets a lot dearer.",
-        "zh": "好。前刹车片磨得挺薄了，只剩三毫米左右，刹车盘边上也磨出了一道棱。说实话，我建议别拖。再接送孩子开一个月，就磨到金属对金属了，到时候修起来贵得多。"
+        "en": "Lovely, that makes it heaps quicker. Have you got some ID on ya, and something for this little one — a birth certificate or her Medicare card?",
+        "zh": "好极了，那就快多了。你身上带证件了吗？还有这个小朋友的——出生证明或者她的 Medicare 卡？"
       },
       {
         "s": "y",
-        "en": "Sorry, could you say that again a bit slower? The pads are at three... what?",
-        "zh": "不好意思，能说慢一点再讲一遍吗？刹车片剩三……什么？"
+        "en": "Yes, here's my driver's licence and her birth certificate.",
+        "zh": "带了，这是我的驾照和她的出生证明。"
       },
       {
         "s": "o",
-        "en": "No worries. Three millimetres. New pads are about ten or twelve, so they're nearly worn out. And the rotors — that's the metal discs the pads squeeze — they're worn as well, so I'd replace the lot on the front.",
-        "zh": "没问题。三毫米。新刹车片大概十到十二毫米，所以快磨完了。还有刹车盘，就是刹车片夹住的那个金属盘，也磨损了，所以我建议前面的全换。"
+        "en": "Perfect. Righto, so for kids we've got the Little Savers account. No fees, and the base rate's only nought-point-five, but if you meet the conditions you get the bonus on top, so four all up.",
+        "zh": "很好。那么，小朋友我们有 Little Savers 账户。没有手续费，基础利率只有 0.5%，不过满足条件就再加 bonus，一共 4%。"
       },
       {
         "s": "y",
-        "en": "OK, that makes sense. How much would that be, roughly?",
-        "zh": "好，明白了。大概要多少钱？"
+        "en": "Sorry, could you say that again a bit slower? The base rate is zero point five, and the bonus is…?",
+        "zh": "不好意思，能说慢一点再讲一遍吗？基础利率是 0.5%，然后 bonus 是……？"
       },
       {
         "s": "o",
-        "en": "Ballpark, you're lookin' at about four-twenty for pads and rotors, parts and labour. That's on top of the service.",
-        "zh": "大概 420 块，刹车片加刹车盘，含零件和人工。这是保养费之外另加的。"
+        "en": "No worries. Base rate, zero point five per cent. Bonus, three point five. Put them together and it's four per cent a year.",
+        "zh": "没问题。基础利率 0.5%，bonus 3.5%，加起来是一年 4%。"
       },
       {
         "s": "y",
-        "en": "Just to confirm, you mean four hundred and twenty dollars extra, so the total would be around eight hundred?",
-        "zh": "确认一下，你是说额外 420 块，所以总共大概 800 块？"
+        "en": "OK, thanks. And what are the conditions for the bonus?",
+        "zh": "好的，谢谢。那拿 bonus 要满足什么条件？"
       },
       {
         "s": "o",
-        "en": "Yep, spot on. The service is three-eighty-nine, so all up you're lookin' at eight-oh-nine.",
-        "zh": "对，没错。保养是 389，加起来一共 809。"
+        "en": "Ten bucks in each month and no withdrawals. If she takes any out, she'll miss out on the bonus for that month — but she'll still get the base rate.",
+        "zh": "每个月存进 10 块，而且不取钱。只要她取了钱，那个月就拿不到 bonus，不过基础利率照样有。"
       },
       {
         "s": "y",
-        "en": "Hmm, that's more than I expected. Is it safe to drive for a few more weeks if I wait until after Christmas?",
-        "zh": "嗯，比我想的多。如果等到圣诞节以后再换，再开几个星期安全吗？"
+        "en": "Just to confirm, so if we put in ten dollars every month and don't take anything out, she gets the full four per cent?",
+        "zh": "确认一下，也就是说如果我们每个月存 10 块、一分不取，她就能拿到全部 4% 对吗？"
       },
       {
         "s": "o",
-        "en": "Look, I wouldn't. You're doing a fair few k's with the kids, and if you're heading away over Christmas with a full car… it's your call, but I'd get it done today while she's already up on the hoist. Saves you bringing it back in.",
-        "zh": "嗯，我不建议。你带孩子开得挺多的，要是圣诞节满车人出远门……你自己决定，不过我建议趁车已经升起来今天就做了，省得你再送一趟。"
+        "en": "Spot on. A lot of parents set up an automatic transfer from their own account on payday, so they don't have to think about it.",
+        "zh": "完全正确。很多家长会设置在发薪日从自己账户自动转账，这样就不用惦记着了。"
       },
       {
         "s": "y",
-        "en": "Fair enough. OK, please go ahead with the front brakes. Was there anything else?",
-        "zh": "有道理。好，前刹车请做吧。还有别的吗？"
+        "en": "Good idea. I'll do that. Do you need her tax file number?",
+        "zh": "好主意，我就这么办。需要她的税号（TFN）吗？"
       },
       {
         "s": "o",
-        "en": "Just a couple of small bits. The rear tyres are getting close to the wear bars. Not urgent — there's probably a couple of months left in 'em — but I'd keep an eye on 'em. And the wiper blades are a bit tired. I can chuck new ones on for forty-five if you like.",
-        "zh": "就几件小事。后轮胎快磨到磨损标记了。不急，大概还能用一两个月，但要留意。还有雨刮片有点老化了，你要的话我可以 45 块给你换新的。"
+        "en": "Not for under-sixteens, as a rule — unless she's earning a fair bit of interest, and I don't reckon that'll be a problem just yet!",
+        "zh": "一般十六岁以下的不用——除非她利息赚得挺多，不过我估计暂时还不用担心这个！"
       },
       {
         "s": "y",
-        "en": "I'll hold off on the tyres for now. And the wipers — I think I can change those myself, so I'll leave them, thanks.",
-        "zh": "轮胎我先等等。雨刮我自己应该能换，就先不用了，谢谢。"
+        "en": "Ha, no, not yet. She also brought her piggy bank. Can we deposit the coins here?",
+        "zh": "哈，还早着呢。她还带了存钱罐，硬币能在这儿存吗？"
       },
       {
         "s": "o",
-        "en": "Too easy. I'll make a note about the tyres on the invoice so you don't forget.",
-        "zh": "没问题。我在发票上备注一下轮胎的事，免得你忘了。"
+        "en": "Ah, we don't take loose coins over the counter anymore, sorry. But there's a coin machine in the foyer — she can just tip 'em in and it counts them and pops it straight into her account.",
+        "zh": "啊，不好意思，我们柜台现在不收散硬币了。不过大厅有硬币存款机，她把硬币倒进去就行，机器会点数，直接存进她的账户。"
       },
       {
         "s": "y",
-        "en": "Thanks. Will the extra work change the pick-up time? I was told four o'clock.",
-        "zh": "谢谢。多做这些会影响取车时间吗？之前说是四点。"
+        "en": "Sorry, where's the machine? I didn't catch the word.",
+        "zh": "不好意思，机器在哪儿？那个词我没听清。"
       },
       {
         "s": "o",
-        "en": "Yeah, it'll push it out a bit. The rotors have to come in from the parts place, so realistically she'll be ready fiveish. We shut at half five.",
-        "zh": "嗯，会晚一点。刹车盘要从配件店送过来，所以实际上大概五点能好。我们五点半关门。"
+        "en": "The foyer — just out the front, near the ATMs, on your left as you walk out.",
+        "zh": "大厅——就在门口，ATM 旁边，出去时在你左手边。"
       },
       {
         "s": "y",
-        "en": "Sorry, did you say five or five-thirty?",
-        "zh": "不好意思，你说的是五点还是五点半？"
+        "en": "Oh, I see. Great. Will I be able to see her account in my banking app?",
+        "zh": "哦，明白了，太好了。我能在我的手机银行里看到她的账户吗？"
       },
       {
         "s": "o",
-        "en": "Ready around five, and we close at half five. If you can't make it, no dramas — we've got an after-hours key safe out the front. I'll text you the code and you can grab the keys whenever.",
-        "zh": "五点左右能好，五点半关门。赶不过来也没关系，门口有下班后用的钥匙密码箱。我把密码发短信给你，你随时来拿钥匙就行。"
+        "en": "Yep. I'll just pop it through now, and it'll come up in your app in a tick. You'll be the one in charge until she's a bit older. She can get her own card from ten.",
+        "zh": "能。我现在就帮你办好，马上就会显示在你的手机银行里。在她长大一点之前由你来管。她十岁起可以办自己的卡。"
       },
       {
         "s": "y",
-        "en": "Great. I should be there just after five. Can I pay by card when I pick it up?",
-        "zh": "好的。我应该五点多一点到。取车的时候能刷卡吗？"
+        "en": "Perfect. And are statements sent by post?",
+        "zh": "太好了。对账单是邮寄的吗？"
       },
       {
         "s": "o",
-        "en": "Yep, card's fine, or I can send you a link to pay online. And I'll stamp the logbook too, so your warranty's all sweet.",
-        "zh": "可以刷卡，或者我发个链接给你网上付。我也会在保养手册上盖章，你的保修就没问题。"
+        "en": "By default they're e-statements in the app. Are you happy with that, or would you rather paper?",
+        "zh": "默认是在 app 里看电子对账单。你可以接受吗，还是想要纸质的？"
       },
       {
         "s": "y",
-        "en": "Perfect. Before you start, could you send me the quote by text or email, just so I have it in writing? My mobile is 0491 570 238.",
-        "zh": "太好了。开工前能把报价用短信或邮件发给我吗？我想有个书面的。我的手机是 0491 570 238。"
+        "en": "E-statements are fine. Could you also text me the BSB and account number, so I can give them to her grandparents?",
+        "zh": "电子的就行。能不能把 BSB 和账号也用短信发给我？我好告诉她爷爷奶奶。"
       },
       {
         "s": "o",
-        "en": "Yeah, no worries. I'll flick that through in the next ten minutes, and I'll crack on as soon as you reply OK. Catch ya this arvo.",
-        "zh": "好，没问题。我十分钟内发给你，你回个 OK 我就开工。下午见。"
+        "en": "Course I can. Right, all done — you're officially a saver, Mia! Have a good weekend, you two.",
+        "zh": "当然可以。好，全办好了——Mia，你正式成为存钱小达人啦！祝你们俩周末愉快。"
       }
     ]
   },
@@ -295,28 +295,28 @@
       "zh": "不好意思，能说慢一点再讲一遍吗？"
     },
     {
-      "en": "Sorry, what does that part actually do?",
-      "zh": "不好意思，那个零件到底是干什么用的？"
+      "en": "Sorry, I didn't catch that word. Could you spell it for me?",
+      "zh": "不好意思，那个词我没听清，能拼一下吗？"
     },
     {
-      "en": "Is that urgent, or can it wait a month or two?",
-      "zh": "这个急吗，还是可以等一两个月？"
+      "en": "Just to confirm, what do we need to do to get the bonus?",
+      "zh": "确认一下，要怎样才能拿到 bonus？"
     },
     {
-      "en": "Just to confirm, how much is that all up?",
-      "zh": "确认一下，总共是多少钱？"
+      "en": "Is there a brochure or a web page that explains this?",
+      "zh": "有没有宣传册或者网页能看这些说明？"
     },
     {
-      "en": "Could you text or email me the quote before you start?",
-      "zh": "开工前能把报价用短信或邮件发给我吗？"
+      "en": "Could you text or email me the account details?",
+      "zh": "能把账户信息用短信或邮件发给我吗？"
     }
   ],
   "checklist": [
-    "我听懂了 up on the hoist、had a squiz、three mil 是什么意思",
-    "我能分清哪项是急的（前刹车），哪项可以等（后轮胎、雨刮）",
-    "我用 \"Just to confirm…\" 复述了额外费用和总价（$420 / $809）",
-    "我礼貌地暂缓了不急的项目（I'll hold off on…）",
-    "我问清了新的取车时间、关门时间和拿钥匙的办法",
-    "我请对方先把报价用短信或邮件发给我，再批准开工"
+    "我能说清楚来意：给孩子开储蓄账户，并说明自己是老客户",
+    "我听懂了要带哪些证件（ID、出生证明或 Medicare 卡）",
+    "我听懂了 base rate、bonus 和 four all up，并用 \"Just to confirm…\" 复述了条件",
+    "我问清了存钱罐硬币怎么存（coin machine in the foyer）",
+    "我问了能否在 app 里看到账户，以及对账单方式",
+    "我请对方把 BSB 和账号短信发给我"
   ]
 }
