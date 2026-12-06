@@ -1,0 +1,317 @@
+{
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "category": "工作",
+  "title": "孩子半夜发烧，早上打给经理请照护假",
+  "titleEn": "Calling your manager to take carer's leave",
+  "scene": [
+    "周一早上 7:45。女儿半夜发烧到 39 度，还吐了一次，今天不能去学校，你也没法上班。你本来 10 点要主持一个和薪酬组（Payroll）的需求工作坊。你给经理 Fiona 打电话请假。Fiona 人很好，但说话快，爱用 crook、no dramas、hold the fort、pop it in the system 这类口语。",
+    "你的目标：① 简单清楚地说明情况，请一天照护假（carer's leave）；② 安排好 10 点工作坊谁来接手、资料在哪里；③ 听懂请假手续（系统里提交、要不要医生证明），并确认明天如果还病着该怎么联系她。"
+  ],
+  "facts": [
+    {
+      "k": "Leave",
+      "v": "今天请 carer's leave（属于 personal leave，照顾生病家人用）；在 HR 系统里提交"
+    },
+    {
+      "k": "Meeting",
+      "v": "10:00 薪酬组需求工作坊 → 同事 Raj 代为主持；资料在 Teams 项目频道"
+    },
+    {
+      "k": "Med cert",
+      "v": "请一天不用证明；连续两天以上要医生证明或 stat dec（法定声明）"
+    },
+    {
+      "k": "Tomorrow",
+      "v": "如果孩子还病着，明早 8 点前给 Fiona 发短信"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "carer's leave",
+      "zh": "照护假（照顾生病家人，从病假额度里扣）",
+      "ex": "I'll need to take carer's leave today, my daughter's not well."
+    },
+    {
+      "en": "personal leave",
+      "zh": "个人假（病假+照护假的统称）",
+      "ex": "Carer's leave comes out of your personal leave balance."
+    },
+    {
+      "en": "crook",
+      "zh": "生病的、不舒服的",
+      "ex": "She was really crook last night, she couldn't keep anything down."
+    },
+    {
+      "en": "keep (food) down",
+      "zh": "（吃了）不吐出来",
+      "ex": "She's had some water, but she can't keep food down yet."
+    },
+    {
+      "en": "doing the rounds",
+      "zh": "（病毒）在到处传",
+      "ex": "There's a nasty bug doing the rounds at school."
+    },
+    {
+      "en": "no dramas",
+      "zh": "没问题、别担心",
+      "ex": "No dramas at all, just look after her."
+    },
+    {
+      "en": "pop it in the system",
+      "zh": "在系统里提交一下",
+      "ex": "Pop it in the system whenever you get a chance."
+    },
+    {
+      "en": "med cert / stat dec",
+      "zh": "医生证明 / 法定声明（代替医生证明的书面声明）",
+      "ex": "If it's more than two days, we'll need a med cert or a stat dec."
+    },
+    {
+      "en": "hold the fort",
+      "zh": "（别人不在时）顶着、照看着",
+      "ex": "Raj can hold the fort while you're away."
+    },
+    {
+      "en": "get someone up to speed",
+      "zh": "让某人了解最新情况",
+      "ex": "I'll send Raj some notes to get him up to speed."
+    },
+    {
+      "en": "out-of-office (reply)",
+      "zh": "邮件自动回复（不在办公室）",
+      "ex": "Just pop your out-of-office on and switch off."
+    },
+    {
+      "en": "switch off",
+      "zh": "（脑子）放下工作、彻底休息",
+      "ex": "You're on leave, so try to switch off today."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Oh, morning! You're up early. Everything alright?",
+      "sound": "开头 “Oh” 拉长；“Everything alright” 连读成 /ˈevriθɪŋɔːlˈraɪt/，语调上扬是在问你。经理一大早接到电话，第一反应就是“出什么事了吗”。",
+      "zh": "哦，早！你起得真早。一切还好吧？",
+      "reply": "Morning, Fiona. Not really, my daughter's sick, so I'm calling about today."
+    },
+    {
+      "en": "Oh no, poor thing. Is she pretty crook?",
+      "sound": "“poor thing” 是表示同情的固定说法；“pretty crook” = 病得挺重，crook /krʊk/ 在澳洲口语里就是“生病”，不是“骗子”。",
+      "zh": "哎呀，可怜的孩子。她病得厉害吗？",
+      "reply": "Yeah, she had a high temperature last night and she was sick once."
+    },
+    {
+      "en": "There's somethin' doin' the rounds, half the team's kids have had it.",
+      "sound": "“somethin'”“doin'” 都吞掉了尾音 g；“doing the rounds” = 在传播、在流行；“half the team's kids” 连读很快，意思是“组里一半人的孩子”。",
+      "zh": "最近有个病在传，组里一半同事的孩子都得过了。",
+      "reply": "Oh really? That makes me feel a bit better."
+    },
+    {
+      "en": "No dramas, just pop it in as carer's leave when you get a sec.",
+      "sound": "“no dramas” = 没问题；“pop it in” = 在系统里填一下；“when you get a sec” 里 sec = second，“有空的时候”，连读成 /wenjəɡetəsek/。",
+      "zh": "没问题，有空的时候在系统里把它填成照护假就行。",
+      "reply": "Will do. Do I need a medical certificate for one day?"
+    },
+    {
+      "en": "Raj can hold the fort at ten, he's across most of it anyway.",
+      "sound": "“hold the fort” = 顶着、代为负责；“he's across” 是澳洲职场常说的 be across something = 了解、熟悉某事；“at ten” 连读 /ətten/。",
+      "zh": "10 点 Raj 可以顶上，反正大部分内容他都了解。",
+      "reply": "Great. I'll send him my notes so he's up to speed."
+    },
+    {
+      "en": "Honestly, don't stress about your emails. Whack your out-of-office on and switch off.",
+      "sound": "“whack ... on” = 随手打开/设置上（whack 本义“拍”，这里很口语）；“out-of-office” 读成 /aʊtəvˈɒfɪs/；“switch off” = 放下工作，别想了。",
+      "zh": "说真的，别操心邮件了。把自动回复设上，好好休息。",
+      "reply": "Thanks, I really appreciate that."
+    }
+  ],
+  "speech": {
+    "topic": "我怎么平衡工作和照顾孩子",
+    "paragraphs": [
+      "Working full time with young kids is not always easy. Most days are fine, but sometimes my plan for the day falls apart at six in the morning. A sick child, a school event, or a phone call from the school can change everything.",
+      "When this happens, I try to do three things. First, I tell my manager early and clearly. I don't give a long story. I just say what happened, how long I think I'll be away, and what I'll do about my work. Most managers in Australia are very understanding, especially if they have kids too.",
+      "Second, I keep my work easy to hand over. I save my notes and slides in a shared place, not just on my laptop. I also write short updates after important meetings. That way, if I suddenly can't come in, a colleague can pick things up without calling me ten times.",
+      "Third, I try to switch off when I'm on leave. This was hard for me at first. I used to check my emails while my child was sleeping, because I felt guilty. But my manager told me, \"You're on leave. The work will still be here tomorrow.\" Now I trust my team more, and I return the favour when they need help.",
+      "I think balance is not about being perfect. It's about being honest, planning ahead, and helping each other. My kids are only little once, and a good team understands that."
+    ],
+    "zh": "带着小孩全职工作不容易，有时一大早计划就全乱了。遇到这种情况我做三件事：第一，早点、简单清楚地告诉经理发生了什么、要离开多久、工作怎么安排；第二，平时把工作资料放在共享的地方、会后写简短记录，方便同事随时接手；第三，请假时尽量真正放下工作——以前我会内疚地偷偷看邮件，现在我更信任团队，也会在同事需要时帮他们。平衡不是完美，而是诚实、提前计划、互相帮忙。",
+    "patterns": [
+      {
+        "en": "I'm calling because ___, so I won't be able to ___ today.",
+        "zh": "说明原因和影响：我打电话是因为……，所以今天没法……"
+      },
+      {
+        "en": "I'll need to take ___ leave today. I'll pop it in the system ___.",
+        "zh": "请假：今天要请……假，我会在……把它填进系统"
+      },
+      {
+        "en": "Could ___ cover ___ for me? Everything's in ___.",
+        "zh": "安排接手：……能帮我顶一下……吗？资料都在……"
+      },
+      {
+        "en": "If she's still ___ tomorrow, I'll ___ by ___.",
+        "zh": "约定后续：如果她明天还……，我会在……之前……"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Fiona",
+      "role": "你的经理",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Fiona speaking. Oh, morning! You're up early. Everything alright?",
+        "zh": "我是 Fiona。哦，早！你起得真早。一切还好吧？"
+      },
+      {
+        "s": "y",
+        "en": "Morning, Fiona. Sorry to call so early. Not really, my daughter got sick last night, so I'm calling about today.",
+        "zh": "早，Fiona。抱歉这么早打电话。不太好，我女儿昨晚病了，所以打电话说一下今天的事。"
+      },
+      {
+        "s": "o",
+        "en": "Oh no, poor thing. Is she pretty crook?",
+        "zh": "哎呀，可怜的孩子。她病得厉害吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yeah, she had a temperature of thirty-nine in the middle of the night, and she was sick once. She can't go to school today, so I won't be able to come in.",
+        "zh": "嗯，她半夜烧到三十九度，还吐了一次。她今天不能去学校，所以我没法来上班了。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, of course, of course. Don't even think about it. There's somethin' doin' the rounds at the moment, half the team's kids have had it. Is she keepin' anything down?",
+        "zh": "嗯，当然当然，想都别想。最近有个病在传，组里一半同事的孩子都得过了。她吃东西还吐吗？"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say the last part again? Is she what?",
+        "zh": "抱歉，最后那句能再说一遍吗？她怎么样？"
+      },
+      {
+        "s": "o",
+        "en": "Sorry, I'm talkin' a million miles an hour. I just meant, can she keep food down? Is she eating at all?",
+        "zh": "抱歉，我说得太快了。我是问，她吃了东西会不会吐出来？她吃得下东西吗？"
+      },
+      {
+        "s": "y",
+        "en": "Ah, I see. She's had some water and a bit of toast, and that's stayed down so far. I'm taking her to the GP at nine-thirty just to be safe.",
+        "zh": "哦，明白了。她喝了点水，吃了一点吐司，到现在都没吐。为了保险，我九点半带她去看 GP。"
+      },
+      {
+        "s": "o",
+        "en": "Good idea. Right, so just take the day as carer's leave. No dramas at all. Pop it in the system when you get a sec, it doesn't have to be this mornin'.",
+        "zh": "好主意。那今天就请照护假吧，完全没问题。有空在系统里填一下，不一定非得今天上午。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks, Fiona. Do I need a medical certificate for one day?",
+        "zh": "谢谢 Fiona。请一天需要医生证明吗？"
+      },
+      {
+        "s": "o",
+        "en": "Nah, not for one day. If it runs to two or more in a row, we'll need a med cert or a stat dec, but let's not worry about that yet. Hopefully she bounces back quick.",
+        "zh": "不用，一天不需要。如果连续两天或以上，就需要医生证明或者法定声明，不过现在先别担心这个。希望她很快好起来。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, a stat dec is like a written statement I sign myself, instead of a doctor's note?",
+        "zh": "我确认一下，stat dec 就是我自己签的书面声明，用来代替医生证明，对吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, spot on. But since you're seein' the GP anyway, just ask for a cert while you're there. Saves you the hassle later.",
+        "zh": "对，完全正确。不过既然你反正要看 GP，在那儿顺便开张证明吧，省得以后麻烦。"
+      },
+      {
+        "s": "y",
+        "en": "Good point, I'll do that. The other thing is the payroll workshop at ten. I'm meant to be running it.",
+        "zh": "说得对，我会的。还有一件事是十点的薪酬组工作坊，本来是我主持。"
+      },
+      {
+        "s": "o",
+        "en": "Ah yep, I'd forgotten about that. Look, Raj can hold the fort, he's across most of it anyway. Or d'you reckon we should push it back a week?",
+        "zh": "啊对，我都忘了。这样吧，Raj 可以顶上，反正大部分内容他都了解。还是你觉得我们应该推迟一周？"
+      },
+      {
+        "s": "y",
+        "en": "I think Raj can do it. The payroll team are really busy before Christmas, so it's hard to find another time. The slides and the question list are in the project channel on Teams.",
+        "zh": "我觉得 Raj 可以。薪酬组圣诞节前很忙，很难再约时间。幻灯片和问题清单都在 Teams 的项目频道里。"
+      },
+      {
+        "s": "o",
+        "en": "Perfect. Can you flick him a quick message so he's up to speed? Nothing long, just the main bits.",
+        "zh": "太好了。你能给他发个简短消息让他了解情况吗？不用长，说重点就行。"
+      },
+      {
+        "s": "y",
+        "en": "Sure. I'll send him a few dot points before eight-thirty, and I'll ask him to record the session so I can catch up tomorrow.",
+        "zh": "好的。我八点半前给他发几条要点，再请他把会议录下来，我明天补看。"
+      },
+      {
+        "s": "o",
+        "en": "Love that. And honestly, don't stress about your emails today. Whack your out-of-office on and switch off. The work'll still be here tomorrow.",
+        "zh": "很好。还有说真的，今天别操心邮件了。把自动回复设上，好好休息。工作明天还在这儿。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks, I really appreciate that. And if she's still sick tomorrow, what's the best way to let you know?",
+        "zh": "谢谢，真的很感激。如果她明天还病着，怎么通知你最好？"
+      },
+      {
+        "s": "o",
+        "en": "Just flick me a text before eight, I'm usually doin' the school run then, so I won't pick up. A text's easier than a call.",
+        "zh": "八点前给我发个短信就行，那时候我通常在送孩子上学，接不了电话。发短信比打电话方便。"
+      },
+      {
+        "s": "y",
+        "en": "Okay, a text before eight. Got it. Thanks so much, Fiona.",
+        "zh": "好，八点前发短信，明白了。太谢谢你了，Fiona。"
+      },
+      {
+        "s": "o",
+        "en": "No worries at all. Give her a big cuddle from me, and look after yourself too, alright? Don't go catchin' it!",
+        "zh": "一点都不客气。替我好好抱抱她，你自己也保重，好吗？可别被传染了！"
+      },
+      {
+        "s": "y",
+        "en": "Ha, I'll try my best. Talk to you soon. Bye!",
+        "zh": "哈，我尽量。回头聊，拜拜！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say the last part again? I missed it.",
+      "zh": "抱歉，最后那部分能再说一遍吗？我没听清。"
+    },
+    {
+      "en": "Sorry, could you slow down a little? It's a bit noisy here.",
+      "zh": "抱歉，能稍微说慢一点吗？我这边有点吵。"
+    },
+    {
+      "en": "Just to confirm, you mean ___?",
+      "zh": "我确认一下，你的意思是……？"
+    },
+    {
+      "en": "Could you send me the leave policy link on Teams, please?",
+      "zh": "能在 Teams 上把请假规定的链接发给我吗？"
+    },
+    {
+      "en": "I'll text you to confirm what we agreed, just so I don't forget.",
+      "zh": "我发短信确认一下我们说好的事，免得我忘了。"
+    }
+  ],
+  "checklist": [
+    "能在 30 秒内说清：孩子怎么了、今天不能来、请什么假",
+    "听懂了 crook、doing the rounds、no dramas、hold the fort 的意思",
+    "听不清时至少礼貌追问了一次（could you say that again / just to confirm）",
+    "说清了 10 点工作坊谁接手、资料在哪里、会怎么交接",
+    "弄明白了请几天需要 med cert 或 stat dec",
+    "和经理约好了明天的联系方式和时间（8 点前发短信）"
+  ]
+}

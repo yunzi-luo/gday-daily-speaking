@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "lessons": [
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "category": "工作",
+      "title": "孩子半夜发烧，早上打给经理请照护假",
+      "titleEn": "Calling your manager to take carer's leave"
+    },
     {
       "id": "2026-12-06",
       "date": "2026-12-06",
