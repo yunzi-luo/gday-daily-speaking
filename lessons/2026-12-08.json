@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-08",
+  "date": "2026-12-08",
+  "category": "房屋",
+  "title": "物业经理来电约例行房屋检查并顺便报修",
+  "titleEn": "Booking a routine inspection with your property manager",
+  "scene": [
+    "周二中午，你在公司刚吃完饭，租房中介的物业经理 Kristen 打来电话。她说房东要求做每半年一次的例行检查（routine inspection），想约下周时间。Kristen 很热情，但语速很快，一句话里常常塞好几个信息：日期、时间段、钥匙、宠物、要拍照……还会用 have a squiz、pop in、nothing major、chuck it in an email 这类口语。",
+    "你的目标：① 听清检查的日期和时间段，说明你要上班、不在家也可以，确认她用中介的钥匙进门；② 顺便报修两件事：洗衣房水龙头一直滴水、后门纱门破了，并问烟雾报警器一直“滴滴”叫怎么办；③ 问清楚检查会看什么、拍照拍什么，并请她发邮件书面确认。"
+  ],
+  "facts": [
+    {"k": "When", "v": "下周四 12 月 17 日，上午 10 点到 12 点之间（a two-hour window）"},
+    {"k": "Access", "v": "你上班不在家 → Kristen 用中介办公室的钥匙进门；狗要关在后院"},
+    {"k": "Repairs", "v": "洗衣房水龙头滴水、后门纱门破了 → 她派常用的维修工；烟雾报警器归专门的检测公司管"},
+    {"k": "Confirm", "v": "今天下午会发正式的入户通知邮件（notice of entry）"}
+  ],
+  "vocab": [
+    {"en": "routine inspection", "zh": "例行房屋检查（中介定期上门看房子状况）", "ex": "We're due for a routine inspection at your place next week."},
+    {"en": "property manager (PM)", "zh": "物业经理，中介里负责管你这套出租房的人", "ex": "My property manager rang to book a time."},
+    {"en": "notice of entry", "zh": "入户通知（中介进门前必须提前书面通知）", "ex": "I'll send the notice of entry through this arvo."},
+    {"en": "a two-hour window", "zh": "两小时的时间段（不保证几点几分到）", "ex": "We'll be there sometime in a two-hour window, ten till twelve."},
+    {"en": "use the office key", "zh": "用中介办公室保管的备用钥匙进门", "ex": "If you're at work, no worries, I'll use the office key."},
+    {"en": "secure the dog", "zh": "把狗关好、看好", "ex": "Could you make sure the dog's secured out the back?"},
+    {"en": "dripping tap", "zh": "一直滴水的水龙头", "ex": "The laundry tap's been dripping for a couple of weeks."},
+    {"en": "flyscreen", "zh": "纱门/纱窗（防蚊虫）", "ex": "The flyscreen on the back door has a big tear in it."},
+    {"en": "chirping / beeping", "zh": "烟雾报警器“滴滴”叫，通常是电池快没电", "ex": "The smoke alarm in the hallway keeps chirping at night."},
+    {"en": "maintenance request", "zh": "报修申请（通常在租客门户网站或邮件里提交）", "ex": "Can you pop a maintenance request in on the tenant portal?"},
+    {"en": "general wear and tear", "zh": "正常使用造成的磨损（不算租客的责任）", "ex": "A few marks on the walls is just general wear and tear."},
+    {"en": "condition report", "zh": "房屋状况报告（检查后交给房东）", "ex": "The photos go into the condition report for the owner."}
+  ],
+  "listening": [
+    {
+      "en": "Hi, it's Kristen from Harbour Property, is now an alright time for a quick chat?",
+      "sound": "“is now an alright time” 连读成 /ɪz naʊ ən ɔːlˈraɪt taɪm/，听起来像 “iznow-a-nalright-time”；中介名字说得很快，听不清也没关系，听到 Kristen 和 property 就知道是中介。",
+      "zh": "你好，我是 Harbour 地产的 Kristen，现在方便聊几句吗？",
+      "reply": "Hi Kristen, yeah, I've got a few minutes. What's up?"
+    },
+    {
+      "en": "So you're due for a routine, I was thinking Thursdee the seventeenth, sometime between ten and twelve?",
+      "sound": "“routine” 后面省掉了 inspection，澳洲人常这么说；“Thursdee” 是 Thursday 的澳洲读法；“between ten and twelve” 里 and 弱读成 /ən/。",
+      "zh": "你们该做例行检查了，我想约下周四 17 号，上午 10 点到 12 点之间，可以吗？",
+      "reply": "Thursday the seventeenth is fine. I'll be at work though, is that okay?"
+    },
+    {
+      "en": "No dramas, I'll just let meself in with the office key and have a quick squiz.",
+      "sound": "“meself” 是 myself 的口语读法；“have a quick squiz” = 快速看一眼，squiz 读 /skwɪz/；“let meself in” 连读成 “let-meself-in”。",
+      "zh": "没问题，我用办公室的钥匙自己进去，快速看一圈。",
+      "reply": "Great, thanks. Do I need to do anything before you come?"
+    },
+    {
+      "en": "Just make sure the pooch is out the back, and if there's anything that needs fixing, chuck it in an email.",
+      "sound": "“pooch” = 狗狗（口语）；“out the back” = 在后院；“chuck it in an email” 连读成 “chuckitinanemail”，意思是“写到邮件里发给我”。",
+      "zh": "只要把狗狗关在后院就行，有什么要修的，写邮件发给我。",
+      "reply": "Will do. Actually, there are a couple of things I can mention now."
+    },
+    {
+      "en": "Oh, the smoke alarms aren't us, that's the compliance mob, they'll swap the battery for nothing.",
+      "sound": "“aren't us” 意思是“不归我们管”；“the compliance mob” = 负责安全检测的那家公司（mob 口语指一伙人/一家公司）；“for nothing” = 免费。",
+      "zh": "哦，烟雾报警器不归我们管，是安全检测公司负责的，他们免费换电池。",
+      "reply": "Oh good. Do I need to call them, or will you organise it?"
+    },
+    {
+      "en": "It's nothing major, I'm just checking it's being looked after, I'm not there to judge your housekeeping!",
+      "sound": "“nothing major” = 没什么大事；“looked after” 连读 /lʊktɑːftə/；结尾语调轻松，是在让你放心，不用大扫除。",
+      "zh": "没什么大不了的，我只是看看房子有没有被好好爱护，不是来检查你打扫得干不干净的！",
+      "reply": "Ha, that's good to hear. So what will you actually be looking at?"
+    }
+  ],
+  "speech": {
+    "topic": "租房时我最看重的三件事",
+    "paragraphs": [
+      "Today I want to talk about the three things that matter most to me when I rent a house in Australia.",
+      "The first thing is location. I have kids, so I want to live close to a good school and a park. I also don't want a long drive to work, because traffic in the morning can be really stressful. If I can walk to the shops or catch a bus easily, that's a big bonus. For me, a slightly smaller house in a great spot is better than a big house that's far from everything.",
+      "The second thing is a good property manager. When something breaks, like a leaking tap or a hot water system, I need someone who answers the phone and organises a tradie quickly. I've learned that it's a good idea to report problems early and put everything in writing. An email is better than a phone call, because there's a record. A friendly and organised property manager makes renting so much easier.",
+      "The third thing is a safe and comfortable home. In Adelaide, summer can be very hot, so air conditioning is really important to me. I also check that the smoke alarms work, that the doors and windows lock properly, and that there are flyscreens, because the flies and mosquitoes can be annoying.",
+      "Of course, I also try to be a good tenant. I pay the rent on time, I keep the garden tidy, and I clean the house before every routine inspection, even though the property manager says I don't have to. I think if you look after the house, the owner is more likely to look after you too."
+    ],
+    "zh": "我在澳洲租房最看重三件事：第一是位置，要离学校、公园近，上班不用开太久，买东西坐车方便，小一点但位置好的房子比大但偏的更好；第二是靠谱的物业经理，东西坏了能及时找师傅，而且我学会了尽早报修、尽量用邮件留下书面记录；第三是安全舒适，阿德莱德夏天很热，空调很重要，还要检查烟雾报警器、门窗锁和纱窗。同时我也努力做个好租客：按时交租、打理花园、每次例行检查前都打扫，因为你爱护房子，房东也更愿意照顾你。",
+    "patterns": [
+      {"en": "The ___ thing that matters most to me is ___.", "zh": "我最看重的（第几）件事是……"},
+      {"en": "For me, ___ is better than ___.", "zh": "对我来说，……比……更好（表达取舍）"},
+      {"en": "I've learned that it's a good idea to ___.", "zh": "我学到了，……是个好办法（分享经验）"},
+      {"en": "If you ___, ___ is more likely to ___.", "zh": "如果你……，……就更可能……（讲道理、收尾）"}
+    ]
+  },
+  "dialogue": {
+    "other": {"name": "Kristen", "role": "租房中介的物业经理", "voice": "f"},
+    "lines": [
+      {"s": "o", "en": "Hi, it's Kristen from Harbour Property. Is now an alright time for a quick chat?", "zh": "你好，我是 Harbour 地产的 Kristen。现在方便聊几句吗？"},
+      {"s": "y", "en": "Hi Kristen. Yeah, I've just finished lunch, so I've got a few minutes. What's up?", "zh": "你好 Kristen。可以，我刚吃完午饭，有几分钟。什么事？"},
+      {"s": "o", "en": "Lovely. So, um, the owner's asked us to do the six-monthly routine at your place, so I'm just ringing round to lock in a time. I was thinking Thursdee the seventeenth, sometime between ten and twelve?", "zh": "好的。嗯，房东让我们做每半年一次的例行检查，我在挨个打电话约时间。我想约下周四 17 号，上午 10 点到 12 点之间，行吗？"},
+      {"s": "y", "en": "Sorry, could you say the date again a bit slower? Was that the seventeenth?", "zh": "抱歉，日期能说慢一点再说一遍吗？是 17 号吗？"},
+      {"s": "o", "en": "Yep, Thursday the seventeenth of December, and it's a two-hour window, ten till twelve. I can't give you an exact time, sorry, I've got a few on that morning.", "zh": "对，12 月 17 号周四，是两小时的时间段，10 点到 12 点。抱歉没法给你准确时间，那天上午我要看好几套。"},
+      {"s": "y", "en": "That's fine. The only thing is I'll be at work, so I won't be home. Is that okay?", "zh": "没问题。只是那天我要上班，不在家。这样可以吗？"},
+      {"s": "o", "en": "No dramas at all, most people aren't. I'll just let meself in with the office key, have a quick squiz, and lock up behind me. You've still got the dog, yeah?", "zh": "完全没问题，大部分人都不在家。我用办公室的钥匙进去，快速看一圈，走的时候锁好门。你们还养着那只狗吧？"},
+      {"s": "y", "en": "Yes, we've still got Biscuit. He's friendly, but he does bark a lot.", "zh": "对，还养着 Biscuit。它很友好，但很爱叫。"},
+      {"s": "o", "en": "Ha, they all do. Just make sure the pooch is out the back with the side gate shut, and I'll be in and out before he knows it.", "zh": "哈，狗都这样。只要把它关在后院、侧门关好就行，我很快进出，它都反应不过来。"},
+      {"s": "y", "en": "Sure, I'll do that. While I've got you, there are a couple of things that need fixing. Is it okay if I tell you now?", "zh": "好的，我会安排。趁着跟你通话，有几样东西需要修。我现在跟你说可以吗？"},
+      {"s": "o", "en": "Yeah, go for it. I'll jot them down.", "zh": "可以，说吧。我记一下。"},
+      {"s": "y", "en": "First, the tap in the laundry has been dripping for about two weeks. I've turned it really tight, but it still drips. And second, the flyscreen on the back door has a big tear in it.", "zh": "第一，洗衣房的水龙头已经滴了大概两个星期。我拧得很紧了，还是滴。第二，后门的纱门破了个大口子。"},
+      {"s": "o", "en": "Righto, laundry tap, probably just needs a new washer, and the back flyscreen. I'll get our handyman, Steve, to pop round. He'll give you a call first to sort out access. Anything else?", "zh": "好的，洗衣房水龙头，大概换个垫圈就行，还有后门纱门。我让我们的维修工 Steve 过去一趟，他会先给你打电话约进门时间。还有别的吗？"},
+      {"s": "y", "en": "Yes, one more. The smoke alarm in the hallway keeps beeping at night. I think the battery's low. Should I change it myself?", "zh": "还有一个。走廊的烟雾报警器晚上一直滴滴叫，我觉得是电池快没电了。我应该自己换吗？"},
+      {"s": "o", "en": "Oh, don't touch that one. Smoke alarms aren't us, that's the compliance mob. They'll come out and swap the battery for nothing, it's all covered under the owner's service.", "zh": "哦，那个别动。烟雾报警器不归我们管，是安全检测公司负责的。他们会上门免费换电池，房东的服务合同里都包了。"},
+      {"s": "y", "en": "Just to confirm, you mean another company will contact me about the smoke alarm, and I don't need to pay anything?", "zh": "我确认一下，你的意思是另一家公司会联系我处理烟雾报警器，我不用付钱，对吗？"},
+      {"s": "o", "en": "Spot on. I'll log it today, and they'll text you to book a time, usually within a week or so.", "zh": "完全正确。我今天就登记，他们会发短信给你约时间，一般一周左右。"},
+      {"s": "y", "en": "Great. And for the inspection, what will you actually be checking? Do I need to clean the whole house?", "zh": "太好了。那检查时你们具体看什么？我需要把整个房子打扫一遍吗？"},
+      {"s": "o", "en": "Honestly, it's nothing major. I'm just checking the place is being looked after, no damage, no leaks, gardens are tidy, that sort of thing. I'm not there to judge your housekeeping!", "zh": "说实话，没什么大事。我只是看看房子有没有被爱护：没有损坏、没有漏水、花园整洁之类的。我不是来检查你打扫得干不干净的！"},
+      {"s": "y", "en": "That's a relief. Will you take photos inside?", "zh": "那就放心了。你会在屋里拍照吗？"},
+      {"s": "o", "en": "I will, yeah, just of the property itself, walls, floors, that kind of thing, for the condition report that goes to the owner. I try not to get any personal stuff in the shots, but if there's anything you'd rather I didn't snap, just pop it away.", "zh": "会的，只拍房子本身，墙、地板之类的，用来写给房东的状况报告。我尽量不拍到私人物品，不过有什么你不想被拍到的，收起来就好。"},
+      {"s": "y", "en": "Okay, good to know. Could you please send me an email to confirm the date and the repairs, just so I have it in writing?", "zh": "好的，明白了。能麻烦你发封邮件确认一下日期和报修的事吗？这样我有个书面记录。"},
+      {"s": "o", "en": "Absolutely. I'll send the formal notice of entry through this arvo, and I'll chuck the repairs in there too, with the job numbers once they're raised.", "zh": "当然。我今天下午会把正式的入户通知发给你，报修的事也一起写进去，等工单开好了再附上工单号。"},
+      {"s": "y", "en": "Perfect. Thanks so much, Kristen.", "zh": "太好了。非常感谢你，Kristen。"},
+      {"s": "o", "en": "No worries at all. Enjoy the rest of your day, and give Biscuit a pat for me. See ya!", "zh": "不客气。祝你今天剩下的时间愉快，替我摸摸 Biscuit。拜拜！"}
+    ]
+  },
+  "rescue": [
+    {"en": "Sorry, could you say the date and time again a bit slower?", "zh": "抱歉，日期和时间能说慢一点再说一遍吗？"},
+    {"en": "Sorry, was that the seventeenth or the seventh?", "zh": "抱歉，是 17 号还是 7 号？"},
+    {"en": "Just to confirm, you mean ___?", "zh": "我确认一下，你的意思是……？"},
+    {"en": "Could you spell the handyman's name for me, please?", "zh": "能把维修工的名字拼一下吗？"},
+    {"en": "Could you send me an email to confirm, just so I have it in writing?", "zh": "能发封邮件确认一下吗？这样我有书面记录。"}
+  ],
+  "checklist": [
+    "听清并复述了检查日期（17 号周四）和时间段（10 点到 12 点）",
+    "听懂了 have a quick squiz、no dramas、out the back、chuck it in an email 的意思",
+    "说明了自己上班不在家，并确认她用办公室钥匙进门、狗要关在后院",
+    "清楚地报修了两件事：洗衣房水龙头滴水、后门纱门破了",
+    "弄明白了烟雾报警器归检测公司管、不要自己换、不用付钱",
+    "至少礼貌追问了两次，并请她发邮件书面确认"
+  ]
+}
