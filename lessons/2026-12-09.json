@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "category": "求职",
+  "title": "大学招聘顾问来电初筛问薪资和入职时间",
+  "titleEn": "A phone screen about salary, notice period and start dates",
+  "scene": [
+    "周三午休，你上周在网上投了一所大学 IT 部门的 Business Analyst 岗位（12 个月合同）。大学招聘团队（Talent Acquisition）的顾问 Natalie 打来电话做 15 分钟的电话初筛（phone screen）。她很友好，但语速快，一口气会问好几件事：为什么申请、现在什么情况、期望薪资（what ballpark are you looking at）、离职通知期（notice period）、什么时候能来上班、圣诞前后有没有休假……还会说 what are you on at the moment、plus super、with a view to extending、pop you through 这类说法。",
+    "你的目标：① 用一两句话说清为什么想要这个岗位、自己做过什么；② 礼貌地不说现在的工资，只给出期望薪资范围，并确认数字含不含 super；③ 讲清楚通知期和最早入职时间，问清合同期、混合办公安排，以及下一步面试流程和什么时候有消息。"
+  ],
+  "facts": [
+    {
+      "k": "Role",
+      "v": "大学 IT 部门 Business Analyst，12 个月合同，有可能续约（with a view to extending）"
+    },
+    {
+      "k": "Pay",
+      "v": "薪资区间约 $105k–$115k，另加 super（plus super）"
+    },
+    {
+      "k": "Start",
+      "v": "你的通知期 4 周 → 最早 1 月中旬开始；12 月底学校放假关门（shutdown）"
+    },
+    {
+      "k": "Next",
+      "v": "下周和招聘经理 + 一位同事做 panel 面试；本周五前无论结果都会通知你"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "phone screen",
+      "zh": "电话初筛（正式面试前的简短电话）",
+      "ex": "It's just a quick phone screen, fifteen minutes max."
+    },
+    {
+      "en": "talent acquisition",
+      "zh": "公司内部的招聘团队",
+      "ex": "I'm calling from the talent acquisition team at the uni."
+    },
+    {
+      "en": "salary expectations",
+      "zh": "期望薪资",
+      "ex": "Do you mind if I ask about your salary expectations?"
+    },
+    {
+      "en": "what ballpark are you looking at?",
+      "zh": "你期望的大概是什么范围？",
+      "ex": "So what ballpark are you looking at for this one?"
+    },
+    {
+      "en": "plus super / inclusive of super",
+      "zh": "另加养老金 / 已含养老金（问薪资一定要确认）",
+      "ex": "Is that one-ten plus super, or inclusive of super?"
+    },
+    {
+      "en": "notice period",
+      "zh": "离职通知期",
+      "ex": "My notice period is four weeks."
+    },
+    {
+      "en": "fixed-term contract",
+      "zh": "固定期限合同",
+      "ex": "It's a twelve-month fixed-term contract to start with."
+    },
+    {
+      "en": "with a view to extending",
+      "zh": "有意向续约/延长",
+      "ex": "It's twelve months with a view to extending."
+    },
+    {
+      "en": "hybrid / three days in the office",
+      "zh": "混合办公 / 每周三天在办公室",
+      "ex": "We're hybrid, so it's three days in, two from home."
+    },
+    {
+      "en": "shortlist",
+      "zh": "入围名单；把人列入候选",
+      "ex": "We're putting the shortlist together this week."
+    },
+    {
+      "en": "hiring manager",
+      "zh": "招聘经理（将来的直属领导）",
+      "ex": "I'll pass your details on to the hiring manager."
+    },
+    {
+      "en": "shutdown",
+      "zh": "（年底）停工放假期",
+      "ex": "The uni goes into shutdown from the twenty-fourth."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Hi, it's Natalie from the uni's talent acquisition team, is now still a good time?",
+      "sound": "“is now still a good time” 连读成 “iz-now-still-a-good-time”，still 很轻；“the uni's” 读 /ðə ˈjuːniz/，澳洲人几乎不说 university。",
+      "zh": "你好，我是大学招聘团队的 Natalie，现在还方便吗？",
+      "reply": "Hi Natalie, yes, perfect timing. I'm on my lunch break."
+    },
+    {
+      "en": "I'll keep it brief, I've just gotta run through a few screening questions with ya.",
+      "sound": "“gotta” = got to；“run through” 连读 “run-thru”；“with ya” 里 ya = you，弱读成 /jə/。",
+      "zh": "我尽量简短，就是要跟你过几个初筛问题。",
+      "reply": "Sure, no worries. Go ahead."
+    },
+    {
+      "en": "So what are you on at the moment, roughly?",
+      "sound": "“what are you on” 连读成 “wot-a-ya-on”，on 重读；“be on + 钱” 是澳洲常说的“现在工资多少”。整句很快，很容易只听到 “moment”。",
+      "zh": "那你现在大概拿多少工资？",
+      "reply": "I'd rather focus on this role, but I'm looking at around one-ten to one-fifteen plus super."
+    },
+    {
+      "en": "Yep, that's sitting right in the band, it's one-oh-five to one-fifteen plus super.",
+      "sound": "“sitting right in the band” = 正好在薪资区间里；数字 “one-oh-five” = $105,000，“one-fifteen” = $115,000，澳洲人说年薪常省掉 thousand。",
+      "zh": "嗯，正好在这个岗位的区间里，是 10.5 万到 11.5 万另加 super。",
+      "reply": "Great, just to confirm, that's plus super, not inclusive?"
+    },
+    {
+      "en": "And what's your notice period looking like? Have you got any leave booked over the break?",
+      "sound": "“what's your notice period looking like” = 你的通知期大概多久；“over the break” 指圣诞到新年这段假期，break 前的 the 弱读。",
+      "zh": "你的离职通知期大概多久？圣诞假期有没有已经订好的休假？",
+      "reply": "It's four weeks, and I'm away the last week of December."
+    },
+    {
+      "en": "Leave it with me, I'll pop you through to the hiring manager and you'll hear from me by Friday either way.",
+      "sound": "“leave it with me” = 交给我处理；“pop you through to” = 把你推荐给；“either way” = 不管结果如何，常在句尾很快带过。",
+      "zh": "交给我吧，我会把你推荐给招聘经理，不管结果如何，周五前都会告诉你。",
+      "reply": "That sounds great. Thanks so much, Natalie."
+    }
+  ],
+  "speech": {
+    "topic": "为什么我想换到一份新的分析师工作",
+    "paragraphs": [
+      "I've been working as a business analyst for about five years now, mostly in finance and payroll systems. I enjoy my current job, and I've learned a lot from my team. But lately I've started to feel that I'm doing the same kind of project again and again, and I'm ready for a new challenge.",
+      "The thing I enjoy most about my work is the people side. I like sitting down with users, finding out what really slows them down, and turning that into clear requirements that the developers can actually build. When a new system goes live and people tell me it saves them an hour a day, that's the best part of the job for me.",
+      "That's why a role in a bigger organisation with lots of different teams appeals to me. I'd get to work with students, teaching staff and back-office teams, and every group has different needs. I think that variety would help me grow, especially in stakeholder management and in running workshops with large groups.",
+      "Of course, a change also has to work for my family. I have young kids, so a hybrid arrangement and a little flexibility around school pick-ups really matter to me. I'm very organised with my time, though, and I always make sure my work gets done.",
+      "So for my next step, I'm looking for a team that values clear communication, a manager who gives honest feedback, and projects that make a real difference to the people who use them. If I can find that, I'm confident I can hit the ground running and add value quickly."
+    ],
+    "zh": "我做业务分析师大约五年了，主要做财务和薪酬系统。我喜欢现在的工作，也学到了很多，但最近觉得总在重复同类项目，想要新的挑战。我最喜欢工作中“和人打交道”的部分：和用户坐下来，弄清楚什么拖慢了他们，再变成开发能做的清晰需求；系统上线后有人说每天能省一小时，是最有成就感的时刻。所以我很想去一个团队多、需求多样的大机构，这能帮我在利益相关方管理和主持大型工作坊方面成长。当然，换工作也要兼顾家庭：孩子还小，混合办公和接送孩子的一点灵活性对我很重要，但我很会安排时间，一定把工作做好。下一步，我希望找到一个重视清晰沟通、经理会给诚实反馈、项目真正有意义的团队，相信我能很快上手并做出贡献。",
+    "patterns": [
+      {
+        "en": "Lately I've started to feel that ___, and I'm ready for ___.",
+        "zh": "最近我开始觉得……，我准备好迎接……了（解释为什么换工作，不说前东家坏话）"
+      },
+      {
+        "en": "The thing I enjoy most about my work is ___.",
+        "zh": "我工作中最喜欢的是……"
+      },
+      {
+        "en": "That's why ___ really appeals to me.",
+        "zh": "这就是为什么……对我很有吸引力"
+      },
+      {
+        "en": "I'm looking at around ___ to ___ plus super, but I'm flexible for the right role.",
+        "zh": "我期望大约……到……另加 super，合适的岗位我可以灵活（谈薪资万能句）"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Natalie",
+      "role": "大学招聘团队顾问",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hi, is that Amy? It's Natalie from the uni's talent acquisition team. You applied for the BA role last week. Is now still a good time?",
+        "zh": "你好，是 Amy 吗？我是大学招聘团队的 Natalie。你上周申请了 BA 岗位。现在还方便吗？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Natalie, yes, perfect timing. I'm on my lunch break, so I've got about twenty minutes.",
+        "zh": "你好 Natalie，方便，时间刚好。我在午休，大概有二十分钟。"
+      },
+      {
+        "s": "o",
+        "en": "Lovely, I'll keep it brief. It's just a quick phone screen, fifteen minutes max. I've gotta run through a few questions with ya before I pass anything on to the hiring manager. That alright?",
+        "zh": "好的，我尽量简短。只是个快速电话初筛，最多十五分钟。在转给招聘经理之前，我得跟你过几个问题。可以吗？"
+      },
+      {
+        "s": "y",
+        "en": "Sure, no worries. Go ahead.",
+        "zh": "当然，没问题，请说。"
+      },
+      {
+        "s": "o",
+        "en": "Great. So first up, in a nutshell, what made you put your hand up for this one?",
+        "zh": "好。首先，简单说说，你为什么会申请这个岗位？"
+      },
+      {
+        "s": "y",
+        "en": "I've been a business analyst for about five years, mostly on finance and payroll systems. I really enjoy working with lots of different users, and a uni has so many different teams, so the variety appeals to me.",
+        "zh": "我做业务分析师大约五年了，主要做财务和薪酬系统。我很喜欢和各种不同的用户打交道，大学里团队特别多，这种多样性很吸引我。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, nice. And just so you know, it's a twelve-month fixed-term contract to start with, with a view to extending. The student systems project's got funding through to at least mid-twenty-eight, so, you know, it's looking pretty solid. Are you okay with a contract?",
+        "zh": "嗯，不错。另外跟你说一下，这是一份先签 12 个月的固定期限合同，有意向续约。学生系统项目的经费至少到 2028 年年中，所以挺稳的。你能接受合同制吗？"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that last part again a bit slower? The funding goes until when?",
+        "zh": "不好意思，最后那部分能说慢一点再说一遍吗？经费到什么时候？"
+      },
+      {
+        "s": "o",
+        "en": "Course. The project's funded until at least the middle of twenty twenty-eight. So twelve months on paper, but there's a good chance it'll roll over.",
+        "zh": "当然。项目经费至少到 2028 年年中。所以合同上写 12 个月，但很有可能续下去。"
+      },
+      {
+        "s": "y",
+        "en": "Okay, got it. Yes, I'm happy with a contract, especially if there's a good chance of extending.",
+        "zh": "好，明白了。可以，我接受合同制，尤其是有很大机会续约的话。"
+      },
+      {
+        "s": "o",
+        "en": "Good stuff. Now, the awkward one. What are you on at the moment, roughly, and what ballpark are you looking at?",
+        "zh": "很好。现在问个有点尴尬的问题。你现在大概拿多少，期望的大概是什么范围？"
+      },
+      {
+        "s": "y",
+        "en": "I'd rather focus on this role, if that's okay. I'm looking at around one-ten to one-fifteen, but I'm flexible for the right role.",
+        "zh": "如果可以的话，我更想聊这个岗位本身。我期望大约 11 万到 11.5 万，不过遇到合适的岗位我可以灵活。"
+      },
+      {
+        "s": "o",
+        "en": "Yep, totally fine. That's sitting right in the band, actually. It's one-oh-five to one-fifteen plus super.",
+        "zh": "嗯，完全没问题。其实正好在区间里。这个岗位是 10.5 万到 11.5 万另加 super。"
+      },
+      {
+        "s": "y",
+        "en": "Great. Just to confirm, that's plus super, not inclusive of super?",
+        "zh": "太好了。想确认一下，是另加 super，不是含 super 的？"
+      },
+      {
+        "s": "o",
+        "en": "Plus super, yep. On top of that there's the uni's leave loading and seventeen percent employer super, which is pretty generous. Righto, and what's your notice period looking like? Have you got any leave booked over the break?",
+        "zh": "对，另加 super。除此之外还有大学的休假补贴，而且雇主 super 是 17%，挺优厚的。好嘞，你的离职通知期大概多久？圣诞假期有没有已经订好的休假？"
+      },
+      {
+        "s": "y",
+        "en": "My notice period is four weeks. And I'm away the last week of December with the kids.",
+        "zh": "我的通知期是四周。十二月最后一周我要带孩子出去。"
+      },
+      {
+        "s": "o",
+        "en": "No dramas, we're in shutdown from the twenty-fourth anyway, so realistically we'd be looking at a mid-January start, maybe the nineteenth-ish, depending on when you sign.",
+        "zh": "没关系，反正我们 24 号起就停工放假了，所以实际上入职大概在一月中旬，可能 19 号左右，看你什么时候签合同。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean I'd start around the nineteenth of January?",
+        "zh": "想确认一下，您是说我大约一月十九号入职？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, roughly. Don't hold me to it, but that's the plan.",
+        "zh": "对，大概吧。别把我这话当准，但计划是这样。"
+      },
+      {
+        "s": "y",
+        "en": "That works for me. Can I ask about the working arrangements? Is it hybrid?",
+        "zh": "我可以。能问一下工作安排吗？是混合办公吗？"
+      },
+      {
+        "s": "o",
+        "en": "It is. The team's three days in, two from home, and the hiring manager's pretty relaxed about start and finish times, as long as you're around for the core hours, ten till three.",
+        "zh": "是的。团队每周三天在办公室、两天在家，招聘经理对上下班时间挺宽松的，只要核心时间十点到三点在就行。"
+      },
+      {
+        "s": "y",
+        "en": "That's perfect, because I do school pick-ups a couple of days a week. What are the next steps from here?",
+        "zh": "那太好了，因为我每周有几天要接孩子放学。接下来的流程是什么？"
+      },
+      {
+        "s": "o",
+        "en": "Leave it with me. I'll pop you through to the hiring manager today. We're putting the shortlist together this week, and interviews'll be next Tuesday or Wednesday, a panel with the manager and one of the senior BAs. Either way, you'll hear from me by Friday.",
+        "zh": "交给我吧。我今天就把你推荐给招聘经理。我们这周确定入围名单，面试在下周二或周三，是 panel 面试，有经理和一位资深 BA。不管结果如何，周五前我都会联系你。"
+      },
+      {
+        "s": "y",
+        "en": "Sounds great. Could you please email me the position description as well, so I can prepare?",
+        "zh": "听起来很好。可以麻烦您把职位描述也发邮件给我吗？我好准备。"
+      },
+      {
+        "s": "o",
+        "en": "Absolutely, I'll flick it through this arvo. Thanks for your time, Amy. Enjoy the rest of your lunch!",
+        "zh": "当然，我今天下午就发给你。谢谢你的时间，Amy。午饭慢用！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再说一遍吗？"
+    },
+    {
+      "en": "Just to confirm, is that plus super or inclusive of super?",
+      "zh": "想确认一下，是另加 super 还是含 super？"
+    },
+    {
+      "en": "I'd rather focus on this role, but I'm looking at around ___.",
+      "zh": "我更想聊这个岗位，不过我期望大约……（不说现在工资）"
+    },
+    {
+      "en": "Sorry, I missed the date. Was that the nineteenth or the ninth?",
+      "zh": "不好意思，我没听清日期，是 19 号还是 9 号？"
+    },
+    {
+      "en": "Could you please email me the details so I've got them in writing?",
+      "zh": "可以把细节发邮件给我吗？我好有书面记录。"
+    }
+  ],
+  "checklist": [
+    "能用两三句话说清为什么申请这个岗位，不说前东家坏话",
+    "被问 what are you on 时，能礼貌地只给出期望范围",
+    "听懂 one-oh-five to one-fifteen 这种年薪说法，并确认 plus super 还是 inclusive",
+    "能说清通知期和最早入职时间，并用 Just to confirm 复述日期",
+    "能问清合同期、混合办公安排和下一步面试流程",
+    "最后请对方发邮件确认（职位描述、面试时间）"
+  ]
+}

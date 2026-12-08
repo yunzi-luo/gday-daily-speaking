@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "lessons": [
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "category": "求职",
+      "title": "大学招聘顾问来电初筛问薪资和入职时间",
+      "titleEn": "A phone screen about salary, notice period and start dates"
+    },
     {
       "id": "2026-12-08",
       "date": "2026-12-08",
