@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "lessons": [
+    {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "category": "保险/医疗",
+      "title": "皮肤专科来电改复诊并提醒转诊单到期",
+      "titleEn": "The specialist's rooms call to move your follow-up"
+    },
     {
       "id": "2026-12-09",
       "date": "2026-12-09",

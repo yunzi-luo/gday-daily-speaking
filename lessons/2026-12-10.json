@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "category": "保险/医疗",
+  "title": "皮肤专科来电改复诊并提醒转诊单到期",
+  "titleEn": "The specialist's rooms call to move your follow-up",
+  "scene": [
+    "周四上午你在上班，手机响了。是皮肤专科诊所 Parkside Skin 的前台 Shannon 打来的：你上个月在这里切除了一颗痣，原定下周一（12 月 14 日）上午找 Dr Harris 复诊看结果和伤口。可 Dr Harris 临时有事（has been called away），周一的号全部要改。Shannon 语速很快，一口气给你两个选项，还顺口提醒你：GP 开的转诊单（referral）快过期了，过期后没有新转诊单就拿不到 Medicare 退款。她会说 move her list around、pop you in、hang on for、runs out、be up for the full fee、cancellation list 这类说法。",
+    "你的目标：① 听懂为什么要改期、两个新时间分别是哪天几点、跟哪位医生；② 问清转诊单到期的影响，确认需要新转诊单、让 GP 怎么发过去；③ 选一个合适的时间，问清费用和取消规定，请她把预约短信或邮件发给你确认，并让她把你放进候补名单。"
+  ],
+  "facts": [
+    {"k": "Old", "v": "周一 12 月 14 日 10:20，Dr Harris → 医生临时有事，取消"},
+    {"k": "Options", "v": "① 周四 17 日 4:30pm，另一位皮肤科医生 Dr Kim ② 周二 22 日 9:15am，等 Dr Harris"},
+    {"k": "Referral", "v": "GP 转诊单 12 月 20 日到期 → 22 日来需要新的转诊单，GP 直接 email 给诊所即可"},
+    {"k": "Fee", "v": "复诊 $160，当天刷卡后 Medicare 退约 $75；少于 24 小时取消收 $50"}
+  ],
+  "vocab": [
+    {"en": "the specialist's rooms", "zh": "专科医生诊所（澳洲常把专科诊所叫 rooms）", "ex": "I'm calling from Dr Harris's rooms about your appointment."},
+    {"en": "follow-up (appointment)", "zh": "复诊", "ex": "You're booked in for a follow-up on Monday morning."},
+    {"en": "be called away", "zh": "（医生）临时有事被叫走、来不了", "ex": "Dr Harris has been called away, so we're moving her list."},
+    {"en": "move someone's list around", "zh": "调整医生当天的病人名单（改期）", "ex": "We're having to move her Monday list around."},
+    {"en": "pop you in with…", "zh": "给你约到某位医生那里", "ex": "I can pop you in with Dr Kim on Thursday instead."},
+    {"en": "hang on for…", "zh": "（宁愿）等某人／某时间", "ex": "If you'd rather hang on for Dr Harris, it's the twenty-second."},
+    {"en": "referral runs out / expires", "zh": "转诊单到期失效（GP 给专科的转诊一般 12 个月有效）", "ex": "Your referral runs out on the twentieth."},
+    {"en": "a fresh referral", "zh": "一张新的转诊单", "ex": "You'll need a fresh referral from your GP before you come in."},
+    {"en": "Medicare rebate", "zh": "Medicare 退款", "ex": "Without a valid referral you won't get the Medicare rebate."},
+    {"en": "be up for (the full fee)", "zh": "要自己承担（全额费用）", "ex": "Otherwise you'd be up for the full fee."},
+    {"en": "cancellation list", "zh": "候补名单（有人取消就通知你）", "ex": "I'll pop you on the cancellation list just in case."},
+    {"en": "late cancellation fee", "zh": "临时取消费", "ex": "There's a fifty-dollar late cancellation fee under twenty-four hours."}
+  ],
+  "listening": [
+    {
+      "en": "Hi, it's Shannon calling from Parkside Skin. Have you got a sec?",
+      "sound": "“Have you got a sec” 连读成 “hav-ya-got-a-sec”，sec = second（一会儿）；诊所名常常一带而过，听到 Skin / Clinic / rooms 就知道是诊所。",
+      "zh": "你好，我是 Parkside Skin 诊所的 Shannon，你现在有空说两句吗？",
+      "reply": "Hi Shannon, yes, I've got a minute. What's up?"
+    },
+    {
+      "en": "Dr Harris has been called away unfortunately, so we're having to move her Monday list around.",
+      "sound": "“has been” 弱读成 “z-bin”，“called away” 连成 “call-duh-way”；“list” 不是清单，是医生当天的病人名单。",
+      "zh": "很遗憾 Dr Harris 临时有事来不了，所以她周一的病人都要改期。",
+      "reply": "Oh, okay. So my Monday appointment is cancelled?"
+    },
+    {
+      "en": "I can pop you in with Dr Kim on Thursdee the seventeenth at half four, or if you'd rather hang on for Dr Harris, it's Tuesdee the twenty-second, quarter past nine.",
+      "sound": "Thursdee / Tuesdee = Thursday / Tuesday，澳洲人 day 常读成 /di/；“half four” = 4:30；“quarter past nine” = 9:15；“you'd rather” 读 “yood-rah-tha”。信息量大，记下日期+时间+医生。",
+      "zh": "我可以给你约 17 号周四四点半看 Dr Kim；或者你想等 Dr Harris 的话，就是 22 号周二九点一刻。",
+      "reply": "Sorry, could you say those two options again a bit slower? I'd like to write them down."
+    },
+    {
+      "en": "Just a heads-up, your referral from your GP runs out on the twentieth, so you'll need a fresh one.",
+      "sound": "“heads-up” = 提前提醒；“runs out” 连成 “run-zout”；“twentieth” 常读成 “twen-ee-eth”，t 被吞掉。",
+      "zh": "提醒你一下，你 GP 开的转诊单 20 号到期，所以你需要一张新的。",
+      "reply": "Just to confirm, if I come on the twenty-second, I need a new referral first?"
+    },
+    {
+      "en": "Otherwise you won't get the rebate back from Medicare, you'd be up for the full whack.",
+      "sound": "“Otherwise” 前面常有停顿；“you'd be up for” = 你得自己出；“the full whack” 是口语，意思是全额费用（= the full fee）。",
+      "zh": "不然 Medicare 不会退你钱，全额都要你自己出。",
+      "reply": "Right, I'll ask my GP to send a new one this week."
+    },
+    {
+      "en": "No worries, I'll pop you on the cancellation list and give you a buzz if anything comes up.",
+      "sound": "“pop you on” 连成 “pop-ya-on”；“give you a buzz” = 给你打电话；“comes up” = 有空出来（有人取消）。",
+      "zh": "没问题，我把你放进候补名单，有空位就给你打电话。",
+      "reply": "That'd be great, thanks. Mornings or late afternoons suit me best."
+    }
+  ],
+  "speech": {
+    "topic": "我在澳洲看专科医生学到的几件事",
+    "paragraphs": [
+      "When I first moved to Australia, I didn't understand how the health system worked. In China, if you want to see a specialist, you can usually just go to the hospital and line up. Here, it's quite different, and I learned that the hard way.",
+      "The first thing I learned is that you almost always need a referral from your GP. Without one, you can still see the specialist, but Medicare won't give you any money back, so you pay the full fee yourself. I also didn't know that a GP referral usually only lasts twelve months. Now I write the expiry date in my calendar, so it never catches me by surprise.",
+      "The second thing is that specialists are busy, and appointments change a lot. The clinic might call and say the doctor has been called away, and then they offer you a new time very quickly. At first I panicked on these calls. Now I keep a notebook by my phone, and I always ask them to slow down, repeat the dates, and send me a text to confirm.",
+      "The third thing is to ask about money before you go. Specialists can charge more than the Medicare fee, so there's often a gap you have to pay. I always ask, \"What's the fee, and roughly how much will I get back?\" Nobody thinks it's a rude question.",
+      "Finally, I've learned to ask to go on the cancellation list. It costs nothing, and more than once I've got an earlier appointment that way. So my advice is simple: be organised, ask questions, and don't be shy on the phone."
+    ],
+    "zh": "刚来澳洲时我不懂这里的医疗系统。在国内想看专科一般直接去医院排队，这里很不一样，我是吃了亏才明白的。第一，看专科几乎都需要 GP 的转诊单，没有的话也能看，但 Medicare 一分钱不退，全额自付；而且 GP 转诊单通常只有 12 个月有效，现在我会把到期日写进日历。第二，专科医生很忙，预约经常变，诊所会打电话说医生临时有事，然后很快给你新时间。一开始我接这种电话很慌，现在我在手机旁放个本子，总是请对方说慢点、重复日期，并发短信确认。第三，去之前先问费用：专科收费常高于 Medicare 标准，会有自付差额，我总会问“费用多少、大概能退多少”，没人觉得这问题不礼貌。最后，我学会请诊所把我放进候补名单，不花钱，还好几次因此约到了更早的号。所以我的建议很简单：有条理、多提问、打电话别害羞。",
+    "patterns": [
+      {"en": "Would it be possible to ___ instead?", "zh": "能不能改成……？（礼貌提出另一个选择）"},
+      {"en": "Just to confirm, if I ___, I'll need to ___?", "zh": "确认一下，如果我……，就需要……对吗？"},
+      {"en": "I'd rather ___, because ___.", "zh": "我更愿意……，因为……（说明你的选择）"},
+      {"en": "What's the fee, and roughly how much will I get back from ___?", "zh": "费用是多少，大概能从……退回多少？"}
+    ]
+  },
+  "dialogue": {
+    "other": {"name": "Shannon", "role": "皮肤专科诊所前台", "voice": "f"},
+    "lines": [
+      {"s": "o", "en": "Hi, is that Amy? It's Shannon calling from Parkside Skin. Have you got a sec?", "zh": "你好，是 Amy 吗？我是 Parkside Skin 诊所的 Shannon。你现在有空说两句吗？"},
+      {"s": "y", "en": "Hi Shannon, yes, I've got a minute. I'm at work, but it's fine. What's up?", "zh": "你好 Shannon，有空，我在上班，不过没关系。什么事？"},
+      {"s": "o", "en": "Yeah, so, you're booked in with Dr Harris for your follow-up on Monday, ten-twenty. Unfortunately she's been called away, so we're having to move her whole Monday list around. Sorry about that.", "zh": "是这样，你周一 10:20 约了 Dr Harris 复诊。很遗憾她临时有事来不了，所以她周一所有的病人都要改期。抱歉啊。"},
+      {"s": "y", "en": "Oh, okay, no worries. That's the check-up after my mole was taken off, right?", "zh": "哦，好的，没关系。就是那颗痣切掉之后的复查，对吧？"},
+      {"s": "o", "en": "That's the one. So I've got a couple of options for ya. I can pop you in with Dr Kim on Thursdee the seventeenth at half four, or if you'd rather hang on for Dr Harris, she's got Tuesdee the twenty-second, quarter past nine.", "zh": "对，就是那个。我这有两个选择：可以给你约 17 号周四四点半看 Dr Kim；或者你想等 Dr Harris 的话，她 22 号周二九点一刻有空。"},
+      {"s": "y", "en": "Sorry, could you say that again a bit slower? I'd like to write it down.", "zh": "不好意思，能再说一遍、说慢一点吗？我想记下来。"},
+      {"s": "o", "en": "Course. Option one: Thursday the seventeenth, four-thirty in the afternoon, with Dr Kim. Option two: Tuesday the twenty-second, nine-fifteen in the morning, with Dr Harris.", "zh": "当然。选项一：17 号周四下午四点半，Dr Kim。选项二：22 号周二上午九点一刻，Dr Harris。"},
+      {"s": "y", "en": "Got it, thanks. Is Dr Kim also a dermatologist? Will she know about my case?", "zh": "记下了，谢谢。Dr Kim 也是皮肤科医生吗？她会了解我的情况吗？"},
+      {"s": "o", "en": "Yep, she's one of our dermatologists, and she'll have your file and the path results in front of her, so she'll be across everything. Totally up to you, though.", "zh": "是的，她是我们这儿的皮肤科医生之一，你的档案和病理结果她都能看到，所以情况她都会清楚。不过完全由你决定。"},
+      {"s": "y", "en": "I'd rather see Dr Harris, because she did the procedure. So the twenty-second, please.", "zh": "我更想看 Dr Harris，因为手术是她做的。那就 22 号吧。"},
+      {"s": "o", "en": "No dramas. Oh, and just a heads-up, I can see your referral from your GP runs out on the twentieth, so you'll need a fresh one before you come in. Otherwise you won't get the rebate back from Medicare, you'd be up for the full whack.", "zh": "没问题。哦，还要提醒你一下，我看到你 GP 开的转诊单 20 号到期，所以来之前你需要一张新的。不然 Medicare 不会退钱，全额都得你自己出。"},
+      {"s": "y", "en": "Just to confirm, you mean the referral is only valid until the twentieth, and my appointment is after that, so I need a new one?", "zh": "确认一下，你是说转诊单只到 20 号有效，我的预约在那之后，所以需要一张新的？"},
+      {"s": "o", "en": "Spot on. Your GP can just email it straight through to us, or you can bring a copy on the day. Either's fine.", "zh": "完全正确。你的 GP 可以直接 email 给我们，或者当天你带一份来，都行。"},
+      {"s": "y", "en": "Okay. Could you text me your email address, so I can pass it on to my GP?", "zh": "好的。你能把你们的邮箱地址发短信给我吗？我好转给我的 GP。"},
+      {"s": "o", "en": "Too easy, I'll flick that through with your confirmation text in a sec. You'll just need to reply Y to confirm.", "zh": "没问题，我等下把邮箱和预约确认短信一起发给你，你回复 Y 确认就行。"},
+      {"s": "y", "en": "Great. And how much is the follow-up? Roughly how much will I get back?", "zh": "好的。复诊多少钱？大概能退回多少？"},
+      {"s": "o", "en": "So a follow-up's a hundred and sixty, and once you've paid we can process the Medicare claim on the spot, so you'd get about seventy-five back into your account, give or take.", "zh": "复诊是一百六十块，你付完钱我们可以当场帮你走 Medicare 报销，大概会退七十五左右到你的账户。"},
+      {"s": "y", "en": "Okay, that's fine. And if something comes up and I need to cancel?", "zh": "好的，可以。那如果我临时有事需要取消呢？"},
+      {"s": "o", "en": "Just give us a bell as early as you can. If it's under twenty-four hours' notice, there's a fifty-dollar late cancellation fee, I'm afraid.", "zh": "尽早给我们打电话就行。如果提前不到 24 小时取消，恐怕要收五十块的临时取消费。"},
+      {"s": "y", "en": "Understood. Also, would it be possible to go on the cancellation list, in case Dr Harris has anything earlier?", "zh": "明白了。另外，能不能把我放进候补名单，万一 Dr Harris 有更早的空位呢？"},
+      {"s": "o", "en": "Yeah, absolutely. I'll pop you on the cancellation list and give you a buzz if anything comes up. Is this the best number to get you on?", "zh": "当然可以。我把你放进候补名单，有空位就给你打电话。这个号码是最方便找到你的吗？"},
+      {"s": "y", "en": "Yes, this mobile is best. Mornings or late afternoons suit me better, because I'm at work in the middle of the day.", "zh": "是的，这个手机号最好。上午或者下午晚些时候更方便，因为中午我在上班。"},
+      {"s": "o", "en": "Lovely, I'll make a note of that. So that's you all sorted for Tuesday the twenty-second, nine-fifteen, with Dr Harris. Sorry again for the hassle.", "zh": "好的，我记下了。那你就定好了：22 号周二九点一刻，Dr Harris。再次抱歉给你添麻烦。"},
+      {"s": "y", "en": "That's okay. Thanks for letting me know, Shannon. I'll sort out the referral this week.", "zh": "没关系。谢谢你通知我，Shannon。我这周就去把转诊单办好。"},
+      {"s": "o", "en": "Perfect. Have a good one, bye!", "zh": "太好了。祝你今天愉快，再见！"}
+    ]
+  },
+  "rescue": [
+    {"en": "Sorry, could you say that again a bit slower? I'd like to write it down.", "zh": "不好意思，能再说一遍、慢一点吗？我想记下来。"},
+    {"en": "Sorry, was that the seventeenth or the seventh?", "zh": "不好意思，是 17 号还是 7 号？（日期没听清时直接问）"},
+    {"en": "Could you spell the doctor's name for me, please?", "zh": "能帮我拼一下医生的名字吗？"},
+    {"en": "Just to confirm, that's Tuesday the twenty-second at nine-fifteen?", "zh": "确认一下，是 22 号周二九点一刻对吗？"},
+    {"en": "Could you send me a text with the new time and your email address, please?", "zh": "能把新时间和你们的邮箱地址发短信给我吗？"}
+  ],
+  "checklist": [
+    "我能听懂 has been called away / move her list around，知道原预约被取消了",
+    "我听到 half four、quarter past nine、Thursdee、Tuesdee 能马上写出正确的日期和时间",
+    "我会礼貌地请对方放慢速度重复两个选项，并用 I'd rather… because… 说出我的选择",
+    "我能听懂 referral runs out、a fresh one、up for the full whack，并用 Just to confirm… 复述转诊单的问题",
+    "我会问费用和 Medicare 大概退多少，以及取消规定",
+    "我会请对方把我放进 cancellation list，并说明什么时间段方便接电话"
+  ]
+}
