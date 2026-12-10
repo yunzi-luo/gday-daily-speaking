@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "category": "社交",
+  "title": "同学妈妈来电邀请孩子参加泳池生日派对",
+  "titleEn": "Saying yes to a pool party invite from another school mum",
+  "scene": [
+    "周五下午你刚接完孩子回家，手机响了。打来的是女儿同班同学 Zoe 的妈妈 Melissa。Zoe 下周日满七岁，要在社区游泳馆办泳池生日派对，想请你女儿去。Melissa 很热情、说话快，一口气讲了时间、地点、要带什么，还提到“家长要留下来”“不用送礼物，搞 fiver party”这些你可能第一次听到的说法。她会说 bathers、rashie、fairy bread、snags、tag along、the more the merrier、RSVP 这类词。",
+    "你的目标：① 听懂派对的日期、时间、地点，以及是否可以把孩子放下就走（drop-off）还是家长必须留下；② 问清要带什么、礼物怎么准备（fiver party 是什么意思）；③ 问小儿子能不能一起去、要不要另外付钱，确认 RSVP 并请她把详情短信发给你。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "下周日 12 月 20 日 10:30am–12:30pm（先游泳一小时，再吃东西切蛋糕）"
+    },
+    {
+      "k": "Where",
+      "v": "Northside 游泳馆，室内儿童池；派对区在馆内 party room"
+    },
+    {
+      "k": "Rules",
+      "v": "10 岁以下孩子下水必须有家长在旁看护，不能 drop-off；弟弟可以来，门票 $7 自付"
+    },
+    {
+      "k": "Gift",
+      "v": "fiver party：在卡片里放 $5 就行；周三前回复（RSVP）"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "have a party for someone / throw a party",
+      "zh": "给某人办派对",
+      "ex": "We're throwing a little party for Zoe at the pool."
+    },
+    {
+      "en": "turn seven",
+      "zh": "满七岁",
+      "ex": "She's turning seven next Sunday, can you believe it?"
+    },
+    {
+      "en": "bathers / swimmers / togs",
+      "zh": "泳衣（南澳常说 bathers，悉尼多说 swimmers/cossies，昆州说 togs）",
+      "ex": "Just chuck her bathers and a towel in a bag."
+    },
+    {
+      "en": "rashie (rash vest)",
+      "zh": "防晒泳衣上衣",
+      "ex": "A rashie's a good idea, the outdoor bit gets a lot of sun."
+    },
+    {
+      "en": "drop-off party",
+      "zh": "可以把孩子放下家长先走的派对",
+      "ex": "It's not a drop-off one, sorry – the pool needs a parent with them."
+    },
+    {
+      "en": "within arm's reach",
+      "zh": "伸手就能够到（泳池看护规定）",
+      "ex": "Under-tens need a grown-up within arm's reach in the water."
+    },
+    {
+      "en": "tag along",
+      "zh": "跟着一起来",
+      "ex": "Is it alright if her little brother tags along?"
+    },
+    {
+      "en": "the more the merrier",
+      "zh": "人越多越热闹（欢迎多来人）",
+      "ex": "Of course, the more the merrier!"
+    },
+    {
+      "en": "a fiver party",
+      "zh": "“五块钱派对”：不送礼物，每位小客人在卡片里放 $5",
+      "ex": "We're doing a fiver party, so just pop five bucks in a card."
+    },
+    {
+      "en": "fairy bread / snags",
+      "zh": "彩糖面包（澳洲儿童派对经典）／香肠",
+      "ex": "There'll be fairy bread, snags and a cake, nothing flash."
+    },
+    {
+      "en": "RSVP (by…)",
+      "zh": "（在某日前）回复是否参加",
+      "ex": "Could you RSVP by Wednesday so I can tell the pool numbers?"
+    },
+    {
+      "en": "flick you the details",
+      "zh": "把详细信息（用短信等）发给你",
+      "ex": "I'll flick you the details tonight."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Hiya, it's Melissa, Zoe's mum from Room Twelve – how're you going? Is now an alright time?",
+      "sound": "“how're you going” 连成 “how-ya-goin'”，是“你好吗”而不是问你去哪；“Room Twelve” 指班级教室号，澳洲小学常用教室号代表班。",
+      "zh": "你好，我是 12 班 Zoe 的妈妈 Melissa，你好吗？现在方便说话吗？",
+      "reply": "Oh hi Melissa! Yeah, good thanks, now's fine. How are you?"
+    },
+    {
+      "en": "So Zoe's turning seven next Sundee and we're having a little pool party for her – reckon yours'd be keen?",
+      "sound": "Sundee = Sunday；“reckon yours'd be keen” = do you think your (daughter) would want to come，yours'd 读 “yours-d”。",
+      "zh": "Zoe 下周日满七岁，我们给她办个小小的泳池派对——你家孩子想来吗？",
+      "reply": "Aw, she'd love that, thank you! Which pool is it at?"
+    },
+    {
+      "en": "It's not a drop-off one unfortunately – the pool's pretty strict, under-tens need a grown-up within arm's reach in the water.",
+      "sound": "“drop-off one” 的 one 指 party；“under-tens” = 十岁以下的孩子；“grown-up” = 大人。",
+      "zh": "很遗憾不能放下孩子就走——游泳馆规定很严，十岁以下孩子下水必须有大人在伸手可及的地方。",
+      "reply": "No worries, I'll stay with her. Do I need to get in the water too?"
+    },
+    {
+      "en": "Oh, the more the merrier! He'd just need his own entry, it's like seven bucks at the front desk.",
+      "sound": "“the more the merrier” 读得很快像 “the-mor-the-merrier”；bucks = 澳元；“like seven bucks” 里的 like 表示“大概”。",
+      "zh": "哎呀，人越多越热闹！他只需要自己买门票，前台大概七块钱。",
+      "reply": "Great, that's fine, I'll pay for him on the day."
+    },
+    {
+      "en": "And don't stress about a pressie – we're doing a fiver party, so just pop five bucks in a card and Zoe can save up for something big.",
+      "sound": "pressie = present 礼物；“pop five bucks in a card” = 在卡片里放五块钱；fiver = 五元钞票。",
+      "zh": "礼物不用操心——我们搞“五块钱派对”，在卡片里放 $5 就行，Zoe 可以攒起来买个大的。",
+      "reply": "Oh, that's a great idea. So just a card with five dollars inside?"
+    },
+    {
+      "en": "If you could RSVP by Wednesdee that'd be ace, 'cause I've gotta give the pool final numbers.",
+      "sound": "Wednesdee = Wednesday；'cause = because；“gotta” = got to；final numbers = 最终人数；ace = 太好了。",
+      "zh": "如果你能周三前回复就太好了，因为我要给游泳馆报最终人数。",
+      "reply": "Sure, I can say yes right now. Could you text me the details?"
+    }
+  ],
+  "speech": {
+    "topic": "说说你家怎么给孩子过生日",
+    "paragraphs": [
+      "In our family, birthdays are a pretty big deal, but we try to keep them simple. When I was a kid in China, my birthday was usually a family dinner. My grandma cooked long noodles for a long life, and we had a small cake after dinner. We didn't have parties with friends, but I still felt very special.",
+      "Here in Australia, kids' birthday parties are quite different. My daughter gets invited to a lot of them, and they're often at a park, a pool or a play centre. There's always fairy bread, sausages and a big cake. At the first party we went to, I didn't know the other parents, and I was a bit nervous. But everyone was friendly, and now some of them are my friends too.",
+      "For my daughter's last birthday, we had a small party at a local park. We invited six kids from her class. I made dumplings, and the other parents loved them. We played simple games, like musical statues and a treasure hunt. Everyone sang happy birthday in English and in Chinese. It was cheap, easy, and the kids had heaps of fun.",
+      "I think the best part of birthdays is not the presents. It's the time together. I like the idea of a fiver party, because kids don't need more toys. Next year, I'd like to try mixing both cultures: noodles for lunch with the family, and a party with friends in the afternoon."
+    ],
+    "zh": "我家把生日看得挺重要，但尽量简单。我小时候在中国，生日通常是家庭晚餐，奶奶会煮长寿面，饭后吃个小蛋糕；没有和朋友开派对，但仍觉得很特别。在澳洲，孩子的生日派对很不一样：常在公园、泳池或游乐中心，总有彩糖面包、香肠和大蛋糕。第一次去时我不认识其他家长有点紧张，但大家都很友好，现在有些人也成了我的朋友。女儿上次生日我们在附近公园办了小派对，请了班上六个孩子，我包了饺子，家长们很喜欢；玩了木头人和寻宝游戏，大家用中英文唱了生日歌，便宜、简单，孩子们玩得很开心。我觉得生日最好的不是礼物而是相处的时间，我喜欢“五块钱派对”的想法，因为孩子不需要更多玩具。明年我想把两种文化结合：中午和家人吃长寿面，下午和朋友开派对。",
+    "patterns": [
+      {
+        "en": "In our family, ___ is a pretty big deal, but we try to keep it ___.",
+        "zh": "在我们家，___ 挺受重视，但我们尽量让它 ___。"
+      },
+      {
+        "en": "At the first ___ I went to, I was a bit nervous, but ___.",
+        "zh": "我第一次去 ___ 时有点紧张，但 ___。"
+      },
+      {
+        "en": "It was ___, ___, and the kids had heaps of fun.",
+        "zh": "（活动）既 ___ 又 ___，孩子们玩得特别开心。"
+      },
+      {
+        "en": "Next year, I'd like to try ___.",
+        "zh": "明年我想试试 ___。"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Melissa",
+      "role": "女儿同班同学 Zoe 的妈妈",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hiya, it's Melissa, Zoe's mum from Room Twelve – how're you going? Is now an alright time?",
+        "zh": "你好，我是 12 班 Zoe 的妈妈 Melissa，你好吗？现在方便吗？"
+      },
+      {
+        "s": "y",
+        "en": "Oh hi Melissa! Yeah, good thanks, I've just got home with the kids. What's up?",
+        "zh": "嗨 Melissa！挺好的，谢谢，我刚带孩子们到家。什么事呀？"
+      },
+      {
+        "s": "o",
+        "en": "So Zoe's turning seven next Sundee – can you believe it? – and we're having a little pool party for her. Reckon yours'd be keen?",
+        "zh": "Zoe 下周日满七岁了——真不敢相信！我们给她办个小泳池派对，你觉得你家孩子想来吗？"
+      },
+      {
+        "s": "y",
+        "en": "Aw, she'd love that, thank you so much for asking! Sorry, which Sunday did you say?",
+        "zh": "哇，她肯定喜欢，太谢谢你想着她！不好意思，你说的是哪个周日？"
+      },
+      {
+        "s": "o",
+        "en": "The twentieth, so the Sunday before Chrissy. Ten-thirty till half twelve, at Northside Aquatic Centre – the indoor kids' pool, not the big outdoor one.",
+        "zh": "20 号，就是圣诞前那个周日。十点半到十二点半，在 Northside 游泳馆——室内儿童池，不是外面的大池子。"
+      },
+      {
+        "s": "y",
+        "en": "Great. So is it a drop-off party, or should I stay?",
+        "zh": "好的。那是可以把孩子放下就走的派对，还是我要留下？"
+      },
+      {
+        "s": "o",
+        "en": "Ah, not a drop-off one, sorry. The pool's pretty strict – under-tens need a grown-up within arm's reach in the water. So you'd have to jump in with her, I'm afraid.",
+        "zh": "啊，不能放下就走，抱歉。游泳馆规定很严——十岁以下孩子下水，必须有大人在伸手可及的地方。所以恐怕你得陪她一起下水。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? Within arm's what?",
+        "zh": "不好意思，能再说慢一点吗？伸手什么？"
+      },
+      {
+        "s": "o",
+        "en": "Ha, no worries! Within arm's reach – like, close enough to grab her. So bring your bathers too. Most of the mums and dads are getting in, it'll be fun.",
+        "zh": "哈，没事！伸手可及——就是近到能一把抓住她。所以你也带上泳衣。大部分爸妈都会下水，会很好玩的。"
+      },
+      {
+        "s": "y",
+        "en": "Okay, got it. I'll bring my bathers. What should she bring?",
+        "zh": "好，明白了。我会带泳衣。她要带什么？"
+      },
+      {
+        "s": "o",
+        "en": "Just bathers, a towel and a rashie if she's got one. Goggles if she likes 'em. Oh, and thongs – the floor near the party room gets a bit slippery.",
+        "zh": "泳衣、毛巾，有防晒泳衣就带上。喜欢的话带泳镜。哦，还有人字拖——派对房附近地面有点滑。"
+      },
+      {
+        "s": "y",
+        "en": "No problem. Is there food there, or should we eat before we come?",
+        "zh": "没问题。那边有吃的吗？还是我们吃了再去？"
+      },
+      {
+        "s": "o",
+        "en": "Nah, we've got it covered – snags, fairy bread, a few lollies and the cake, nothing flash. We swim for the first hour, then everyone piles into the party room for food.",
+        "zh": "不用，吃的我们都准备了——香肠、彩糖面包、一点糖果和蛋糕，都很简单。先游一个小时，然后大家都挤进派对房吃东西。"
+      },
+      {
+        "s": "y",
+        "en": "Sounds lovely. Can I ask – is it alright if her little brother tags along? He's four, and I won't have anyone to mind him that day.",
+        "zh": "听起来很棒。我能问一下吗——她弟弟能跟着来吗？他四岁，那天没人帮我看他。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, the more the merrier! He'd just need his own entry – it's like seven bucks at the front desk. And he'll need a grown-up in the water too, so it might be a bit of a juggle.",
+        "zh": "哎呀，人越多越热闹！他只要自己买门票——前台大概七块钱。不过他下水也要有大人陪，所以你可能会有点手忙脚乱。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, I pay for him myself at the front desk, about seven dollars?",
+        "zh": "确认一下，我在前台自己给他付门票，大约七块钱？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, spot on. And my hubby'll be there, so if you need an extra pair of hands, just sing out.",
+        "zh": "对，没错。我老公也会在，你要是需要人帮忙，喊一声就行。"
+      },
+      {
+        "s": "y",
+        "en": "Thank you, that's really kind. What about a present? Is there anything Zoe wants?",
+        "zh": "谢谢，你真好。那礼物呢？Zoe 有想要的东西吗？"
+      },
+      {
+        "s": "o",
+        "en": "Don't stress about a pressie. We're doing a fiver party – just pop five bucks in a card and she can save up for something big. She's got her eye on a scooter.",
+        "zh": "礼物不用操心。我们搞“五块钱派对”——在卡片里放五块钱就行，她可以攒起来买个大的。她看中了一辆滑板车。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, that's a great idea. So just a card with five dollars inside, that's all?",
+        "zh": "哦，这主意真好。就是卡片里放五块钱，这样就行？"
+      },
+      {
+        "s": "o",
+        "en": "That's it. Honestly, she's got heaps of stuff already. Oh, and if you could RSVP by Wednesdee that'd be ace, 'cause I've gotta give the pool final numbers.",
+        "zh": "就这样。说真的，她东西已经一大堆了。哦对了，如果你能周三前回复就太好了，因为我要给游泳馆报最终人数。"
+      },
+      {
+        "s": "y",
+        "en": "I can say yes right now – we'll definitely be there. Could you text me the address and the time, just so I don't forget?",
+        "zh": "我现在就能答应——我们一定去。你能把地址和时间短信发给我吗？免得我忘了。"
+      },
+      {
+        "s": "o",
+        "en": "Course! I'll flick you the details tonight. Is this the best number? I've got you as oh-four-nine-one, five-seven-oh…",
+        "zh": "当然！我今晚把详情发给你。这个号码是最好联系的吗？我记的是 0491 570……"
+      },
+      {
+        "s": "y",
+        "en": "Yes, that's me. Thanks so much, Melissa. She'll be so excited when I tell her.",
+        "zh": "对，就是我。太谢谢你了 Melissa。我告诉她时她肯定特别兴奋。"
+      },
+      {
+        "s": "o",
+        "en": "Aw, too easy. Zoe'll be stoked. Have a good weekend, see you at pick-up Monday!",
+        "zh": "哎，不客气。Zoe 会超开心的。周末愉快，周一接孩子时见！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能再说慢一点吗？"
+    },
+    {
+      "en": "Sorry, which Sunday did you say – the thirteenth or the twentieth?",
+      "zh": "不好意思，你说的是哪个周日——13 号还是 20 号？"
+    },
+    {
+      "en": "Just to confirm, you mean I need to stay with her the whole time?",
+      "zh": "确认一下，你的意思是我得全程陪着她？"
+    },
+    {
+      "en": "Sorry, what's a fiver party? I haven't heard of that before.",
+      "zh": "不好意思，什么是 fiver party？我以前没听说过。"
+    },
+    {
+      "en": "Could you text me the address and time, so I've got it in writing?",
+      "zh": "你能把地址和时间短信发给我吗？这样我有个书面记录。"
+    }
+  ],
+  "checklist": [
+    "我听懂了派对的日期（12 月 20 日周日）、时间（10:30–12:30）和地点（室内儿童池）",
+    "我听懂了 not a drop-off one 和 within arm's reach：家长必须留下并陪孩子下水",
+    "我能说出要带的东西：bathers、towel、rashie、goggles、thongs",
+    "我礼貌地问了弟弟能不能 tag along，并确认了门票自付约 $7",
+    "我听懂了 fiver party 是什么，并知道礼物怎么准备",
+    "我当场答应了 RSVP，并请对方 flick me the details（短信发详情）"
+  ]
+}
