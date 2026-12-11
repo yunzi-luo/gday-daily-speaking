@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "lessons": [
+    {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "category": "日常",
+      "title": "车行保养时技师来电报价换刹车片",
+      "titleEn": "When the mechanic rings mid-service with extra work"
+    },
     {
       "id": "2026-12-11",
       "date": "2026-12-11",
