@@ -2,294 +2,294 @@
   "id": "2026-12-12",
   "date": "2026-12-12",
   "category": "日常",
-  "title": "车行保养时技师来电报价换刹车片",
-  "titleEn": "When the mechanic rings mid-service with extra work",
+  "title": "车险续保大涨价，打电话给保险公司砍价",
+  "titleEn": "Calling your insurer when the car insurance renewal jumps",
   "scene": [
-    "早上上班路上，你把家里的白色 Corolla 送到附近的修车行 Parkside Motors 做 logbook service（按保养手册做的定期保养），说好下午来取。11 点左右，技师 Dave 打来电话：保养做完了，但车升上去检查时发现前刹车片快磨光了，刹车盘也有问题，还顺口提了雨刷和后轮胎。他语速快、口音重，会说 two mil、cactus、chuck new ones on、perished、give or take、not flash、flick it through 这类说法，还会报几个听起来很像的价格。",
-    "你的目标：① 听懂哪些问题必须马上修、哪些可以先不管，以及各自的价格（分清 three-eighty 和 five-fifty）；② 同意修刹车，但要求如果价格变高先打电话问你，礼貌拒绝不急的雨刷；③ 确认保养不影响新车保修、几点能取车、怎么付款，并请他把报价用邮件发给你。"
+    "周六上午你打开邮箱，看到车险续保通知：家里那辆 Corolla 的全险（comprehensive）从去年的 $820 涨到了 $1,040，而你一整年都没出过险。你打给保险公司 Harbourline Insurance 的客服热线，接电话的是 Brooke。她很友好但说话快，会先核实你的身份，然后解释涨价原因，并给你几个降价办法。你会听到 across the board、gone through the roof、excess、have a prang、no-claim bonus、in one hit、cooling-off period 这类说法，还有几个很像的价格。",
+    "你的目标：① 听懂涨价原因，问清 excess（自付额）是什么、调高它能省多少；② 如实更新每年开车公里数，问清年付和月付哪个更划算；③ 确认最终价格、无理赔折扣还在、什么时候生效，并请她把新保单邮件发给你。"
   ],
   "facts": [
     {
-      "k": "Service",
-      "v": "logbook service 报价 $290，已做完"
+      "k": "Renewal",
+      "v": "全险续保 $820 → $1,040（续保日 12 月 20 日）"
     },
     {
-      "k": "Brakes",
-      "v": "前刹车片只剩 2mm：换刹车片 + 打磨刹车盘约 $380；刹车盘太薄需换新则约 $550（都含工时）"
+      "k": "Excess",
+      "v": "自付额 $600 → $1,000，保费约少 $90"
     },
     {
-      "k": "Not urgent",
-      "v": "雨刷老化 $40 一对；后轮胎花纹偏浅，大约还能用 6 个月"
+      "k": "Kilometres",
+      "v": "每年约 10,000 公里（每周两天在家办公），再少约 $40"
     },
     {
-      "k": "Pick-up",
-      "v": "3:30–4:00 可取，5:30 关门；借记卡免手续费，信用卡有小额 surcharge"
+      "k": "New price",
+      "v": "年付约 $910；月付约 $79/月，总价更贵；21 天冷静期"
     }
   ],
   "vocab": [
     {
-      "en": "logbook service",
-      "zh": "按厂家保养手册做的定期保养（会在保养手册上盖章）",
-      "ex": "I dropped the car off this morning for its logbook service."
+      "en": "renewal / renewal notice",
+      "zh": "续保／续保通知",
+      "ex": "My renewal notice came through this morning."
     },
     {
-      "en": "run something past you",
-      "zh": "先跟你说一下、征求你的意见",
-      "ex": "There's a couple of things I wanted to run past you."
+      "en": "premium",
+      "zh": "保费",
+      "ex": "My premium's gone up by more than two hundred dollars."
     },
     {
-      "en": "brake pads / rotors",
-      "zh": "刹车片／刹车盘（澳洲常说 rotors，也叫 discs）",
-      "ex": "Your front brake pads are nearly worn out, and the rotors need a look."
+      "en": "comprehensive (cover)",
+      "zh": "（车险）全险",
+      "ex": "I've got comprehensive cover on the Corolla."
     },
     {
-      "en": "machine the rotors",
-      "zh": "打磨刹车盘（把表面车平，比换新便宜）",
-      "ex": "We can machine the rotors instead of replacing them."
+      "en": "across the board",
+      "zh": "全面地、对所有人都一样",
+      "ex": "Premiums have gone up across the board this year."
     },
     {
-      "en": "cactus",
-      "zh": "（俚语）坏了、到头了、不能用了",
-      "ex": "To be honest, those pads are about cactus."
+      "en": "go through the roof",
+      "zh": "（价格）暴涨",
+      "ex": "Repair costs have gone through the roof."
     },
     {
-      "en": "parts and labour",
-      "zh": "零件加工时（总价）",
-      "ex": "It comes to about three-eighty, parts and labour."
+      "en": "excess",
+      "zh": "（理赔时）自付额",
+      "ex": "If you bump your excess up to a thousand, the premium comes down."
     },
     {
-      "en": "go ahead with / hold off on",
-      "zh": "同意做…／先不做…",
-      "ex": "Please go ahead with the brakes, but I'll hold off on the wipers."
+      "en": "have a prang",
+      "zh": "（口语）出个小车祸、蹭车",
+      "ex": "You'd pay more out of pocket if you had a prang."
     },
     {
-      "en": "perished",
-      "zh": "（橡胶）老化变硬开裂",
-      "ex": "The wiper blades are a bit perished."
+      "en": "knock … off",
+      "zh": "（从价格里）减掉…",
+      "ex": "That'd knock about ninety bucks off."
     },
     {
-      "en": "low on tread",
-      "zh": "轮胎花纹磨浅了",
-      "ex": "The back tyres are getting low on tread."
+      "en": "no-claim bonus",
+      "zh": "无理赔优惠（没出险的折扣）",
+      "ex": "Your no-claim bonus is protected, so it won't drop."
     },
     {
-      "en": "not flash",
-      "zh": "不怎么样、一般般（但还能用）",
-      "ex": "They're legal, just not flash."
+      "en": "in one hit / in one go",
+      "zh": "一次性（付清）",
+      "ex": "It's cheaper if you pay it in one hit."
     },
     {
-      "en": "surcharge",
-      "zh": "（刷信用卡等的）附加手续费",
-      "ex": "There's a small surcharge on credit cards."
+      "en": "dearer",
+      "zh": "更贵（澳英常用）",
+      "ex": "Paying monthly works out a bit dearer overall."
     },
     {
-      "en": "in writing",
-      "zh": "书面的（邮件/短信）",
-      "ex": "Could you email me the quote so I have it in writing?"
+      "en": "cooling-off period",
+      "zh": "冷静期（可无理由取消）",
+      "ex": "You've got a twenty-one-day cooling-off period."
     }
   ],
   "listening": [
     {
-      "en": "G'day, it's Dave from Parkside Motors, just ringing about the white Corolla you dropped off this morning – have you got a sec?",
-      "sound": "G'day 读 “g'die”；“just ringing about” 连成 “jus-ringin-about”；“have you got a sec” 读 “av-ya-got-a-sec”，是问你现在方便说话吗。",
-      "zh": "你好，我是 Parkside 车行的 Dave，打来说一下你早上送来的那辆白色 Corolla，你现在方便吗？",
-      "reply": "Oh hi Dave, yeah, I've got a minute. Is everything okay with the car?"
+      "en": "Have you got your policy number handy? I'll just need to confirm a couple of details for security.",
+      "sound": "“got your” 连成 “got-cha”；handy = 就在手边；“for security” 是核实身份的固定说法，接下来通常问地址和生日。",
+      "zh": "你手边有保单号吗？出于安全，我需要先核实几项信息。",
+      "reply": "Sure, I've got the renewal email here. The policy number is…"
     },
     {
-      "en": "We've had her up on the hoist and there's a couple of things I wanted to run past you before we go any further.",
-      "sound": "澳洲人常用 she/her 指车；“had her up on the hoist” = 把车升到举升机上；“run past you” 连读 “run-pass-tya”。",
-      "zh": "我们把车升上去看了，有几件事想在继续做之前先跟你说一下。",
-      "reply": "Sure, what did you find?"
+      "en": "Last year you were paying eight-twenty, and the renewal's come through at ten-forty.",
+      "sound": "价格省略 dollars 和 hundred：eight-twenty = $820，ten-forty = $1,040；“renewal's come through” = 续保单已经出来了。",
+      "zh": "你去年交的是 820，今年续保价出来是 1,040。",
+      "reply": "Yes, that's the one. Why has it gone up so much?"
     },
     {
-      "en": "Your front pads are down to about two mil – they're pretty much cactus, to be honest.",
-      "sound": "mil = millimetres（毫米）；“pretty much” 常吞成 “pre-dee-much”；cactus = 坏了、到头了。",
-      "zh": "你的前刹车片只剩两毫米左右了——说实话基本到头了。",
-      "reply": "Sorry, could you say that again a bit slower? They're down to how much?"
+      "en": "It's not just you, unfortunately – premiums have gone up across the board, and repair costs have gone through the roof.",
+      "sound": "“not just you” 读 “not-jus-chu”；across the board = 普遍都涨；through the roof = 涨得特别厉害。",
+      "zh": "很遗憾不只是你——今年保费普遍上涨，修车成本也涨得厉害。",
+      "reply": "Sorry, could you say that again a bit slower? What do you mean by 'across the board'?"
     },
     {
-      "en": "Pads and machining the rotors comes to about three-eighty; if they're too thin, new ones'd bump it up to five-fifty all up.",
-      "sound": "价格常省略 hundred：three-eighty = $380，five-fifty = $550；“new ones'd” = new ones would；“bump it up” = 把价钱推高；all up = 总共。",
-      "zh": "换刹车片加打磨刹车盘大概 380 块；如果盘太薄得换新的，总共会涨到 550 左右。",
-      "reply": "Just to confirm, you mean three hundred and eighty, or five hundred and fifty if you need new rotors?"
+      "en": "If you bump your excess up to a grand, it'd knock about ninety bucks off the premium.",
+      "sound": "a grand = $1,000；bump up = 调高；“it'd knock” 读 “id-nock”；bucks = dollars。",
+      "zh": "如果你把自付额调到一千块，保费大约能便宜 90 块。",
+      "reply": "Just to confirm, the excess is what I pay if I make a claim, right?"
     },
     {
-      "en": "Blades are forty bucks the pair if you want us to chuck 'em on while it's here.",
-      "sound": "bucks = dollars；“chuck 'em on” 读 “chuck-em-on” = 顺手装上；“while it's here” 连成 “while-its-ear”。",
-      "zh": "雨刷一对 40 块，你要的话车在这儿我们顺手给装上。",
-      "reply": "I'll hold off on the wipers for now, thanks – I can do those myself."
+      "en": "You'd be up for a bit more out of pocket if you had a prang.",
+      "sound": "be up for = 得负担（某笔钱）；out of pocket = 自掏腰包；prang = 小车祸、刮蹭。",
+      "zh": "要是出个小车祸，你自己得多掏一些钱。",
+      "reply": "Sorry, what's a prang?"
     },
     {
-      "en": "No dramas – I'll stamp the logbook and flick the invoice through, so your warranty's all good.",
-      "sound": "No dramas = 没问题；“flick … through” = （用邮件）发过去；warranty 读 “WOR-ran-tee”。",
-      "zh": "没问题——我会在保养手册上盖章，把发票发给你，你的保修不受影响。",
-      "reply": "Perfect, thanks. Could you email me the quote as well?"
+      "en": "Give or take, you'd be lookin' at around nine-ten for the year – or seventy-nine a month, but that works out a bit dearer.",
+      "sound": "give or take = 大概；“you'd be lookin' at” = 价格大约是；nine-ten = $910；dearer = 更贵。",
+      "zh": "大概一年 910 左右——或者每月 79，但总的算下来会贵一点。",
+      "reply": "Nine hundred and ten for the year is much better. I'll pay it in one go."
     }
   ],
   "speech": {
-    "topic": "说说你在澳洲养车的经验",
+    "topic": "说说你是怎么给家里的账单省钱的",
     "paragraphs": [
-      "When I first moved to Australia, I didn't think I needed a car. I thought I could take the bus everywhere. But after a few months, I changed my mind. The buses were not very frequent, and with a job and two kids, I was always running late. So we bought a small second-hand car, and it made our life much easier.",
-      "At the beginning, I knew nothing about cars. I didn't even know how to check the tyre pressure. The first time I took the car for a service, the mechanic talked very fast. He used words like rotors, tread and rego, and I just nodded and said yes to everything. When I got the bill, it was much more than I expected. I felt a bit silly.",
-      "After that, I decided to learn a little. I watched some videos and asked a friend who loves cars. Now I always ask the mechanic to call me before doing any extra work. I ask how urgent it is, and how much it costs all up. If something is not urgent, I say I will hold off and think about it. I also ask for the quote in writing, so I can compare prices.",
-      "Today, I feel much more confident. I still don't fix anything myself, but I understand what the mechanic is saying, and I am not afraid to ask questions. My advice for new drivers in Australia is simple: keep your logbook, don't ignore strange noises, and never be shy about asking, 'Sorry, could you explain that again?'"
+      "Living in Australia is not cheap, so every year I spend one weekend checking our family bills. I look at our car insurance, health insurance, electricity, internet and phone plans. It's a bit boring, but it saves us a lot of money.",
+      "When I first arrived, I just paid every bill without thinking. I didn't know that companies often put the price up when you renew. A friend told me, \"Never just accept the renewal price. Ring them up and ask.\" I was nervous about calling, because people on the phone talk so fast. But I decided to give it a go.",
+      "Now I have a simple routine. First, I write down what we paid last year and what the new price is. Then I check two or three comparison websites to see what other companies offer. After that, I call our current company. I always start politely and say, \"I've been with you for a few years, and I'd like to stay, but the price has gone up a lot. Is there anything you can do?\" Most of the time, they find a discount, or they suggest a better plan.",
+      "Last year, I saved about four hundred dollars in total. That paid for my kids' swimming lessons for a whole term. The biggest lesson for me is this: asking is free. The worst they can say is no. And every phone call also helps my English, so I win twice."
     ],
-    "zh": "刚来澳洲时我觉得不需要车，以为坐公交就够了，但几个月后改变了主意：公交班次少，又要上班又有两个孩子，总是迟到，于是买了一辆小二手车，生活方便了很多。一开始我对车一窍不通，连胎压都不会查。第一次去保养，技师说话很快，说什么刹车盘、轮胎花纹、车辆注册，我只会点头全说好，结果账单比预想高很多，觉得自己有点傻。之后我决定学一点：看视频、请教爱车的朋友。现在我总是让技师做额外维修前先打电话给我，问有多急、总共多少钱；不急的就说先不做、考虑一下，还会要书面报价好比价。现在我自信多了，虽然自己不会修，但能听懂技师在说什么，也不怕提问。我给澳洲新司机的建议很简单：保管好保养手册，别忽视奇怪的声音，永远别不好意思问“能再解释一遍吗？”",
+    "zh": "在澳洲生活不便宜，所以我每年花一个周末检查家里的账单：车险、医保、电费、网费和手机套餐。有点无聊，但能省不少钱。刚来时我收到账单就直接付，不知道公司续约时经常涨价。一个朋友告诉我：“别直接接受续约价，打电话去问。”我怕打电话，因为电话里大家说话太快，但还是决定试试。现在我有个简单流程：先写下去年付了多少、今年新价多少；再上两三个比价网站看看别家；然后打给现在的公司，礼貌地说“我在你们这儿好几年了，想继续用，但价格涨了很多，有什么办法吗？”大多数时候他们会给折扣或推荐更好的方案。去年我一共省了大约 400 块，够孩子一整个学期的游泳课。我最大的体会是：问一下不花钱，最坏不过被拒绝；而且每次打电话还能练英语，一举两得。",
     "patterns": [
       {
-        "en": "When I first moved to Australia, I didn't think I needed ___.",
-        "zh": "刚来澳洲时，我觉得我不需要 ___。"
+        "en": "Every year I spend ___ checking ___.",
+        "zh": "我每年花 ___ 检查 ___。"
       },
       {
-        "en": "The first time I ___, I just nodded and said yes to everything.",
-        "zh": "我第一次 ___ 的时候，只会点头什么都说好。"
+        "en": "I was nervous about ___, but I decided to give it a go.",
+        "zh": "我对 ___ 有点紧张，但还是决定试一试。"
       },
       {
-        "en": "Now I always ask ___ to call me before ___.",
-        "zh": "现在我总是让 ___ 在 ___ 之前先给我打电话。"
+        "en": "I've been with you for ___, and I'd like to stay, but ___. Is there anything you can do?",
+        "zh": "我在你们这儿 ___ 了，想继续用，但 ___。有什么办法吗？"
       },
       {
-        "en": "My advice for ___ is simple: ___.",
-        "zh": "我给 ___ 的建议很简单：___。"
+        "en": "The biggest lesson for me is this: ___.",
+        "zh": "我最大的体会是：___。"
       }
     ]
   },
   "dialogue": {
     "other": {
-      "name": "Dave",
-      "role": "修车行技师",
-      "voice": "m"
+      "name": "Brooke",
+      "role": "保险公司客服",
+      "voice": "f"
     },
     "lines": [
       {
         "s": "o",
-        "en": "G'day, it's Dave from Parkside Motors, just ringing about the white Corolla you dropped off this morning. Have you got a sec?",
-        "zh": "你好，我是 Parkside 车行的 Dave，打来说一下你早上送来的白色 Corolla。你现在方便吗？"
+        "en": "Thanks for calling Harbourline Insurance, you're speaking with Brooke. How can I help you today?",
+        "zh": "感谢致电 Harbourline 保险，我是 Brooke。今天有什么可以帮你？"
       },
       {
         "s": "y",
-        "en": "Oh hi Dave, yeah, I've got a minute. Is everything okay with the car?",
-        "zh": "噢，你好 Dave，方便，我有一会儿时间。车没什么问题吧？"
+        "en": "Hi Brooke. I just got my car insurance renewal, and the price has gone up quite a lot. I'd like to ask about it.",
+        "zh": "你好 Brooke。我刚收到车险续保通知，价格涨了不少，想问一下。"
       },
       {
         "s": "o",
-        "en": "Yeah, look, mostly good news. The logbook service is all done – oil, filters, the lot. But we've had her up on the hoist, and there's a couple of things I wanted to run past you before we go any further.",
-        "zh": "嗯，大体是好消息。保养已经做完了——机油、滤芯，全都弄好了。但我们把车升上去看了一下，有几件事想在继续之前先跟你说。"
+        "en": "Yeah, no worries, I can have a look at that for you. Have you got your policy number handy? I'll just need to confirm a couple of details for security.",
+        "zh": "好的，没问题，我帮你看看。你手边有保单号吗？出于安全，我需要先核实几项信息。"
       },
       {
         "s": "y",
-        "en": "Sure, what did you find?",
-        "zh": "好的，你们发现了什么？"
+        "en": "Sure. It's M-T-R, four-four-two-one-eight-seven. And the address is 14 Wattle Street, Prospect.",
+        "zh": "好的，是 MTR442187。地址是 Prospect 区 Wattle 街 14 号。"
       },
       {
         "s": "o",
-        "en": "So, your front brake pads are down to about two mil – they're pretty much cactus, to be honest. And the rotors have got a bit of a lip on 'em, so we'd either machine 'em or chuck new ones on. Have you noticed a squeal when you pull up?",
-        "zh": "是这样，你的前刹车片只剩两毫米左右了——说实话基本到头了。刹车盘边上也磨出了一道棱，所以要么打磨一下，要么换新的。你停车时有没有听到尖叫声？"
+        "en": "Lovely. And can I grab your date of birth?",
+        "zh": "好的。能告诉我你的出生日期吗？"
       },
       {
         "s": "y",
-        "en": "Sorry, could you say that again a bit slower? The pads are down to how much?",
-        "zh": "不好意思，能说慢一点吗？刹车片剩多少？"
+        "en": "It's the fourteenth of March, nineteen eighty-eight.",
+        "zh": "1988 年 3 月 14 日。"
       },
       {
         "s": "o",
-        "en": "No worries. Two millimetres. A brand-new pad's about ten or twelve, so yours have only got a few hundred k's left in 'em, tops. I wouldn't be driving round on them for long.",
-        "zh": "没事。两毫米。新的刹车片大概有十到十二毫米，所以你的最多也就还能开几百公里。我不建议再这样开太久。"
+        "en": "Perfect, thanks for that. Okay, so I've got the comprehensive policy on the Corolla here. Last year you were paying eight-twenty, and the renewal's come through at ten-forty. Is that the one?",
+        "zh": "好，谢谢。我这边看到的是 Corolla 的全险保单。你去年交 820，今年续保价是 1,040。是这份吧？"
       },
       {
         "s": "y",
-        "en": "Right, that makes sense. Actually, yes, there's been a squeaky noise for a couple of weeks. How much would it cost to fix?",
-        "zh": "明白了，有道理。其实是的，这两个星期一直有吱吱声。修一下要多少钱？"
+        "en": "Yes, that's it. That's more than two hundred dollars extra, and I haven't made any claims. Why has it gone up so much?",
+        "zh": "对，就是这个。多了两百多块，而且我一次也没理赔过。为什么涨这么多？"
       },
       {
         "s": "o",
-        "en": "Okay, so front pads and machining the rotors comes to about three-eighty, parts and labour. If the rotors are too thin to machine, new ones'd bump it up to around five-fifty all up. I'll measure 'em, but I reckon machining'll do the trick.",
-        "zh": "好，换前刹车片加打磨刹车盘，连零件带工时大概 380。如果刹车盘太薄没法打磨，换新的总共要涨到 550 左右。我会量一下，不过我估计打磨就行了。"
+        "en": "Yeah, look, I hear ya. It's not just you, unfortunately – premiums have gone up across the board this year. Repair costs have gone through the roof, parts are dearer, and there've been more claims in your area. So it's a mix of things, really.",
+        "zh": "嗯，我理解你的感受。很遗憾不只是你——今年保费普遍上涨。修车成本涨得厉害，零件更贵了，你那一带的理赔也多了。所以是好几个原因加在一起。"
       },
       {
         "s": "y",
-        "en": "Just to confirm, you mean three hundred and eighty dollars for the pads and machining, and five hundred and fifty if you need new rotors?",
-        "zh": "确认一下，你的意思是刹车片加打磨 380 块，如果要换新刹车盘就是 550？"
+        "en": "Sorry, could you say that again a bit slower? What do you mean by 'across the board'?",
+        "zh": "不好意思，能说慢一点吗？“across the board”是什么意思？"
       },
       {
         "s": "o",
-        "en": "Spot on. And that's on top of the service, which is the two-ninety we quoted you this morning.",
-        "zh": "完全正确。这是在保养费之外的，保养就是早上给你报的 290。"
+        "en": "Sure, sorry, I was racing a bit. 'Across the board' just means for pretty much everyone, not only you. The main reason is that fixing cars costs a lot more than it used to.",
+        "zh": "好的，抱歉，我说太快了。“across the board”就是几乎所有人都这样，不只是你。主要原因是现在修车比以前贵多了。"
       },
       {
         "s": "y",
-        "en": "Okay. Please go ahead with the brakes. But if it turns out to be the higher price, could you call me before you do it?",
-        "zh": "好的，刹车就修吧。但如果最后是那个更高的价格，能先打电话给我再做吗？"
+        "en": "Okay, I understand. Is there anything you can do to bring the price down?",
+        "zh": "好，明白了。有什么办法能把价格降下来吗？"
       },
       {
         "s": "o",
-        "en": "Yeah, too easy, I'll give you a buzz if it goes over. The other thing – your wiper blades are a bit perished, and the back tyres are getting low on tread. Not urgent, but keep an eye on the tyres.",
-        "zh": "行，没问题，要是超了我给你打电话。另外还有——你的雨刷有点老化了，后轮胎花纹也磨得比较浅了。不急，但轮胎你要留意一下。"
+        "en": "Let's have a squiz. So your excess at the moment is six hundred. If you bump that up to a grand, it'd knock about ninety bucks off the premium.",
+        "zh": "我看看。你现在的自付额是 600。如果调到一千，保费大概能少 90 块。"
       },
       {
         "s": "y",
-        "en": "Sorry, what does 'perished' mean?",
-        "zh": "不好意思，perished 是什么意思？"
+        "en": "Just to confirm, the excess is the amount I pay myself if I make a claim, right?",
+        "zh": "确认一下，excess 就是我理赔时自己要付的那部分钱，对吧？"
       },
       {
         "s": "o",
-        "en": "Ah, sorry – it means the rubber's gone hard and cracked, so they just smear the water round instead of clearing it. Blades are forty bucks the pair if you want us to chuck 'em on while it's here.",
-        "zh": "啊，抱歉——就是橡胶变硬开裂了，下雨时只会把水抹来抹去，刮不干净。雨刷一对 40 块，你要的话车在这儿我们顺手给装上。"
+        "en": "Spot on. So it's cheaper every year, but you'd be up for a bit more out of pocket if you had a prang.",
+        "zh": "完全正确。所以每年会便宜，但要是出个 prang，你得自己多掏一点。"
       },
       {
         "s": "y",
-        "en": "I'll hold off on the wipers for now, thanks – I can do those myself. And the tyres, roughly how long have I got?",
-        "zh": "雨刷先不换了，谢谢——我自己能换。那轮胎大概还能用多久？"
+        "en": "Sorry, what's a prang?",
+        "zh": "不好意思，prang 是什么？"
       },
       {
         "s": "o",
-        "en": "Give or take, maybe six months, depending on how much driving you do. They're legal, just not flash. We can quote you on a pair next time if you like.",
-        "zh": "大概六个月左右吧，看你开得多不多。现在还合法，只是状态一般。你愿意的话下次我们给你报一对新胎的价。"
+        "en": "Ha, sorry – a prang's just a small accident, like a little bump in a car park. The other thing – you've got it down as driving to work every day. Is that still right?",
+        "zh": "哈，抱歉——prang 就是小事故，比如在停车场轻轻蹭一下。还有一点——你登记的是每天开车上班，现在还是这样吗？"
       },
       {
         "s": "y",
-        "en": "Great, thanks. One more question – the car's still under the new car warranty. Will getting it serviced here affect the warranty?",
-        "zh": "好的，谢谢。还有一个问题——这车还在新车保修期内。在你们这儿保养会影响保修吗？"
+        "en": "Not really. I work from home two days a week now, so I probably drive about ten thousand k's a year.",
+        "zh": "不完全是。我现在每周两天在家办公，所以一年大概开一万公里。"
       },
       {
         "s": "o",
-        "en": "Nah, no dramas at all. We use genuine-spec parts and I'll stamp the logbook, so your warranty's all good. Just hang onto the invoice.",
-        "zh": "不会，完全没问题。我们用的是符合原厂规格的零件，我也会在保养手册上盖章，所以保修不受影响。你把发票留好就行。"
+        "en": "Ten thousand, too easy, I'll update that. That brings it down another forty or so.",
+        "zh": "一万，没问题，我更新一下。这样又能再少 40 块左右。"
       },
       {
         "s": "y",
-        "en": "Perfect. And what time will it be ready?",
-        "zh": "太好了。那几点能好？"
+        "en": "Great. So all up, how much would it be with the higher excess and the lower kilometres?",
+        "zh": "太好了。那加上提高自付额和减少公里数，总共多少钱？"
       },
       {
         "s": "o",
-        "en": "Should be ready by half three, four at the latest. We shut at half five. If you can't make it, there's an after-hours key drop, but you'd have to pay over the phone first.",
-        "zh": "三点半应该能好，最晚四点。我们五点半关门。如果你赶不过来，有下班后的取钥匙箱，不过得先电话付款。"
+        "en": "Give or take, you'd be lookin' at around nine-ten for the year. Or if you pay monthly, it's about seventy-nine a month, but that works out a bit dearer overall.",
+        "zh": "大概一年 910 左右。如果按月付，每月 79 左右，但总的算下来会贵一点。"
       },
       {
         "s": "y",
-        "en": "I'll come before five. Can I pay by card when I pick it up?",
-        "zh": "我五点前来。取车时可以刷卡吗？"
+        "en": "Nine hundred and ten for the year – okay, that's much better. I'll pay it in one go. Is my no-claim bonus still the same?",
+        "zh": "一年 910——好，好多了。我一次性付清。我的无理赔优惠还在吧？"
       },
       {
         "s": "o",
-        "en": "Yep, card's fine. There's a small surcharge on credit, but debit's free. I'll flick you a text when she's ready to go.",
-        "zh": "可以刷卡。信用卡有一点手续费，借记卡免费。车好了我给你发短信。"
+        "en": "Yep, you're on the max, and it's protected, so one claim won't knock it back. Shall I go ahead and make those changes?",
+        "zh": "在的，你是最高档，而且有保护，出一次险也不会降。我现在就帮你改吗？"
       },
       {
         "s": "y",
-        "en": "Thanks, Dave. Sorry, could you also email me the quote, so I have it in writing?",
-        "zh": "谢谢 Dave。不好意思，能不能也把报价用邮件发给我，这样我有书面的记录？"
+        "en": "Yes, please go ahead. And could you email me the new certificate of insurance, so I have it in writing?",
+        "zh": "好的，请改吧。能不能把新的保险证明邮件发给我，我想有书面记录？"
       },
       {
         "s": "o",
-        "en": "Sure thing, I'll flick it through to the email we've got on file in a sec. Anything else I can help with?",
-        "zh": "当然，我马上发到我们存档的邮箱。还有别的需要吗？"
+        "en": "No dramas. I'll flick the updated documents through to your email this arvo. It all kicks in from the renewal date, the twentieth, and you've got a twenty-one-day cooling-off period if you change your mind.",
+        "zh": "没问题。今天下午我把更新后的文件发到你邮箱。从续保日 20 号开始生效，如果你改主意，有 21 天冷静期。"
       },
       {
         "s": "y",
-        "en": "No, that's everything. Thanks for letting me know. See you this arvo.",
-        "zh": "没有了，就这些。谢谢你告诉我。下午见。"
+        "en": "Thanks so much, Brooke, that's really helpful. Have a good weekend.",
+        "zh": "太感谢了 Brooke，帮了大忙。周末愉快。"
       }
     ]
   },
@@ -299,28 +299,28 @@
       "zh": "不好意思，能再说慢一点吗？"
     },
     {
-      "en": "Sorry, was that three-eighty or three-eighteen?",
-      "zh": "不好意思，是 380 还是 318？"
+      "en": "Sorry, was that nine-ten or nine-fifty?",
+      "zh": "不好意思，是 910 还是 950？"
     },
     {
-      "en": "Just to confirm, is that urgent, or can it wait a few months?",
-      "zh": "确认一下，这个是急的，还是可以等几个月？"
+      "en": "Just to confirm, is that for the whole year or per month?",
+      "zh": "确认一下，这是一整年的价格还是每月的？"
     },
     {
-      "en": "Could you call me before you do any extra work, please?",
-      "zh": "做任何额外维修之前能先打电话给我吗？"
+      "en": "Sorry, what does that word mean?",
+      "zh": "不好意思，那个词是什么意思？"
     },
     {
-      "en": "Could you email or text me the quote, so I have it in writing?",
-      "zh": "能把报价用邮件或短信发给我吗？我想有书面记录。"
+      "en": "Could you email me the new price and documents, so I have it in writing?",
+      "zh": "能把新价格和文件邮件发给我吗？我想有书面记录。"
     }
   ],
   "checklist": [
-    "我能听懂 two mil、cactus、three-eighty、five-fifty 这些快速说法",
-    "我能分清哪些维修是急的（刹车）、哪些可以先不做（雨刷、轮胎）",
-    "我能用 Just to confirm… 复述价格，确认没听错",
-    "我能说 Please go ahead with… 和 I'll hold off on… 表达同意和暂缓",
-    "我会要求“价格变高先打电话给我”，并请对方把报价书面发过来",
-    "我问清了保修、取车时间和付款方式"
+    "我能听懂 eight-twenty、ten-forty、a grand、nine-ten 这些快速报价",
+    "我能解释 excess 是什么，以及调高 excess 的好处和代价",
+    "我能听懂 across the board、through the roof、have a prang、dearer 这些说法",
+    "我能用 Is there anything you can do to bring the price down? 礼貌争取折扣",
+    "我能用 Just to confirm… 复述价格，并问清年付还是月付",
+    "我请对方确认生效日期、冷静期，并把文件书面发过来"
   ]
 }
