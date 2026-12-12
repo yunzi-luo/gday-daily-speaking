@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "lessons": [
+    {
+      "id": "2026-12-13",
+      "date": "2026-12-13",
+      "category": "工作",
+      "title": "需求访谈：和财务组长梳理报销审批流程",
+      "titleEn": "Running a requirements interview on the expense claims process"
+    },
     {
       "id": "2026-12-12",
       "date": "2026-12-12",

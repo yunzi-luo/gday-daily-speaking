@@ -1,0 +1,323 @@
+{
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "category": "工作",
+  "title": "需求访谈：和财务组长梳理报销审批流程",
+  "titleEn": "Running a requirements interview on the expense claims process",
+  "scene": [
+    "周一上午 10 点，你作为 BA 在 Teams 上约了应付账款组（Accounts Payable）的组长 Karen 做 45 分钟的需求访谈。公司明年要把现在\"纸质表格 + 邮件审批\"的员工报销流程换成线上系统，你要先弄清楚现在到底怎么走、哪里卡住。Karen 在公司干了十几年，很热心但说话快，喜欢一口气讲一大串，还会顺口吐槽、用 workaround、chase up、bottleneck、the end of the month crunch 这类说法。",
+    "你的目标：① 听懂现在的报销流程从提交到付款的每一步，以及谁来审批；② 找出最大的痛点（比如经理不及时审批、收据丢了、超额要谁签字），遇到听不清或数字太快时礼貌追问、复述确认；③ 结束时约好下一步：你整理流程图发给她确认，并请她提供几份真实的报销样例。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "周一上午 10:00–10:45，Teams 视频"
+    },
+    {
+      "k": "Who",
+      "v": "Karen，应付账款组长（AP team leader）"
+    },
+    {
+      "k": "Volume",
+      "v": "每月约 400 张报销单，月底最忙"
+    },
+    {
+      "k": "Next step",
+      "v": "周三前把流程图（process map）发给她确认"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "walk me through",
+      "zh": "一步一步给我讲讲",
+      "ex": "Could you walk me through what happens after someone submits a claim?"
+    },
+    {
+      "en": "as it stands / at the mo",
+      "zh": "按现在的情况／目前",
+      "ex": "As it stands, everything still goes through email."
+    },
+    {
+      "en": "sign off on",
+      "zh": "签字批准",
+      "ex": "Who signs off on claims over five hundred dollars?"
+    },
+    {
+      "en": "bottleneck",
+      "zh": "瓶颈、卡住的环节",
+      "ex": "The biggest bottleneck is managers not approving on time."
+    },
+    {
+      "en": "chase up",
+      "zh": "催、跟进",
+      "ex": "We spend hours chasing up missing receipts."
+    },
+    {
+      "en": "workaround",
+      "zh": "变通的土办法",
+      "ex": "Our workaround is a shared spreadsheet."
+    },
+    {
+      "en": "sit in someone's inbox",
+      "zh": "（文件）在某人邮箱里压着没处理",
+      "ex": "Some claims sit in a manager's inbox for weeks."
+    },
+    {
+      "en": "the end-of-month crunch",
+      "zh": "月底最忙的那几天",
+      "ex": "Everything lands at once in the end-of-month crunch."
+    },
+    {
+      "en": "pain point",
+      "zh": "痛点",
+      "ex": "What's your number one pain point at the moment?"
+    },
+    {
+      "en": "edge case",
+      "zh": "特殊情况、少见的例外",
+      "ex": "Foreign currency claims are a bit of an edge case."
+    },
+    {
+      "en": "off the top of my head",
+      "zh": "凭印象随口说（不一定准）",
+      "ex": "Off the top of my head, it's about four hundred a month."
+    },
+    {
+      "en": "flick it through",
+      "zh": "（口语）发过来",
+      "ex": "I'll flick the process map through by Wednesday."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Yeah, look, as it stands it's all a bit of a dog's breakfast, to be honest.",
+      "sound": "as it stands 连成 \"a-zit-standz\"；to be honest 常吞成 \"t'be onest\"。a dog's breakfast = 乱七八糟、一团糟（澳式俚语）。",
+      "zh": "嗯，说实话，现在这个流程挺乱的。",
+      "reply": "Okay, that's really useful to know. Could you walk me through it step by step?"
+    },
+    {
+      "en": "Half the time they just sit in the manager's inbox and we've gotta chase 'em up.",
+      "sound": "gotta = got to；chase 'em up 连成 \"chay-sem-up\"，'em = them。",
+      "zh": "一半的时候单子就压在经理邮箱里，我们还得去催。",
+      "reply": "So the main delay is at the approval step — is that right?"
+    },
+    {
+      "en": "Anything over five hundred needs a second sign-off from the cost centre owner.",
+      "sound": "over five hundred 很快，注意是 500 不是 900；cost centre owner = 成本中心负责人。",
+      "zh": "超过 500 块的都要成本中心负责人再签一次。",
+      "reply": "Sorry, was that five hundred or nine hundred?"
+    },
+    {
+      "en": "Off the top of me head, we'd be doing four hundred-odd a month, give or take.",
+      "sound": "me head = my head（澳式口语把 my 说成 me）；four hundred-odd = 四百多；give or take = 上下浮动。",
+      "zh": "我凭印象说，每个月大概四百多张，上下差不多。",
+      "reply": "Great, roughly four hundred a month. Is there a report I could look at to get the exact number?"
+    },
+    {
+      "en": "Come the end of the month it's all hands on deck, you know what I mean?",
+      "sound": "Come the end of the month = 一到月底；all hands on deck = 全员上阵；you know what I mean 常吞成 \"y'know-wha-di-mean\"。",
+      "zh": "一到月底大家都得上，你懂吧？",
+      "reply": "Yeah, I can imagine. How many extra hours would that be for the team?"
+    },
+    {
+      "en": "No worries, just flick it through and I'll have a squiz before Friday.",
+      "sound": "flick it through 连成 \"fli-ki-through\"；have a squiz = 看一眼。",
+      "zh": "没问题，发过来，我周五前看一眼。",
+      "reply": "Perfect, thanks Karen. I'll send it by Wednesday."
+    }
+  ],
+  "speech": {
+    "topic": "我是怎么做一次需求访谈的",
+    "paragraphs": [
+      "In my job as a business analyst, one of the most important things I do is a requirements interview. Before we build anything, I need to understand how people work today, what slows them down, and what they really need.",
+      "Before the meeting, I always prepare a short list of questions. I start with open questions, like \"Can you walk me through a normal day?\" or \"What happens after someone submits a form?\" Then I ask about problems: \"What's your biggest pain point at the moment?\" I try not to suggest answers, because I want to hear their real story.",
+      "During the interview, I listen more than I talk. Australians often speak quickly and use a lot of slang, so I'm not shy about asking someone to slow down or repeat a number. I also repeat things back in my own words, for example, \"Just to confirm, claims over five hundred dollars need two approvals?\" This saves a lot of time later, because small mistakes in requirements can become big problems in the system.",
+      "Near the end, I always ask about edge cases, like unusual situations that don't happen often. These are easy to forget, but they matter.",
+      "Finally, I agree on next steps. I usually say I'll draw a simple process map and send it through for them to check. I also ask for real examples, such as a few old forms or reports.",
+      "For me, a good requirements interview isn't about sounding clever. It's about being curious, being clear, and making the other person feel heard."
+    ],
+    "zh": "作为 BA，需求访谈是我最重要的工作之一。开会前我会准备几个问题，先问开放式问题，比如\"能一步步讲讲平时怎么做吗\"，再问痛点，并尽量不引导答案。访谈中我多听少说，澳洲人语速快、俚语多，我会大方地请对方放慢或重复数字，并用自己的话复述确认，因为需求里的小错误到系统里会变成大问题。快结束时我会问特殊情况，最后约好下一步：画流程图发给对方确认，并要几份真实样例。好的需求访谈不是显得聪明，而是好奇、清楚，并让对方觉得被倾听。",
+    "patterns": [
+      {
+        "en": "Could you walk me through ___?",
+        "zh": "能一步步给我讲讲___吗？（开放式提问）"
+      },
+      {
+        "en": "Just to confirm, ___ — is that right?",
+        "zh": "确认一下，___，对吗？（复述确认）"
+      },
+      {
+        "en": "What's your biggest pain point when it comes to ___?",
+        "zh": "说到___，你最头疼的是什么？"
+      },
+      {
+        "en": "I'll ___ and flick it through by ___.",
+        "zh": "我会___，并在___前发给你。（约定下一步）"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Karen",
+      "role": "应付账款组组长",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hiya, can you hear me alright? Sorry, I was just finishing off a call. How're you going?",
+        "zh": "嗨，听得清吗？不好意思，刚打完一个电话。你好吗？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Karen, I can hear you fine. I'm good, thanks. Thanks for making the time today. It should take about forty-five minutes.",
+        "zh": "嗨 Karen，听得很清楚。我挺好的，谢谢。谢谢你今天抽时间，大概需要 45 分钟。"
+      },
+      {
+        "s": "o",
+        "en": "No worries at all. Honestly, I've been waiting years for someone to fix this, so fire away.",
+        "zh": "完全没问题。说实话，我等人来改这个流程等了好多年了，你尽管问。"
+      },
+      {
+        "s": "y",
+        "en": "Great. Could you walk me through what happens today, from when someone submits a claim to when they get paid?",
+        "zh": "好的。你能一步步讲讲现在的流程吗？从有人提交报销到他们拿到钱。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, look, as it stands it's a bit of a dog's breakfast, to be honest. So, staff fill in the PDF form, scan their receipts, and email the whole lot to their manager. The manager's meant to approve it and forward it to our shared inbox, then one of my girls checks it, codes it to the right cost centre, and it goes into the Thursday pay run.",
+        "zh": "嗯，说实话现在挺乱的。员工填 PDF 表、扫描收据，全部发邮件给经理。经理本该批准后转到我们的共享邮箱，然后我组里的人核对、记到对应的成本中心，再放进每周四的付款批次。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? After the manager approves it, what happens?",
+        "zh": "不好意思，能说慢一点再讲一遍吗？经理批准之后是什么步骤？"
+      },
+      {
+        "s": "o",
+        "en": "Sure, sorry, I do rabbit on. Manager approves, forwards it to us, we check it and code it, and then it's paid in the Thursday pay run.",
+        "zh": "好，不好意思，我一说就停不下来。经理批准，转给我们，我们核对、记账，然后在周四那批付款。"
+      },
+      {
+        "s": "y",
+        "en": "Got it, thanks. And where does it usually get stuck?",
+        "zh": "明白了，谢谢。那一般卡在哪一步？"
+      },
+      {
+        "s": "o",
+        "en": "Oh, the managers, hands down. Half the time the claims just sit in their inbox and we've gotta chase 'em up. Some people wait three or four weeks for their money, and then they ring us and have a go at us, which isn't really fair.",
+        "zh": "哦，毫无疑问是经理那里。一半的时候单子压在他们邮箱里，我们还得去催。有人要等三四周才拿到钱，然后打电话来冲我们发火，这其实不太公平。"
+      },
+      {
+        "s": "y",
+        "en": "That sounds frustrating. Are there any rules about who needs to approve what?",
+        "zh": "听起来挺让人头疼的。审批人有没有什么规定？"
+      },
+      {
+        "s": "o",
+        "en": "Yep. Anything over five hundred needs a second sign-off from the cost centre owner, and travel always needs the GM, doesn't matter how much.",
+        "zh": "有。超过 500 块的要成本中心负责人再签一次，出差的不管多少钱都要总经理批。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, claims over five hundred dollars need two approvals, and all travel claims go to the GM?",
+        "zh": "确认一下：超过 500 澳元的报销要两级审批，所有出差报销都要总经理批？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. And how many we get — off the top of me head, we'd be doing four hundred-odd a month, give or take. Come the end of the month it's all hands on deck.",
+        "zh": "完全正确。至于数量——我凭印象说，每月大概四百多张，上下浮动。一到月底大家都得上阵。"
+      },
+      {
+        "s": "y",
+        "en": "Roughly four hundred a month — okay. Is there a report I could look at to get the exact numbers?",
+        "zh": "每月大约四百张，好的。有没有报表可以让我看准确的数字？"
+      },
+      {
+        "s": "o",
+        "en": "There should be. I'll get Priya to pull one out of the finance system for the last twelve months.",
+        "zh": "应该有。我让 Priya 从财务系统里导出过去 12 个月的。"
+      },
+      {
+        "s": "y",
+        "en": "That'd be brilliant. What about missing receipts? How do you handle those?",
+        "zh": "那太好了。收据丢了怎么办？你们怎么处理？"
+      },
+      {
+        "s": "o",
+        "en": "That's our other big headache. Our workaround is a stat dec — people fill in a declaration saying they lost it. But it's a manual form, and honestly, nobody knows where to find it.",
+        "zh": "那是我们另一个大头疼的事。我们的变通办法是让人填一份法定声明，说明收据丢了。但那是手工表格，说实话没人知道去哪找。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, what's a stat dec? I want to make sure I've got it right.",
+        "zh": "不好意思，stat dec 是什么？我想确认自己理解对了。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, sorry — statutory declaration. Basically a signed statement that says, yes, I really did spend this money.",
+        "zh": "哦，抱歉——就是 statutory declaration（法定声明）。基本上就是签字声明：是的，这笔钱我确实花了。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks. Are there any unusual cases I should know about, like overseas purchases?",
+        "zh": "谢谢。还有没有我需要知道的特殊情况，比如海外消费？"
+      },
+      {
+        "s": "o",
+        "en": "Good question. Foreign currency's a pain — we convert it using the rate on the card statement, not the day's rate. A few of the sales team do that every month.",
+        "zh": "好问题。外币报销很麻烦——我们按信用卡账单上的汇率换算，不是当天汇率。销售组有几个人每个月都有。"
+      },
+      {
+        "s": "y",
+        "en": "That's a great edge case, thanks. So, next steps: I'll draw up a process map of everything you've told me and flick it through by Wednesday. Could you also send me three or four real claims, with personal details removed?",
+        "zh": "这个特殊情况很重要，谢谢。下一步：我会把你讲的整理成流程图，周三前发给你。你也能发三四份真实报销单给我吗？把个人信息去掉。"
+      },
+      {
+        "s": "o",
+        "en": "No worries, just flick it through and I'll have a squiz before Friday. I'll sort the examples this arvo.",
+        "zh": "没问题，发过来，我周五前看一眼。样例我今天下午就弄。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect. Thanks so much, Karen. This has been really helpful.",
+        "zh": "太好了。非常感谢 Karen，这次真的很有帮助。"
+      },
+      {
+        "s": "o",
+        "en": "Pleasure. Good luck with it — and if you can get the managers to approve stuff on time, you're a legend!",
+        "zh": "不客气。祝顺利——要是你能让经理们按时审批，你就是传奇！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再讲一遍吗？"
+    },
+    {
+      "en": "Sorry, was that fifteen or fifty?",
+      "zh": "不好意思，是 15 还是 50？"
+    },
+    {
+      "en": "Just to confirm, you mean ___?",
+      "zh": "确认一下，你的意思是___？"
+    },
+    {
+      "en": "Sorry, I'm not familiar with that term. What does it mean?",
+      "zh": "不好意思，我不太熟悉这个词，是什么意思？"
+    },
+    {
+      "en": "Would you mind putting that in an email so I don't miss anything?",
+      "zh": "能发邮件写一下吗？免得我漏掉。"
+    }
+  ],
+  "checklist": [
+    "我能用 \"Could you walk me through…\" 开放式提问，让对方讲完整流程",
+    "我听懂了 sit in the inbox、chase up、bottleneck、workaround 的意思",
+    "我至少一次复述确认了关键规则（如超过 $500 要两级审批）",
+    "听到不懂的缩写（如 stat dec）时，我敢马上问清楚",
+    "我主动问了特殊情况（edge case），比如外币报销",
+    "结尾我清楚说出下一步：什么时候发流程图、请对方提供什么"
+  ]
+}
