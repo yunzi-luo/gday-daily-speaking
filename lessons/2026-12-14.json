@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "category": "孩子学校/幼儿园",
+  "title": "打给托儿中心改明年托管天数问停园安排",
+  "titleEn": "Calling the childcare centre about next year's days and the Christmas closure",
+  "scene": [
+    "周一下午午休时，你打电话给儿子 Leo（3 岁）上的托儿中心 Little Gumnuts Early Learning，找中心主任 Donna。明年你要多上一天班，想把 Leo 从每周三天（周一、二、四）改成四天；另外年底快到了，你还不清楚中心圣诞停园哪几天、停园期间要不要交费，一月份全家想出去玩一周，也想问请假怎么算钱。Donna 人很好，但说话快，满口 chockers、at the mo、Tuesdee、a different kettle of fish 这类口语，数字和日期一口气报出来。",
+    "你的目标：① 申请明年加一天，听懂哪天有位、哪天要排候补（waitlist）；② 弄清楚停园日期、停园和公众假期要不要收费、请假期间 CCS 补贴怎么算；③ 确认改天数要提前多久、用什么方式书面申请，日期和金额没听清时礼貌追问并复述确认。"
+  ],
+  "facts": [
+    {
+      "k": "Who",
+      "v": "Donna，托儿中心主任（centre director）"
+    },
+    {
+      "k": "Closure",
+      "v": "12 月 24 日停园，1 月 5 日（周二）重新开放"
+    },
+    {
+      "k": "Fee",
+      "v": "每天 $148，扣 CCS 后自付约 $50"
+    },
+    {
+      "k": "Notice",
+      "v": "改天数需提前两周，发邮件书面申请"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "centre director",
+      "zh": "托儿中心主任",
+      "ex": "Could I speak to the centre director, please?"
+    },
+    {
+      "en": "bump up to (four days)",
+      "zh": "（把天数）加到……",
+      "ex": "I'd like to bump Leo up to four days next year."
+    },
+    {
+      "en": "chockers",
+      "zh": "满了、爆满",
+      "ex": "Wednesdays are chockers at the moment."
+    },
+    {
+      "en": "put someone on the waitlist",
+      "zh": "把某人排进候补名单",
+      "ex": "I can put him on the waitlist for Wednesdays."
+    },
+    {
+      "en": "a spot comes up",
+      "zh": "空出一个位置",
+      "ex": "We'll give you a ring as soon as a spot comes up."
+    },
+    {
+      "en": "closure period",
+      "zh": "停园期间",
+      "ex": "Do we pay fees during the closure period?"
+    },
+    {
+      "en": "public holiday",
+      "zh": "公众假期",
+      "ex": "Public holidays are still charged if they fall on a booked day."
+    },
+    {
+      "en": "the gap / out of pocket",
+      "zh": "（补贴后）自己要付的差额",
+      "ex": "After CCS, the gap is about fifty dollars a day."
+    },
+    {
+      "en": "absence days",
+      "zh": "缺勤天数（仍可领补贴的请假天数）",
+      "ex": "You get forty-two absence days a year before CCS stops."
+    },
+    {
+      "en": "move up to (the Kindy room)",
+      "zh": "升到（大一点的班）",
+      "ex": "Leo will move up to the Kindy room in February."
+    },
+    {
+      "en": "two weeks' notice in writing",
+      "zh": "提前两周书面通知",
+      "ex": "We need two weeks' notice in writing for any changes."
+    },
+    {
+      "en": "enrolment form / booking change form",
+      "zh": "注册表／改托申请表",
+      "ex": "Just fill in the booking change form on the app."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Hiya, you're through to Little Gumnuts, Donna speakin'.",
+      "sound": "you're through to 连成 \"yer-throo-da\"；speakin' 吞掉 g。\"you're through to\" 是接电话常用开场：你已经接通了……",
+      "zh": "你好，这里是 Little Gumnuts，我是 Donna。",
+      "reply": "Hi Donna, it's Leo's mum from the Possums room. Have you got a minute?"
+    },
+    {
+      "en": "Wednesdays are absolutely chockers at the mo, I'm afraid.",
+      "sound": "chockers = 满满的；at the mo = at the moment，读 \"a-the-mo\"。",
+      "zh": "恐怕周三现在完全满了。",
+      "reply": "Oh, okay. Is there any other day that's free?"
+    },
+    {
+      "en": "I can pop him on the waitlist and give you a ring if a spot comes up.",
+      "sound": "pop him on 连成 \"pop-im-on\"，h 吞掉；give you a 读 \"giv-ya-a\"。spot = 名额。",
+      "zh": "我可以把他排进候补，有空位就打给你。",
+      "reply": "Yes, please. And could he do Fridays in the meantime?"
+    },
+    {
+      "en": "We shut on the twenty-fourth and we're back Tuesdee the fifth.",
+      "sound": "twenty-fourth 里 t 常读得很轻像 \"twenny-fourth\"；Tuesdee = Tuesday，澳洲人常把 -day 读成 \"-dee\"。",
+      "zh": "我们 24 号关门，5 号周二恢复。",
+      "reply": "Sorry, did you say back on Tuesday the fifth of January?"
+    },
+    {
+      "en": "You won't be charged for the closure, but public holidays are a different kettle of fish.",
+      "sound": "a different kettle of fish = 另一码事；kettle of 连成 \"kedl-uv\"，t 弹成 d。",
+      "zh": "停园期间不收费，但公众假期就是另一回事了。",
+      "reply": "Right, so if a public holiday falls on his day, I still pay?"
+    },
+    {
+      "en": "No dramas, just flick us an email and we'll sort it.",
+      "sound": "flick us 连成 \"flick-us\"，flick 这里 = 发；sort it = 办好。",
+      "zh": "没问题，给我们发个邮件，我们来处理。",
+      "reply": "Great, I'll send it through this arvo."
+    }
+  ],
+  "speech": {
+    "topic": "我家孩子平时是怎么安排托管和接送的",
+    "paragraphs": [
+      "I'd like to talk about how my family manages childcare during the week. I have two children. My daughter is in Year One, and my son, Leo, is three. He goes to a childcare centre near our house three days a week, on Mondays, Tuesdays and Thursdays.",
+      "On those days, the mornings are always a bit of a rush. We have breakfast, pack his bag with spare clothes, a hat and a water bottle, and leave home at about a quarter past eight. I drop him off first, then I take my daughter to school, and then I drive to work. My partner usually does the pick-up at about five o'clock, because he finishes earlier than me.",
+      "On Wednesdays and Fridays, I work from home, so Leo stays with me. To be honest, it's not easy. I try to have my meetings while he's having his nap, and sometimes he joins a Teams call and says hello to my colleagues. Luckily, they think it's funny.",
+      "Next year, I'll need to go into the office one more day, so I want to bump Leo up to four days. The problem is that the centre is very popular, and some days are already full. I've asked them to put him on the waitlist.",
+      "Childcare in Australia is quite expensive, but the government subsidy helps a lot. Even so, we still pay around fifty dollars a day for each day. I think it's worth it, though. Leo has made lots of friends, his English is getting better every week, and the educators are really kind. When I pick him up, he always has a story to tell me."
+    ],
+    "zh": "我讲讲家里平时怎么安排孩子托管。我有两个孩子，女儿上一年级，儿子 Leo 三岁，每周一、二、四去家附近的托儿中心。那几天早上总是很赶：吃早饭、给他装备用衣服、帽子和水壶，八点一刻左右出门，先送他，再送女儿上学，然后开车上班；下午五点左右一般是另一半去接。周三和周五我在家办公，Leo 跟我在家，其实挺难的：我尽量把会议排在他午睡时，有时他还会跑进 Teams 会议跟同事打招呼，好在大家觉得挺好玩。明年我要多去办公室一天，想给 Leo 加到每周四天，但中心很抢手，有些天已经满了，我已经请他们排候补。澳洲托儿挺贵，政府补贴帮了很多，但每天还是要自付五十块左右。不过我觉得值：Leo 交了很多朋友，英语每周都在进步，老师也很好，每次接他他都有故事讲给我听。",
+    "patterns": [
+      {
+        "en": "I'd like to bump ___ up to ___ days next year.",
+        "zh": "明年我想把……加到……天。"
+      },
+      {
+        "en": "Is there any chance of a spot on ___?",
+        "zh": "……那天有没有可能有空位？"
+      },
+      {
+        "en": "Just to confirm, you're closed from ___ and back on ___?",
+        "zh": "确认一下，你们从……关门，……恢复，对吗？"
+      },
+      {
+        "en": "Do we still get charged if ___?",
+        "zh": "如果……的话，我们还要交钱吗？"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Donna",
+      "role": "托儿中心主任",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hiya, you're through to Little Gumnuts, Donna speakin'.",
+        "zh": "你好，这里是 Little Gumnuts，我是 Donna。"
+      },
+      {
+        "s": "y",
+        "en": "Hi Donna, it's Leo's mum from the Possums room. Have you got a couple of minutes?",
+        "zh": "你好 Donna，我是 Possums 班 Leo 的妈妈。你有几分钟吗？"
+      },
+      {
+        "s": "o",
+        "en": "Course I have, love. Leo's a little champ, he had a ball in the sandpit this morning. What can I do for you?",
+        "zh": "当然有。Leo 可棒了，今天上午在沙坑里玩得可开心了。有什么事吗？"
+      },
+      {
+        "s": "y",
+        "en": "Thanks. Two things, really. First, I'm going back to the office an extra day next year, so I'd like to bump Leo up from three days to four. Could he do Wednesdays as well?",
+        "zh": "谢谢。主要两件事。第一，我明年要多去办公室一天，想把 Leo 从三天加到四天。他周三也能来吗？"
+      },
+      {
+        "s": "o",
+        "en": "Ooh, Wednesdays. Let me just have a squiz... yeah, I'm afraid Wednesdays are absolutely chockers at the mo, especially in the Kindy room, which is where he'll be moving up to in Feb.",
+        "zh": "哦，周三啊。我看一下……恐怕周三现在完全满了，特别是 Kindy 班，他二月份就要升到那个班。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, I see. Is there any chance of a spot on another day?",
+        "zh": "哦，明白了。别的日子有没有可能有空位？"
+      },
+      {
+        "s": "o",
+        "en": "Fridays are a bit quieter, so I could lock him in for Fridays straight away, and pop him on the waitlist for Wednesdays. Soon as a spot comes up, I'll give you a ring and we can swap him over.",
+        "zh": "周五人少一点，我可以马上给他定下周五，同时把他排进周三的候补。一有空位我就打给你，再给他换过去。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? You'll book Fridays now and put him on the waitlist for Wednesdays?",
+        "zh": "不好意思，能说慢一点吗？你们现在先订周五，同时把他排进周三的候补？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, spot on. Fridays now, Wednesdays when we can. Does that work for you?",
+        "zh": "对，没错。先周五，周三有了再换。这样可以吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, that works. How much notice do you need for the change?",
+        "zh": "可以。改天数需要提前多久通知？"
+      },
+      {
+        "s": "o",
+        "en": "We need two weeks' notice in writing for any booking changes. Just fill in the booking change form on the app, or flick us an email, whatever's easier.",
+        "zh": "任何改动都要提前两周书面通知。在 app 上填改托申请表就行，或者给我们发个邮件，哪个方便用哪个。"
+      },
+      {
+        "s": "y",
+        "en": "Great. The second thing is the Christmas break. When are you closed?",
+        "zh": "好的。第二件事是圣诞假期。你们哪几天关门？"
+      },
+      {
+        "s": "o",
+        "en": "We shut on the twenty-fourth of December and we're back Tuesdee the fifth.",
+        "zh": "我们 12 月 24 号关门，5 号周二恢复。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you're closed from the twenty-fourth and back on Tuesday the fifth of January?",
+        "zh": "确认一下，你们从 24 号关门，1 月 5 号周二恢复，对吗？"
+      },
+      {
+        "s": "o",
+        "en": "That's the one. And you won't be charged for the closure, so don't stress about that. Public holidays are a different kettle of fish, mind you. If one falls on his booked day during the year, you still pay for it, but CCS still covers it.",
+        "zh": "没错。停园期间不收费，这个不用担心。不过公众假期就是另一回事了。平时要是公众假期正好落在他订的日子，还是要交费，但 CCS 补贴照样给。"
+      },
+      {
+        "s": "y",
+        "en": "Okay, that makes sense. We're also going away for a week in late January. Do we still pay if he doesn't come?",
+        "zh": "好的，明白了。我们一月底还要出去玩一周。他不来的话，我们还要交钱吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, unfortunately you do, because you're paying for the spot. But the government covers up to forty-two absence days a year, so you'll only be out of pocket for the gap, which is about fifty bucks a day for you.",
+        "zh": "嗯，可惜还是要交，因为你付的是这个名额。不过政府每年补贴最多 42 天缺勤，所以你只需要付差额，你们家大概每天 50 块。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, did you say fifty dollars a day, or fifteen?",
+        "zh": "不好意思，你说的是每天五十块，还是十五块？"
+      },
+      {
+        "s": "o",
+        "en": "Five-oh, fifty. The full fee's a hundred and forty-eight, and the subsidy knocks off the rest.",
+        "zh": "五零，五十。全价是 148 块，剩下的补贴会扣掉。"
+      },
+      {
+        "s": "y",
+        "en": "Got it, thanks. And for the trip, do I need to tell you in advance?",
+        "zh": "明白了，谢谢。出去玩的话，需要提前告诉你们吗？"
+      },
+      {
+        "s": "o",
+        "en": "It'd be lovely if you did, just so the educators know. Pop it in the app as a planned absence. Oh, and while I've got you, can you bring in a fresh hat and some sunscreen for the holidays? It's gonna be a scorcher.",
+        "zh": "你能提前说一声最好，这样老师们心里有数。在 app 里登记成计划缺勤就行。哦，顺便说一下，假期能不能带顶新帽子和防晒霜来？天气会很热。"
+      },
+      {
+        "s": "y",
+        "en": "Of course. So I'll fill in the booking change form today, add Fridays, and put him on the waitlist for Wednesdays. Is that right?",
+        "zh": "当然。那我今天就填改托申请表，加上周五，再把他排进周三候补，对吗？"
+      },
+      {
+        "s": "o",
+        "en": "Perfect, you're all sorted. I'll flick you a confirmation once it's through. Anything else?",
+        "zh": "完美，都办好了。弄好后我给你发个确认。还有别的事吗？"
+      },
+      {
+        "s": "y",
+        "en": "No, that's everything. Thanks so much for your help, Donna.",
+        "zh": "没有了，就这些。非常感谢你的帮忙，Donna。"
+      },
+      {
+        "s": "o",
+        "en": "No worries at all. Have a lovely arvo, and I'll see you at pick-up!",
+        "zh": "不客气。下午愉快，接孩子时见！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再讲一遍吗？"
+    },
+    {
+      "en": "Sorry, did you say fifty or fifteen?",
+      "zh": "不好意思，你说的是五十还是十五？"
+    },
+    {
+      "en": "Just to confirm, you mean the fifth of January?",
+      "zh": "确认一下，你是说 1 月 5 号吗？"
+    },
+    {
+      "en": "Could you spell the name of that form for me?",
+      "zh": "那个表格的名字能拼给我听吗？"
+    },
+    {
+      "en": "Would you mind sending that to me in an email?",
+      "zh": "能麻烦你把这些发邮件给我吗？"
+    }
+  ],
+  "checklist": [
+    "能用 bump him up to four days 说清楚想加托管天数",
+    "听懂 chockers、waitlist、a spot comes up，知道周三满了要排候补",
+    "听清停园和恢复的具体日期（24 号关门、1 月 5 号周二恢复），并复述确认",
+    "分清停园不收费、公众假期照收、请假期间只付差额（the gap）",
+    "听到 fifty / fifteen 这类易混数字时会追问确认",
+    "结束前复述要做的事：两周前在 app 填表或发邮件"
+  ]
+}
