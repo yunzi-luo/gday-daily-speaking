@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "lessons": [
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "category": "房屋",
+      "title": "热水器漏水没热水，打电话约水管工上门",
+      "titleEn": "Calling a plumber when the hot water system starts leaking"
+    },
     {
       "id": "2026-12-14",
       "date": "2026-12-14",
