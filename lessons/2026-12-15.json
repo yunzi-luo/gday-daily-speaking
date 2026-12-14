@@ -2,295 +2,290 @@
   "id": "2026-12-15",
   "date": "2026-12-15",
   "category": "房屋",
-  "title": "热水器漏水没热水，打电话约水管工上门",
-  "titleEn": "Calling a plumber when the hot water system starts leaking",
+  "title": "搬进新租房，打给中介补充入住检查报告",
+  "titleEn": "Calling your property manager about the entry condition report",
   "scene": [
-    "周二早上七点，你准备洗澡，发现水只有一点温，屋外的燃气热水器（storage hot water system）底下一大滩水，还在往下滴。你租的房子，中介的紧急报修电话让你直接联系他们合作的水管工 Gary。Gary 是典型的澳洲 tradie：说话快、吞音多，会问一串问题（燃气还是电的、几年了、哪里在漏），还会在电话里指导你关水关气，用 tank's had it、isolation valve、like for like、chockers before Chrissy 这类说法。",
-    "你的目标：① 说清楚问题：哪种热水器、哪里在漏、热水情况；② 听懂并照做他的指示：先关冷水进水阀、再关燃气，确认方向和位置；③ 约好上门时间段，问清费用谁付、要多久才有热水，并请他发短信确认。"
+    "周六刚搬进新租的房子，今天周二午休，你打给新中介的物业经理 Rachel。入住时中介给了一份入住房屋状况报告（entry condition report），要你在 3 个工作日内核对、写上意见、签字交回。你仔细看了一遍，发现报告里有几处没写到：客厅地毯有块污渍、浴室有块瓷砖裂了、灶台有一个火点不着、后院侧门的锁打不开。这些不写清楚，退租时可能被算到你头上、从押金（bond）里扣钱。Rachel 很友好，但语速快，常说 flick it back、pre-existing、get a tradie out、before Chrissy 这类话。",
+    "你的目标：① 说清楚报告里漏掉的四个问题，确认它们会被记成“入住前就有”；② 问清楚怎么交回报告、照片要不要附上；③ 请她安排修灶台和门锁，问大概什么时候能修，并请她发邮件书面确认。"
   ],
   "facts": [
     {
-      "k": "Problem",
-      "v": "屋外燃气储水式热水器，水箱底部漏水，水只有温的"
+      "k": "Deadline",
+      "v": "入住报告要在 3 个工作日内交回 → 最晚本周三"
     },
     {
-      "k": "Do now",
-      "v": "关冷水进水阀（顺时针拧到底）+ 把燃气旋钮转到 OFF"
+      "k": "Issues",
+      "v": "地毯污渍、浴室瓷砖裂、灶台一个火点不着、后院侧门锁坏"
     },
     {
-      "k": "When",
-      "v": "今天中午 12 点到 2 点之间，到前半小时打电话"
+      "k": "How",
+      "v": "在报告上写意见、签字，连同带日期的照片发邮件给她"
     },
     {
-      "k": "Cost",
-      "v": "上门费和更换费用由中介/房东付；同型号更换要等中介批准，最快周四"
+      "k": "Repairs",
+      "v": "锁匠本周内来；灶台要房东先批准报价，可能圣诞后"
     }
   ],
   "vocab": [
     {
-      "en": "hot water system (HWS)",
-      "zh": "热水器（澳洲常说 hot water system 或 hot water service）",
-      "ex": "Our hot water system's leaking from the bottom."
+      "en": "entry condition report",
+      "zh": "入住房屋状况报告（记录入住时房子每处的状况）",
+      "ex": "Have you had a chance to go through the entry condition report?"
     },
     {
-      "en": "storage tank vs instantaneous",
-      "zh": "储水式（大水箱）vs 即热式（没有水箱）",
-      "ex": "Is it a storage tank or an instantaneous one?"
+      "en": "within three business days",
+      "zh": "三个工作日之内（不算周末和公众假期）",
+      "ex": "Please sign it and send it back within three business days."
     },
     {
-      "en": "tradie",
-      "zh": "技术工人（水管工、电工、木工等的统称）",
-      "ex": "It's hard to get a tradie this close to Christmas."
+      "en": "pre-existing",
+      "zh": "（问题）入住前就已经存在的",
+      "ex": "That stain on the carpet is pre-existing, it was there when we moved in."
     },
     {
-      "en": "the tank's had it",
-      "zh": "水箱彻底坏了、没救了",
-      "ex": "If it's coming out the bottom, the tank's had it, I'm afraid."
+      "en": "make a note of it",
+      "zh": "记录下来",
+      "ex": "No worries, I'll make a note of it on the report."
     },
     {
-      "en": "rusted through",
-      "zh": "锈穿了",
-      "ex": "After twelve years, the tank's probably rusted through."
+      "en": "date-stamped photos",
+      "zh": "带拍摄日期的照片",
+      "ex": "Take some date-stamped photos, just to cover yourself."
     },
     {
-      "en": "relief valve",
-      "zh": "泄压阀（热水器侧面的安全阀，少量滴水是正常的）",
-      "ex": "A bit of dripping from the relief valve is normal."
+      "en": "cover yourself",
+      "zh": "保护自己、留证据免得以后说不清",
+      "ex": "It's always good to cover yourself with photos."
     },
     {
-      "en": "isolation valve",
-      "zh": "进水阀（关掉就不再往水箱进冷水）",
-      "ex": "Turn the isolation valve on the cold pipe clockwise till it stops."
+      "en": "bond",
+      "zh": "租房押金",
+      "ex": "I don't want to lose any of my bond when we move out."
     },
     {
-      "en": "pilot light",
-      "zh": "燃气热水器的长明小火",
-      "ex": "Turn the gas knob to off and the pilot light will go out."
+      "en": "cooktop / burner",
+      "zh": "灶台 / 一个火点（炉头）",
+      "ex": "One of the burners on the cooktop won't light."
     },
     {
-      "en": "like for like",
-      "zh": "同类型同规格更换",
-      "ex": "The agent usually approves a like-for-like replacement."
+      "en": "lock's jammed",
+      "zh": "锁卡住了、打不开",
+      "ex": "The lock on the side gate is jammed."
     },
     {
-      "en": "sign off on",
-      "zh": "批准、签字同意",
-      "ex": "I'll need the agent to sign off on a new unit."
+      "en": "get a tradie out",
+      "zh": "叫师傅上门",
+      "ex": "I'll get a tradie out to have a look this week."
     },
     {
-      "en": "call-out fee",
-      "zh": "上门费（来一趟的基本费用）",
-      "ex": "The call-out fee goes straight to the agent."
+      "en": "approve the quote",
+      "zh": "批准报价",
+      "ex": "The owner needs to approve the quote first."
     },
     {
-      "en": "half an hour out",
-      "zh": "还有半小时就到",
-      "ex": "I'll give you a ring when I'm half an hour out."
+      "en": "pop it in writing",
+      "zh": "写成书面的（邮件等）",
+      "ex": "Could you pop that in writing for me?"
     }
   ],
   "listening": [
     {
-      "en": "G'day, Gaz speaking, what can I do for ya?",
-      "sound": "“G'day” 读 /ɡəˈdæɪ/；Gaz 是 Gary 的昵称；“what can I do for ya” 连读成 “wotcan-I-do-for-ya”，ya = you。",
-      "zh": "你好，我是 Gary，有什么能帮你的？",
-      "reply": "Hi Gary, the agent gave me your number. Our hot water system's leaking."
+      "en": "Hi, Rachel speakin'. Oh hey, how're you settlin' in?",
+      "sound": "“speakin'”“settlin'” 都吞掉了 g；“how're you” 连成 “how-ya”；settling in = 适应新家。",
+      "zh": "你好，我是 Rachel。噢你好，新家住得还习惯吗？",
+      "reply": "Pretty good, thanks. Still unpacking boxes, but we're getting there."
     },
     {
-      "en": "Righto, is it gas or electric, and is it a tank or one of them instantaneous ones?",
-      "sound": "“righto” = 好的，读 /ˈraɪtəʊ/；“one of them” 是口语，等于 one of those；“instantaneous” 很长，抓住 instant 就行。",
-      "zh": "好，是燃气的还是电的？是有水箱的还是即热式的？",
-      "reply": "It's gas, and it's a big tank outside, next to the laundry."
+      "en": "Just jot your comments next to each room, sign the last page and flick it back to me.",
+      "sound": "“jot” = 快速写几笔；“flick it back” = 发回来，连读成 “flickit-back”；“sign the” 里 the 弱读，几乎听不见。",
+      "zh": "在每个房间旁边写上你的意见，签最后一页，然后发回给我。",
+      "reply": "Okay. Can I send it by email with photos?"
     },
     {
-      "en": "If it's comin' outta the bottom, I reckon the tank's had it, mate.",
-      "sound": "“comin' outta” = coming out of，g 和 of 都吞掉了；“reckon” = 觉得；“had it” 连读成 “haddit”。",
-      "zh": "如果是从底部漏出来的，我估计水箱已经坏了。",
-      "reply": "Oh no. So you'll need to replace the whole thing?"
+      "en": "Yep, that's pre-existing, I'll make a note so it won't come off your bond.",
+      "sound": "“pre-existing” 读 /priː ɪɡˈzɪstɪŋ/；“make a note” 连成 “may-ka-note”；“come off your bond” = 从押金里扣。",
+      "zh": "对，那是入住前就有的，我记下来，这样不会从你押金里扣。",
+      "reply": "Great, that's exactly what I was worried about."
     },
     {
-      "en": "Whack the isolation valve off on the cold side, clockwise, then flick the gas knob to off.",
-      "sound": "“whack … off” 和 “flick … to off” 都是随手一转的意思，不是真的打；“clockwise” = 顺时针；“the cold side” 指进冷水的那根管子。",
-      "zh": "把冷水那边的进水阀关掉，顺时针拧，然后把燃气旋钮转到关。",
-      "reply": "Sorry, could you say that again a bit slower? Which one first?"
+      "en": "Chuck in some date-stamped pics, just to cover yourself.",
+      "sound": "“chuck in” = 附上、放进去；“pics” = pictures；“cover yourself” 连读成 “cover-yerself”。",
+      "zh": "附几张带日期的照片，给自己留个证据。",
+      "reply": "Sure, I took photos on Saturday. I'll attach them."
     },
     {
-      "en": "Agent'll have to sign off on it, but it's usually like for like, no dramas.",
-      "sound": "句首省略了 The；“agent'll” = agent will，读 “ay-jen-tl”；“like for like” 三个词连成一个，像 “lyk-fer-lyk”。",
-      "zh": "得中介批准，不过一般都是换同款，没什么问题。",
-      "reply": "Okay. And the cost goes to the agent, not me, right?"
+      "en": "The owner'll want a quote first, and everyone's flat out before Chrissy, so it might be the new year.",
+      "sound": "“owner'll” = owner will；“flat out” = 忙得要命；“Chrissy” = Christmas；“the new year” 指一月份。",
+      "zh": "房东会想先看报价，圣诞前大家都忙疯了，所以可能要到新年了。",
+      "reply": "I see. Is it safe to use the other burners in the meantime?"
     },
     {
-      "en": "Everyone's chockers before Chrissy, so you might be on cold showers for a day or two.",
-      "sound": "“chockers” = 满满的、忙爆了；“Chrissy” = Christmas；“cold showers” 指只能洗冷水澡。",
-      "zh": "圣诞前大家都忙爆了，你们可能得洗一两天冷水澡。",
-      "reply": "That's alright, we'll manage. Just to confirm, the earliest is Thursday?"
+      "en": "I'll get a locksmith out this week, he'll give you a buzz to sort a time.",
+      "sound": "“get a locksmith out” = 叫锁匠上门；“give you a buzz” = 给你打电话；“sort a time” = 约时间。",
+      "zh": "我这周叫锁匠过去，他会打电话跟你约时间。",
+      "reply": "Thanks. Could he come after three? I work from home on Thursdays."
     }
   ],
   "speech": {
-    "topic": "讲一次家里东西突然坏了，你是怎么处理的",
+    "topic": "讲一次你搬家（或搬进新住处）时最重要的一件事",
     "paragraphs": [
-      "A few weeks after we moved into our rental, our hot water system started leaking. I noticed it on a Tuesday morning when the shower was only lukewarm. I went outside and saw a big puddle under the tank. To be honest, my first feeling was panic, because I had no idea what to do.",
-      "First, I rang the agent's emergency number. They told me to call their plumber directly. I was a bit nervous, because tradies often speak very fast on the phone. So before I called, I wrote down three things: what kind of system it was, where the water was coming from, and what I wanted to ask.",
-      "The plumber was friendly, but he used a lot of slang. When he told me to turn off the isolation valve, I didn't understand. I asked him to say it again more slowly, and he explained it step by step. I turned off the cold water and the gas while I was still on the phone with him.",
-      "In the end, the tank had rusted through and needed to be replaced. The agent approved a new one, and the cost went to the owner, not to us. We had cold showers for two days and boiled the kettle to wash the kids. It wasn't fun, but it wasn't a disaster either.",
-      "What I learned is simple. Write things down before you call, ask people to slow down, and always ask for a text to confirm the time. Now I feel much more confident about calling a tradie."
+      "Last weekend, my family moved into a new rental. Moving is always tiring, but this time I learned that the most important job is not packing boxes. It's checking the condition report.",
+      "When we got the keys, the agent gave us a long report about every room. At first, I just wanted to sign it and start unpacking. But a friend told me to read it carefully, because when you move out, the agent compares the house with this report. If something isn't written down, they might take money from your bond.",
+      "So on Sunday, I walked through the house with the report in my hand. I found a few things that weren't on it: a stain on the carpet, a cracked tile in the bathroom, a burner that wouldn't light, and a side gate that wouldn't open. I took photos of each one, and the photos showed the date.",
+      "Then I rang the property manager. I was a bit nervous, because she spoke very fast. I had my list ready, so I just went through it one by one. When I didn't understand something, I asked her to say it again. She was really helpful, and she agreed to fix the lock and the cooktop.",
+      "My advice is simple. Take your time with the report, take lots of photos, and always ask for things in writing. It only takes an hour, but it can save you hundreds of dollars later."
     ],
-    "zh": "搬进租的房子几周后，热水器开始漏水。周二早上洗澡发现水只有温的，出去一看水箱下一大滩水，一开始很慌。我先打了中介的紧急电话，他们让我直接联系水管工。打电话前我写下三件事：热水器类型、哪里漏、要问什么。水管工很友好但俚语多，说到关进水阀我没听懂，就请他慢点再说，他一步步解释，我边听边关了冷水和燃气。最后水箱锈穿要换新的，中介批准了，费用由房东付。我们洗了两天冷水澡、用水壶烧水给孩子洗。我的体会：打电话前先写下要点，请对方说慢点，并且一定要求短信确认时间。现在我打电话找 tradie 更有信心了。",
+    "zh": "上周末我们家搬进了新租的房子。我发现搬家最重要的不是打包，而是核对入住状况报告。拿钥匙时中介给了一份很长的报告，我本来想直接签字赶紧拆箱，但朋友提醒我要仔细看，因为退租时中介会拿房子和这份报告对比，没写上的问题可能从押金里扣钱。于是周日我拿着报告把房子走了一遍，发现了几处报告没写的：地毯污渍、浴室裂砖、点不着的火点、打不开的侧门，每处都拍了带日期的照片。然后我打给物业经理，她说话很快我有点紧张，但我提前列好了清单，一条条说，听不懂就请她再说一遍。她很帮忙，答应修门锁和灶台。我的建议：认真核对报告、多拍照、凡事要书面确认。只花一小时，以后可能帮你省下几百块。",
     "patterns": [
       {
-        "en": "I noticed it on ___ when ___.",
-        "zh": "我是在……的时候发现的（讲事情经过的开头）"
+        "en": "This time I learned that the most important ___ is ___.",
+        "zh": "这次我学到，最重要的……是……"
       },
       {
-        "en": "Before I called, I wrote down ___.",
-        "zh": "打电话前，我先写下了……"
+        "en": "At first, I just wanted to ___, but ___.",
+        "zh": "一开始我只想……，但是……"
       },
       {
-        "en": "In the end, ___ needed to be ___.",
-        "zh": "最后，……需要被……（交代结果）"
+        "en": "I had my list ready, so I just ___.",
+        "zh": "我提前准备好了清单，所以我就……"
       },
       {
-        "en": "What I learned is simple: ___.",
-        "zh": "我学到的很简单：……（总结体会）"
+        "en": "It only takes ___, but it can save you ___.",
+        "zh": "只需要……，但能帮你省下……"
       }
     ]
   },
   "dialogue": {
     "other": {
-      "name": "Gary",
-      "role": "中介合作的水管工",
-      "voice": "m"
+      "name": "Rachel",
+      "role": "新租房子的物业经理",
+      "voice": "f"
     },
     "lines": [
       {
         "s": "o",
-        "en": "G'day, Gaz speaking, what can I do for ya?",
-        "zh": "你好，我是 Gary，有什么事？"
+        "en": "Hi, Rachel speakin'.",
+        "zh": "你好，我是 Rachel。"
       },
       {
         "s": "y",
-        "en": "Hi Gary, I got your number from the agent's emergency line. We're renting a place in Prospect, and our hot water system's leaking.",
-        "zh": "你好 Gary，我从中介紧急报修电话拿到你的号码。我们在 Prospect 租房，热水器在漏水。"
+        "en": "Hi Rachel, I'm one of the new tenants at 14 Wattle Street, Prospect. We moved in on Saturday.",
+        "zh": "你好 Rachel，我是 Prospect 区 Wattle Street 14 号的新租客，我们周六搬进来的。"
       },
       {
         "s": "o",
-        "en": "Ah, righto, no worries. What's the address, love?",
-        "zh": "啊好的，没事。地址是哪里？"
+        "en": "Oh hey, how're you settlin' in? Bit of a scorcher for a move, wasn't it?",
+        "zh": "噢你好，住得还习惯吗？搬家那天可真热啊。"
       },
       {
         "s": "y",
-        "en": "It's 14 Wattle Street, Prospect.",
-        "zh": "Prospect 区 Wattle Street 14 号。"
+        "en": "It really was! We're still unpacking boxes, but we're getting there. I'm calling about the entry condition report.",
+        "zh": "真的很热！我们还在拆箱，不过慢慢弄好了。我打电话是想说入住状况报告的事。"
       },
       {
         "s": "o",
-        "en": "Wattle Street, yep, got it. So is it gas or electric, and is it a tank or one of them instantaneous ones?",
-        "zh": "Wattle Street，好，记下了。是燃气还是电的？有水箱的还是即热式的？"
+        "en": "Ah, good on ya. Heaps of people forget about it. So what you do is, just jot your comments next to each room, sign the last page and flick it back to me within three business days.",
+        "zh": "啊，你真靠谱，很多人都忘了这事。做法是：在每个房间旁边写上你的意见，签最后一页，三个工作日内发回给我。"
       },
       {
         "s": "y",
-        "en": "It's gas, and it's a big tank outside, next to the laundry door.",
-        "zh": "燃气的，屋外一个大水箱，在洗衣房门旁边。"
+        "en": "Sorry, could you say that again a bit slower? I write my comments next to each room, and then...?",
+        "zh": "不好意思，能再说慢一点吗？我在每个房间旁边写意见，然后……？"
       },
       {
         "s": "o",
-        "en": "Okay. And where's the water comin' from? 'Cause if it's just a bit of a drip from the little pipe on the side, that's the relief valve, and that's pretty normal, but if it's comin' outta the bottom of the tank, that's a different story.",
-        "zh": "好。水是从哪里漏的？如果只是侧面那根小管子滴一点，那是泄压阀，挺正常的；要是从水箱底部漏出来，那就另当别论了。"
+        "en": "Sorry, yep. Write your comments next to each room, sign the very last page, and email the whole thing back to me. So for you, that'd be by tomorrow, Wednesdee.",
+        "zh": "抱歉，好的。在每个房间旁边写意见，签最后一页，然后把整份发邮件给我。你的话就是明天周三之前。"
       },
       {
         "s": "y",
-        "en": "Sorry, could you say that again a bit slower? The relief valve is the small pipe on the side?",
-        "zh": "不好意思，能再说慢一点吗？泄压阀是侧面那根小管子？"
+        "en": "Got it, thanks. There are a few things that aren't on the report, so I wanted to mention them first.",
+        "zh": "明白了，谢谢。有几处报告里没写，我想先跟你说一下。"
       },
       {
         "s": "o",
-        "en": "Yeah, sorry, I talk a hundred miles an hour. There's a little copper pipe on the side. A few drips from there is fine. Water from the bottom of the tank is the bad one.",
-        "zh": "对，抱歉，我说话太快了。侧面有根小铜管，那里滴几滴没事。水箱底部漏水才是坏事。"
+        "en": "Yeah, go for it, I've got it up in front of me.",
+        "zh": "好啊，你说，我这边打开了报告。"
       },
       {
         "s": "y",
-        "en": "It's definitely the bottom. There's a big puddle under it, and the water in the shower was only lukewarm this morning.",
-        "zh": "肯定是底部。下面一大滩水，今天早上洗澡水也只有温的。"
+        "en": "First, there's a dark stain on the lounge room carpet, near the window. It's about the size of a dinner plate.",
+        "zh": "第一，客厅地毯靠窗的地方有一块深色污渍，大概餐盘那么大。"
       },
       {
         "s": "o",
-        "en": "Yeah, nah, sounds like the tank's had it, mate. How old is it, d'you know? There should be a sticker on the front with the date.",
-        "zh": "嗯，听起来水箱是坏了。知道用了几年吗？正面应该有张贴纸写着日期。"
+        "en": "Right, the report just says carpet clean, so yep, that's pre-existing. I'll make a note so it won't come off your bond. Chuck in some date-stamped pics, just to cover yourself.",
+        "zh": "好，报告上只写了地毯干净，那这个确实是入住前就有的。我记下来，这样不会从你押金里扣。附几张带日期的照片，给自己留个证据。"
       },
       {
         "s": "y",
-        "en": "Hang on, let me check. The sticker says 2013.",
-        "zh": "等一下，我看看。贴纸上写的是 2013 年。"
+        "en": "Sure, I took photos on Saturday. Second, one of the tiles in the bathroom is cracked, next to the shower.",
+        "zh": "好的，我周六拍了照片。第二，浴室淋浴旁边有一块瓷砖裂了。"
       },
       {
         "s": "o",
-        "en": "Twelve years, yep, that's about their lifespan. Probably rusted through. Righto, I need you to do two things for me now, before it floods the place.",
-        "zh": "十二年了，差不多就是它的寿命。估计锈穿了。好，在水淹了之前我需要你现在做两件事。"
+        "en": "Okay, is it sharp at all, or just a hairline crack?",
+        "zh": "好，有没有尖角割手的，还是只是一条细裂缝？"
       },
       {
         "s": "y",
-        "en": "Okay, I'm listening.",
-        "zh": "好，你说。"
+        "en": "Just to confirm, a hairline crack means a very thin one?",
+        "zh": "确认一下，hairline crack 是指很细的裂缝吗？"
       },
       {
         "s": "o",
-        "en": "First, find the cold water pipe goin' into the tank. There's a tap on it, that's your isolation valve. Turn it clockwise till it stops. Then down the bottom there's a gas knob, flick that to off.",
-        "zh": "第一，找到进水箱的冷水管，上面有个阀门，那就是进水阀，顺时针拧到底。然后在下面有个燃气旋钮，转到关。"
+        "en": "Yeah, exactly, like a thin line, nothing sticking out.",
+        "zh": "对，就是一条细线，没有东西翘出来。"
       },
       {
         "s": "y",
-        "en": "Just to confirm, cold water valve first, clockwise, and then the gas knob to off?",
-        "zh": "确认一下：先关冷水阀，顺时针，然后把燃气旋钮转到关？"
+        "en": "Then yes, it's just a thin line. Nothing sharp. The other two are things that need fixing. One of the burners on the cooktop won't light, and the lock on the side gate is jammed, so we can't open it.",
+        "zh": "那就是一条细线，不扎手。另外两处需要修：灶台有一个火点点不着；侧门的锁卡住了，我们打不开。"
       },
       {
         "s": "o",
-        "en": "Spot on. Don't touch the hot side, and don't try to drain it yourself, it's still hot enough to burn ya.",
-        "zh": "完全正确。别碰热水那边，也别自己放水，水还烫得能把你烫伤。"
+        "en": "Oh, no good. I'll get a locksmith out this week, he'll give you a buzz to sort a time. The cooktop's a bit trickier. The owner'll want a quote first, and everyone's flat out before Chrissy, so it might be the new year, sorry.",
+        "zh": "哎，这可不行。这周我叫锁匠过去，他会打电话和你约时间。灶台麻烦一点，房东会想先看报价，圣诞前大家都忙疯了，可能要到新年了，抱歉。"
       },
       {
         "s": "y",
-        "en": "Okay, done. The valve's off, and the gas is off. When can you come and have a look?",
-        "zh": "好，弄好了。阀门关了，燃气也关了。你什么时候能来看看？"
+        "en": "That's okay. Is it safe to use the other three burners in the meantime? I don't smell any gas.",
+        "zh": "没关系。在那之前其他三个火点能安全使用吗？我没闻到煤气味。"
       },
       {
         "s": "o",
-        "en": "I can swing by today between twelve and two. I'll give ya a ring when I'm half an hour out. Will someone be home?",
-        "zh": "我今天 12 点到 2 点之间能过去。到之前半小时给你打电话。家里会有人吗？"
+        "en": "If there's no smell, you should be right. But if you ever smell gas, turn it off at the meter and ring the emergency line straight away, don't wait for me.",
+        "zh": "如果没有味道应该没问题。但只要闻到煤气味，就在气表那里把燃气关掉，马上打紧急电话，别等我。"
       },
       {
         "s": "y",
-        "en": "I'll work from home today, so yes. And sorry, who pays for this? We're only tenants.",
-        "zh": "我今天在家办公，所以有人。另外不好意思，这个谁付钱？我们只是租客。"
+        "en": "Okay, good to know. And the locksmith, could he come on Thursday afternoon? I work from home on Thursdays.",
+        "zh": "好，知道了。锁匠能周四下午来吗？我周四在家办公。"
       },
       {
         "s": "o",
-        "en": "Don't stress, the call-out goes straight to the agent. If it needs replacing, the agent'll have to sign off on it, but it's usually like for like, no dramas.",
-        "zh": "别担心，上门费直接算中介的。如果要换，得中介批准，不过一般就是换同款，没问题。"
+        "en": "I'll pass that on. Thursdee arvo should be fine.",
+        "zh": "我会转告他。周四下午应该没问题。"
       },
       {
         "s": "y",
-        "en": "Great. So how long until we have hot water again?",
-        "zh": "太好了。那我们要多久才能再有热水？"
+        "en": "Thank you. Could you pop all of this in an email for me, just so I have it in writing?",
+        "zh": "谢谢。能把这些都写在邮件里发给我吗？这样我有书面记录。"
       },
       {
         "s": "o",
-        "en": "Honestly, everyone's chockers before Chrissy. If the agent gets back to me today, I could put a new one in Thursdee. So you might be on cold showers for a day or two, sorry.",
-        "zh": "说实话，圣诞前大家都忙爆了。如果中介今天回复我，我周四能装新的。所以你们可能得洗一两天冷水澡，抱歉。"
+        "en": "Too easy. I'll flick you an email this arvo with the job numbers, and you can reply with the signed report and the photos.",
+        "zh": "没问题。我今天下午给你发邮件，附上报修单号，你回复时附上签好的报告和照片就行。"
       },
       {
         "s": "y",
-        "en": "That's alright, we'll boil the kettle for the kids. Could you send me a text to confirm the time today?",
-        "zh": "没关系，我们烧水给孩子洗。你能发条短信确认今天的时间吗？"
+        "en": "Perfect. Thanks so much for your help, Rachel.",
+        "zh": "太好了，非常感谢你的帮忙，Rachel。"
       },
       {
         "s": "o",
-        "en": "Yep, I'll flick you a text now. Is this the best number, the oh-four-nine-one one?",
-        "zh": "行，我现在就发短信给你。这个 0491 开头的号码是最方便联系的吗？"
-      },
-      {
-        "s": "y",
-        "en": "Yes, that's the one. Thanks so much, Gary. See you later today.",
-        "zh": "对，就是这个。非常感谢 Gary，今天晚点见。"
+        "en": "No worries at all. Enjoy the new place, and sing out if anything else pops up.",
+        "zh": "不客气。好好享受新家，有别的问题随时喊我。"
       }
     ]
   },
@@ -300,28 +295,28 @@
       "zh": "不好意思，能再说慢一点吗？"
     },
     {
-      "en": "Sorry, which pipe do you mean, the one on the side or the one at the bottom?",
-      "zh": "不好意思，你说的是哪根管子，侧面的还是底部的？"
+      "en": "Sorry, what does that word mean? I haven't heard it before.",
+      "zh": "不好意思，那个词是什么意思？我没听过。"
     },
     {
-      "en": "Just to confirm, I turn it clockwise until it stops?",
-      "zh": "确认一下，我顺时针拧到底就行？"
+      "en": "Just to confirm, the deadline is Wednesday?",
+      "zh": "确认一下，截止时间是周三，对吗？"
     },
     {
-      "en": "Could you spell the name of your business for me?",
-      "zh": "能帮我拼一下你们公司的名字吗？"
+      "en": "Could you spell your email address for me?",
+      "zh": "能拼一下你的邮箱地址吗？"
     },
     {
-      "en": "Could you send me a text to confirm the time?",
-      "zh": "能发条短信确认一下时间吗？"
+      "en": "Could you pop that in an email, so I have it in writing?",
+      "zh": "能把这个写在邮件里吗？这样我有书面记录。"
     }
   ],
   "checklist": [
-    "我能说清楚热水器类型（燃气/电、储水式/即热式）和放在哪里",
-    "我能描述漏水位置（侧面小管子 vs 水箱底部）和热水情况",
-    "我听懂了 isolation valve、clockwise、gas knob to off，并能复述关水关气的步骤",
+    "我能说清楚自己是谁、住哪、什么时候搬进来的",
+    "我听懂了交回报告的方法和截止时间（3 个工作日、签最后一页、发邮件）",
+    "我能一条条描述报告里漏掉的问题，并用上 pre-existing、cooktop、jammed 等词",
     "我至少用了一次 “Sorry, could you say that again a bit slower?” 或 “Just to confirm…”",
-    "我问清了上门时间段、费用谁付、多久能恢复热水",
-    "我请对方发短信确认时间"
+    "我问清了门锁和灶台什么时候修、在那之前要注意什么",
+    "我请对方发邮件书面确认"
   ]
 }
