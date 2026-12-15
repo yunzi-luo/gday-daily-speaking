@@ -1,0 +1,327 @@
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "category": "保险/医疗",
+  "title": "凭电子处方到药房给孩子配抗生素",
+  "titleEn": "Filling your child's eScript at the local pharmacy",
+  "scene": [
+    "周三下午，6 岁的女儿耳朵疼、有点发烧，GP 诊断是中耳炎，开了一个抗生素药水的电子处方（eScript）——就是手机短信里的一个二维码（token）。下班后你带着她去家附近的社区药房配药。药剂师 Sam 很热心，但说话快，会连着问好几个问题：要不要换便宜的仿制药（generic）、孩子有没有过敏、在吃别的药没有，还会交代药水要冷藏、要摇匀、要吃完整个疗程。",
+    "你的目标：① 出示电子处方，回答过敏、体重、正在吃的药等问题，决定要不要换仿制药；② 听懂并复述怎么保存、怎么量、要吃多久，确认有没有续方（repeats）；③ 问清楚止痛退烧药怎么配合用、什么情况要回去看医生，以及圣诞节期间药房的营业时间。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "周三下午 5:30 左右，药房开到晚上 8 点"
+    },
+    {
+      "k": "Script",
+      "v": "电子处方：短信里的二维码（token），没有续方"
+    },
+    {
+      "k": "Cost",
+      "v": "换仿制药后 $14.60，用 Medicare 卡"
+    },
+    {
+      "k": "Christmas",
+      "v": "圣诞节和节礼日（26 日）关门，27 日照常营业"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "script / eScript",
+      "zh": "处方 / 电子处方（澳洲口语常把 prescription 说成 script）",
+      "ex": "I've got an eScript from the GP on my phone."
+    },
+    {
+      "en": "token",
+      "zh": "电子处方的二维码或链接",
+      "ex": "Just scan the token at the counter."
+    },
+    {
+      "en": "fill a script",
+      "zh": "凭处方配药",
+      "ex": "Can you fill this script for me, please?"
+    },
+    {
+      "en": "generic brand",
+      "zh": "仿制药（成分相同、更便宜的牌子）",
+      "ex": "The generic brand is exactly the same, just cheaper."
+    },
+    {
+      "en": "repeats",
+      "zh": "处方可续配的次数",
+      "ex": "There are no repeats on this one, so it's a one-off."
+    },
+    {
+      "en": "finish the course",
+      "zh": "把整个疗程的药吃完",
+      "ex": "Make sure she finishes the course, even if she feels better."
+    },
+    {
+      "en": "shake well",
+      "zh": "用前摇匀",
+      "ex": "Give the bottle a good shake before each dose."
+    },
+    {
+      "en": "oral syringe",
+      "zh": "喂药用的量取针筒（无针头）",
+      "ex": "Use the oral syringe, not a kitchen spoon."
+    },
+    {
+      "en": "perk up",
+      "zh": "（病人）精神好起来",
+      "ex": "Kids usually perk up after a day or two."
+    },
+    {
+      "en": "side effects",
+      "zh": "副作用",
+      "ex": "Are there any side effects I should watch out for?"
+    },
+    {
+      "en": "tummy upset",
+      "zh": "肠胃不舒服、拉肚子",
+      "ex": "A bit of a tummy upset is pretty common with antibiotics."
+    },
+    {
+      "en": "trading hours",
+      "zh": "营业时间（商店常用说法）",
+      "ex": "What are your trading hours over Christmas?"
+    }
+  ],
+  "listening": [
+    {
+      "en": "G'day, what can I do for ya? Have you got a script for us?",
+      "sound": "“what can I do for ya” 连读成 “wotcanai-do-fya”；“for us” 在这里就是 for me；script = prescription 处方。",
+      "zh": "你好，需要什么帮助？你有处方要配吗？",
+      "reply": "Yes, it's an eScript. The token's on my phone."
+    },
+    {
+      "en": "Are you happy to go with the generic? Same stuff, saves you a few bucks.",
+      "sound": "“happy to” 连成 “happy-ta”；“go with the generic” 里 the 弱读；“a few bucks” = 几块钱。“Are you happy to…” 是在礼貌地征求同意，不是问你开不开心。",
+      "zh": "换仿制药可以吗？成分一样，能省几块钱。",
+      "reply": "Yes, that's fine, as long as it's the same medicine."
+    },
+    {
+      "en": "Any allergies I should know about? Is she on anything else at the mo?",
+      "sound": "“at the mo” = at the moment；“on anything” 里 on = 正在吃（药）；两句话连着问，中间几乎不停顿。",
+      "zh": "她有什么过敏吗？现在还在吃别的药吗？",
+      "reply": "No allergies that we know of, and she's not on anything else."
+    },
+    {
+      "en": "Pop it in the fridge, give it a good shake, and she's gotta finish the whole lot, even if she perks up.",
+      "sound": "“pop it in” = 放进；“gotta” = got to；“the whole lot” = 全部；“perks up” = 精神好起来。信息量大，抓住 fridge / shake / finish 三个关键词。",
+      "zh": "放冰箱，用前好好摇一摇，而且一定要全部吃完，就算她看起来好了也要吃完。",
+      "reply": "Got it, fridge, shake well and finish the course."
+    },
+    {
+      "en": "Have a wander, it'll be ten-ish minutes. I'll sing out when it's ready.",
+      "sound": "“have a wander” = 随便逛逛；“ten-ish” = 十分钟左右；“sing out” = 喊你一声（不是唱歌）。",
+      "zh": "你先随便逛逛，大概十分钟。好了我叫你。",
+      "reply": "No worries, I'll grab a few things while I wait."
+    },
+    {
+      "en": "If she's not pickin' up in a couple of days, get her back to the GP, yeah?",
+      "sound": "“pickin' up” 吞掉 g = picking up 好转；“a couple of” 读成 “a cupla”；句尾 “yeah?” 是确认你听到了，不需要回答长句。",
+      "zh": "如果过两天她还没好转，就再带她去看 GP，好吗？",
+      "reply": "Okay, will do. Thanks for that."
+    }
+  ],
+  "speech": {
+    "topic": "我在澳洲带孩子看病配药的经验",
+    "paragraphs": [
+      "When we first moved to Australia, going to the doctor and the pharmacy felt a bit confusing. In China, I usually got my medicine at the hospital. Here, it's different. You see a GP first, and the GP gives you a script. Then you take the script to any pharmacy you like.",
+      "These days, most scripts are electronic. The doctor sends a text message with a QR code, which is called a token. At the pharmacy, I just show the token on my phone. I also bring my Medicare card, because it makes the medicine cheaper.",
+      "The pharmacist always asks a few questions. Does my child have any allergies? Is she taking anything else? How much does she weigh? At first, they spoke so fast that I felt nervous. Now I know these questions are coming, so I can answer them easily.",
+      "Pharmacists also ask if I'm happy with the generic brand. A generic medicine has the same active ingredient, but it's cheaper. I usually say yes. One more thing I've learned is to listen carefully to the instructions. For example, some liquid antibiotics need to stay in the fridge, and you have to finish the whole course.",
+      "If I don't understand something, I don't just nod. I ask, \"Sorry, could you say that again a bit slower?\" or \"Can you write it on the label?\" Pharmacists here are really friendly and happy to explain. My advice is simple: prepare your answers, ask questions, and never be shy about checking twice when it comes to your family's health."
+    ],
+    "zh": "刚来澳洲时，看病配药让我有点摸不着头脑。在国内我一般在医院拿药，这里是先看 GP，GP 开处方，然后拿处方去任何一家药房配药。现在大部分处方是电子的，医生发一条带二维码的短信，叫 token，到药房出示手机上的二维码就行，我还会带 Medicare 卡，药会便宜些。药剂师总会问几个问题：孩子有没有过敏、在吃别的药吗、体重多少。一开始他们说得太快我很紧张，现在知道会问什么，就能轻松回答。药剂师还会问要不要换仿制药，成分一样但更便宜，我一般都同意。我还学会了认真听用药说明，比如有的抗生素药水要冷藏，而且必须吃完整个疗程。听不懂的时候我不会光点头，会请对方说慢一点，或者请他写在标签上。这里的药剂师都很友善。我的建议是：提前准备好答案，大胆提问，涉及家人健康的事情，多确认一遍也不丢人。",
+    "patterns": [
+      {
+        "en": "Are you happy to ___?",
+        "zh": "……可以吗？（澳洲人常用的礼貌征求同意，比如 Are you happy to wait ten minutes?）"
+      },
+      {
+        "en": "Is she on anything else at the moment? — She's on ___.",
+        "zh": "问/答正在吃什么药：on + 药名"
+      },
+      {
+        "en": "Just to confirm, I need to ___ and ___, right?",
+        "zh": "复述关键指示来确认没听错"
+      },
+      {
+        "en": "What should I do if ___?",
+        "zh": "问出现某种情况时该怎么办"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Sam",
+      "role": "社区药房药剂师",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "G'day, what can I do for ya? Have you got a script for us?",
+        "zh": "你好，需要什么？有处方要配吗？"
+      },
+      {
+        "s": "y",
+        "en": "Hi, yes. It's an eScript for my daughter. The token's on my phone.",
+        "zh": "你好，是的。是给我女儿的电子处方，二维码在我手机上。"
+      },
+      {
+        "s": "o",
+        "en": "Beautiful, just hold it up for me… there we go, got it. Amoxicillin liquid. Poor thing, is it an ear infection?",
+        "zh": "好嘞，举起来给我扫一下……好了，扫到了。阿莫西林药水。小可怜，是耳朵发炎吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, the GP said it's a middle ear infection. She's had a temperature since last night.",
+        "zh": "对，GP 说是中耳炎。她从昨晚开始发烧。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, there's a lot of it goin' round at the mo. Now, are you happy to go with the generic? Same stuff, saves you a few bucks.",
+        "zh": "啊，最近好多人得这个。那么，换仿制药可以吗？成分一样，能省几块钱。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? The generic?",
+        "zh": "不好意思，能说慢一点再说一遍吗？仿制药？"
+      },
+      {
+        "s": "o",
+        "en": "Sure, no worries. The generic brand has exactly the same medicine in it, it's just a different company makin' it, so it's a bit cheaper.",
+        "zh": "当然，没问题。仿制药里的药完全一样，只是另一家公司生产的，所以便宜一点。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, I see. Yes, the generic is fine, thanks.",
+        "zh": "噢，明白了。可以，就要仿制药，谢谢。"
+      },
+      {
+        "s": "o",
+        "en": "Lovely. And any allergies I should know about? Is she on anything else at the mo?",
+        "zh": "好的。她有什么我需要知道的过敏吗？现在还在吃别的药吗？"
+      },
+      {
+        "s": "y",
+        "en": "No allergies that we know of. She's just had some children's paracetamol today for the fever.",
+        "zh": "目前没发现过敏。她今天只吃了点儿童扑热息痛退烧。"
+      },
+      {
+        "s": "o",
+        "en": "That's fine, they go together no problem. How old is she, and roughly what does she weigh?",
+        "zh": "没事，两种可以一起用。她几岁，大概多重？"
+      },
+      {
+        "s": "y",
+        "en": "She's six, and she's about twenty kilos.",
+        "zh": "六岁，大概二十公斤。"
+      },
+      {
+        "s": "o",
+        "en": "Yep, that matches what the doctor's put down. Have you got your Medicare card on ya?",
+        "zh": "嗯，跟医生写的对得上。你带 Medicare 卡了吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, here it is.",
+        "zh": "带了，给你。"
+      },
+      {
+        "s": "o",
+        "en": "Ta. Right, have a wander, it'll be ten-ish minutes and I'll sing out when it's ready.",
+        "zh": "谢谢。好，你先逛逛，大概十分钟，好了我叫你。"
+      },
+      {
+        "s": "o",
+        "en": "Righto, here we are. So this one lives in the fridge, give it a good shake before each dose, and use this syringe, not a kitchen spoon. The dose and how often are on the label. And she's gotta finish the whole lot, even if she perks up in a day or two.",
+        "zh": "好了，在这儿。这个药要放冰箱，每次喂之前好好摇一摇，用这个针筒量，别用厨房的勺子。剂量和次数都写在标签上。还有一定要全部吃完，就算她一两天后精神好了也要吃完。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, I keep it in the fridge, shake it every time, use the syringe, and finish the whole bottle, right?",
+        "zh": "确认一下：放冰箱、每次都摇匀、用针筒量、整瓶吃完，对吗？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. There are no repeats on this one, so once it's gone, it's gone.",
+        "zh": "完全正确。这个处方没有续配，吃完就没了。"
+      },
+      {
+        "s": "y",
+        "en": "Okay. Are there any side effects I should watch out for?",
+        "zh": "好的。有什么副作用需要注意吗？"
+      },
+      {
+        "s": "o",
+        "en": "A bit of a tummy upset is pretty common, so give it with a bit of food. But if you see a rash, or she's not pickin' up in a couple of days, get her back to the GP, yeah?",
+        "zh": "肠胃有点不舒服很常见，所以配点食物一起吃。但如果出疹子，或者过两天还没好转，就再带她去看 GP，好吗？"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, did you say a rash? So if I see a rash, I stop and see the doctor?",
+        "zh": "不好意思，你是说疹子吗？就是如果出疹子，就停药去看医生？"
+      },
+      {
+        "s": "o",
+        "en": "Exactly. Call the GP or pop back in and see us. And if it's after hours, there's the after-hours number on the back of the bag.",
+        "zh": "对。打给 GP 或者回来找我们。如果是下班时间，袋子背面有夜间电话。"
+      },
+      {
+        "s": "y",
+        "en": "Great. One more question, what are your trading hours over Christmas? In case we need anything.",
+        "zh": "太好了。还有一个问题，你们圣诞期间营业时间是怎样的？万一需要什么。"
+      },
+      {
+        "s": "o",
+        "en": "We're shut Christmas Day and Boxing Day, back open on the twenty-seventh, nine till five. That'll be fourteen-sixty all up.",
+        "zh": "圣诞节和节礼日关门，27 号重新开，九点到五点。一共十四块六。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks so much. I'll tap my card.",
+        "zh": "太感谢了。我刷卡。"
+      },
+      {
+        "s": "o",
+        "en": "Too easy. Hope she feels better soon, and have a good Christmas!",
+        "zh": "没问题。希望她早点好起来，圣诞快乐！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能再说一遍、慢一点吗？"
+    },
+    {
+      "en": "Could you write that on the label for me, please?",
+      "zh": "能帮我写在标签上吗？"
+    },
+    {
+      "en": "Just to confirm, how many times a day is that?",
+      "zh": "确认一下，一天几次？"
+    },
+    {
+      "en": "Sorry, what does 'generic' mean?",
+      "zh": "不好意思，generic 是什么意思？"
+    },
+    {
+      "en": "Is there a leaflet or a number I can call if I have more questions?",
+      "zh": "有说明单或者电话吗？我之后有问题可以问。"
+    }
+  ],
+  "checklist": [
+    "能出示电子处方并说出 It's an eScript, the token's on my phone",
+    "听懂 Are you happy to go with the generic? 并做出选择",
+    "能回答过敏、正在吃的药、年龄和体重这几个问题",
+    "能复述保存和用药要点：fridge、shake、syringe、finish the course",
+    "能问副作用和什么情况要回去看医生",
+    "至少用了一次礼貌追问（请对方放慢或确认）"
+  ]
+}

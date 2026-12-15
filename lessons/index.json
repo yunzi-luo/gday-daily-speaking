@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "lessons": [
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "category": "保险/医疗",
+      "title": "凭电子处方到药房给孩子配抗生素",
+      "titleEn": "Filling your child's eScript at the local pharmacy"
+    },
     {
       "id": "2026-12-15",
       "date": "2026-12-15",
