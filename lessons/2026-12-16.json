@@ -2,8 +2,8 @@
   "id": "2026-12-16",
   "date": "2026-12-16",
   "category": "保险/医疗",
-  "title": "凭电子处方到药房给孩子配抗生素",
-  "titleEn": "Filling your child's eScript at the local pharmacy",
+  "title": "药房配孩子抗生素药水，问仿制药和副作用",
+  "titleEn": "Asking the pharmacist about generics and side effects for your child's antibiotics",
   "scene": [
     "周三下午，6 岁的女儿耳朵疼、有点发烧，GP 诊断是中耳炎，开了一个抗生素药水的电子处方（eScript）——就是手机短信里的一个二维码（token）。下班后你带着她去家附近的社区药房配药。药剂师 Sam 很热心，但说话快，会连着问好几个问题：要不要换便宜的仿制药（generic）、孩子有没有过敏、在吃别的药没有，还会交代药水要冷藏、要摇匀、要吃完整个疗程。",
     "你的目标：① 出示电子处方，回答过敏、体重、正在吃的药等问题，决定要不要换仿制药；② 听懂并复述怎么保存、怎么量、要吃多久，确认有没有续方（repeats）；③ 问清楚止痛退烧药怎么配合用、什么情况要回去看医生，以及圣诞节期间药房的营业时间。"
