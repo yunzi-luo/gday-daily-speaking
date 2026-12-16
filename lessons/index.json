@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "lessons": [
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "日常",
+      "title": "车行保养中来电说要加修，问价再决定",
+      "titleEn": "When the mechanic calls mid-service about extra repairs"
+    },
     {
       "id": "2026-12-16",
       "date": "2026-12-16",
