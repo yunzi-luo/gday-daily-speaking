@@ -1,0 +1,323 @@
+{
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "category": "工作",
+  "title": "年前最后一天，和客户电话交接假期安排",
+  "titleEn": "Handing over to a client before the Christmas shutdown",
+  "scene": [
+    "12 月 18 日周五，是你圣诞假前最后一个上班日。你是外包项目上的 BA，负责客户公司（一家物流公司）的排班 app。上午 10 点，客户方项目经理 Phil 打来电话：他想知道你们哪天放假、假期里系统出问题找谁，还想让你们圣诞前把一个“小修复”赶着上线。他语速快、句子长、夹着不少澳洲口语和缩写（Chrissy、steerco、pear-shaped），而你们公司今天下午 5 点就开始 change freeze（变更冻结）。",
+    "你的目标：① 说清楚你的休假日期、公司关门时间、假期值班人和紧急联系电话；② 礼貌但坚定地说明变更冻结，解释什么才算“紧急问题”，给出一月份的修复时间作为替代方案；③ 确认一月会议是否改期，并承诺下午发邮件把所有安排写清楚。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "12 月 18 日周五上午 10 点，客户来电"
+    },
+    {
+      "k": "Your leave",
+      "v": "12 月 21 日（周一）休假 → 1 月 11 日（周一）回来；公司 24 日–1 月 4 日关门"
+    },
+    {
+      "k": "On call",
+      "v": "Raj：21–30 日｜Mia：31 日–10 日｜支持热线 0491 570 236"
+    },
+    {
+      "k": "Change freeze",
+      "v": "今天 5pm 起，至 1 月 11 日；只处理严重问题"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "knock off (for the year)",
+      "zh": "下班；（年底）放假",
+      "ex": "When are you lot knocking off for the year?"
+    },
+    {
+      "en": "Chrissy",
+      "zh": "圣诞节（口语）",
+      "ex": "It's the last Friday before Chrissy."
+    },
+    {
+      "en": "on call",
+      "zh": "值班、随叫随到",
+      "ex": "Raj is on call over the break."
+    },
+    {
+      "en": "handover",
+      "zh": "工作交接",
+      "ex": "I'll send you a handover email this afternoon."
+    },
+    {
+      "en": "go pear-shaped",
+      "zh": "出岔子、搞砸了",
+      "ex": "Who do I call if something goes pear-shaped?"
+    },
+    {
+      "en": "fall over / go down",
+      "zh": "（系统）崩了、宕机",
+      "ex": "What if the app falls over on Boxing Day?"
+    },
+    {
+      "en": "skeleton staff",
+      "zh": "最少的留守人员",
+      "ex": "We've only got skeleton staff on over Christmas."
+    },
+    {
+      "en": "change freeze",
+      "zh": "变更冻结（期间不上线新改动）",
+      "ex": "There's a change freeze from five o'clock today."
+    },
+    {
+      "en": "workaround",
+      "zh": "临时解决办法",
+      "ex": "It's annoying, but there's a workaround for now."
+    },
+    {
+      "en": "squeeze it in",
+      "zh": "挤时间做",
+      "ex": "Any chance you could squeeze it in before Christmas?"
+    },
+    {
+      "en": "slip through the cracks",
+      "zh": "被遗漏、没人管",
+      "ex": "I don't want this to slip through the cracks."
+    },
+    {
+      "en": "push it back",
+      "zh": "推迟",
+      "ex": "Let's push the meeting back a week."
+    }
+  ],
+  "listening": [
+    {
+      "en": "I know it's the last Friday before Chrissy, so you're probably flat out.",
+      "sound": "Chrissy 读 “KRIS-ee” = Christmas；“flat out” 连读成 “fla-dout”，t 变得像轻 d，意思是忙得不可开交（不是“躺平”）。",
+      "zh": "我知道今天是圣诞前最后一个周五，你估计忙疯了。",
+      "reply": "Yeah, it's a bit busy, but I've got a few minutes."
+    },
+    {
+      "en": "When are you lot knocking off for the year?",
+      "sound": "“you lot” = 你们这帮人（随意、不失礼）；“knocking off” 吞掉 g，像 “knockin' off”，这里指年底放假。",
+      "zh": "你们哪天开始放年假？",
+      "reply": "I'm off from Monday the twenty-first, and back on the eleventh of January."
+    },
+    {
+      "en": "Who do I chase if something goes pear-shaped while you're away?",
+      "sound": "“chase” 这里是“找人催/联系”；“goes pear-shaped” 连成 “goz-pair-shaped”，= 出问题、搞砸。",
+      "zh": "你不在的时候出岔子了，我找谁？",
+      "reply": "My colleague Raj is on call. Just ring the support line."
+    },
+    {
+      "en": "If the rostering app falls over on Boxing Day, that's a big deal for us.",
+      "sound": "rostering 读 “ROS-ter-ing” = 排班；“falls over” = 系统崩溃；Boxing Day = 12 月 26 日节礼日，澳洲公众假期。",
+      "zh": "要是节礼日排班 app 崩了，对我们可是大事。",
+      "reply": "I understand. That would count as critical, so Raj would jump on it straight away."
+    },
+    {
+      "en": "Payroll are gonna be on my back about that report the minute they're back.",
+      "sound": "gonna = going to；“on my back” = 一直催我、烦我；“the minute” = 一……就。注意两个 back 意思不同。",
+      "zh": "薪酬组一回来就会追着我要那个报表。",
+      "reply": "Totally understand. We'll make it the first thing we do in January."
+    },
+    {
+      "en": "The Jan steerco, are we still on for the fourteenth?",
+      "sound": "steerco 读 “STEER-co” = steering committee（项目指导委员会会议）；Jan = January；“are we still on for” = 还按原计划在……吗。",
+      "zh": "一月的指导委员会会议还是 14 号吗？",
+      "reply": "Sorry, do you mean the steering committee with your managers?"
+    }
+  ],
+  "speech": {
+    "topic": "我的年底交接清单：放假前我会做哪些事",
+    "paragraphs": [
+      "Today I'd like to talk about how I get ready for the Christmas break at work. In Australia, a lot of offices close for one or two weeks over Christmas and New Year, so the last few days before the break can be really busy.",
+      "First, I let everyone know my leave dates early. I tell my manager, my team and my clients at least two weeks before. I also put my leave in the team calendar, so nobody is surprised when I'm not there.",
+      "Second, I make sure someone is on call. I agree with my team who will look after urgent problems, and I share their name and the support number with the client. That way, if something goes wrong on Boxing Day, they know exactly who to call.",
+      "Third, I write a short handover email. It has four parts: who is on call, what is finished, what is still in progress, and what we will do first in January. I keep it simple and use dot points, because people read emails quickly before the holidays.",
+      "Finally, I set my out-of-office message and I really switch off. In the past, I used to check my emails every day during the holidays, but now I trust my team. I come back much more relaxed, and I actually do better work in January.",
+      "For me, a good handover is about respect. It helps my clients feel safe, it helps my colleagues, and it means I can enjoy Christmas with my family without worrying about work."
+    ],
+    "zh": "我会讲年底放假前如何做准备：澳洲很多办公室圣诞到新年会关门一两周，所以放假前很忙。第一，提前至少两周告诉经理、团队和客户我的休假日期，并写进团队日历。第二，安排好值班的人，把名字和支持电话告诉客户，出了问题他们知道找谁。第三，写一封简短的交接邮件：谁值班、哪些完成了、哪些还在进行、一月先做什么，用要点列出来。最后，设置自动回复，真正放下工作。以前我假期每天看邮件，现在我信任团队，回来状态更好。对我来说，好的交接是一种尊重：让客户安心、帮助同事，也让我能安心和家人过圣诞。",
+    "patterns": [
+      {
+        "en": "I'm on leave from ___, and I'm back on ___.",
+        "zh": "说明休假起止日期"
+      },
+      {
+        "en": "For anything urgent, ___ is on call. You can reach them on ___.",
+        "zh": "告诉对方紧急情况找谁、怎么联系"
+      },
+      {
+        "en": "We've got ___ from ___, so we can't ___ unless ___.",
+        "zh": "说明限制和例外（如变更冻结）"
+      },
+      {
+        "en": "It'll be the first thing we do when ___. We'll aim to ___ by ___.",
+        "zh": "拒绝后给出替代时间表"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Phil",
+      "role": "客户方项目经理",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hiya, it's Phil from Coastline Logistics. Have you got five minutes? I know it's the last Friday before Chrissy, so you're probably flat out.",
+        "zh": "嗨，我是 Coastline 物流的 Phil。你有五分钟吗？我知道今天是圣诞前最后一个周五，你估计忙得要命。"
+      },
+      {
+        "s": "y",
+        "en": "Hi Phil, yes, I've got a few minutes. I was actually going to call you this morning to go over the holiday arrangements.",
+        "zh": "你好 Phil，有的，我有几分钟。其实我今天上午正打算给你打电话，过一遍假期安排。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, great minds. Look, first things first, when are you lot knocking off for the year? The boss has been asking, and I didn't wanna give him the wrong dates.",
+        "zh": "哈，想到一块儿了。先说最要紧的：你们哪天开始放假？我老板一直在问，我不想跟他说错日子。"
+      },
+      {
+        "s": "y",
+        "en": "I'm on leave from Monday the twenty-first, and I'm back on Monday the eleventh of January. Our office is closed from the twenty-fourth to the fourth.",
+        "zh": "我从 21 号周一开始休假，1 月 11 号周一回来。我们公司 24 号到 4 号整体关门。"
+      },
+      {
+        "s": "o",
+        "en": "Righto. And who do I chase if something goes pear-shaped while you're away? Like, if the rostering app falls over on Boxing Day, that's a big deal for us, 'cause we've only got skeleton staff on.",
+        "zh": "好。那你不在的时候要是出了岔子，我找谁？比如节礼日排班 app 挂了，那对我们是大事，因为那几天只有最少的人手在岗。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? You mean if the app stops working over the break?",
+        "zh": "不好意思，你能说慢一点再讲一遍吗？你是说假期里 app 如果用不了怎么办？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, sorry, I was racing. If the app goes down, say on Boxing Day, who do I call?",
+        "zh": "对，抱歉，我说太快了。如果 app 宕了，比如节礼日那天，我打给谁？"
+      },
+      {
+        "s": "y",
+        "en": "My colleague Raj is on call over the break. For anything urgent, ring our support line on 0491 570 236, and it goes straight through to him. He's across the project, so you won't have to explain everything from scratch.",
+        "zh": "我同事 Raj 假期里值班。有急事就打我们的支持热线 0491 570 236，会直接转到他那儿。他很了解这个项目，你不用从头解释。"
+      },
+      {
+        "s": "o",
+        "en": "Good stuff. Does he cover the whole time, or do you take turns?",
+        "zh": "不错。他整个假期都值班，还是你们轮流？"
+      },
+      {
+        "s": "y",
+        "en": "He covers the twenty-first to the thirtieth, and then Mia takes over until I'm back. I'll put both names and the dates in an email this arvo.",
+        "zh": "他负责 21 号到 30 号，之后由 Mia 接手直到我回来。我今天下午会把两个人的名字和日期写在邮件里发给你。"
+      },
+      {
+        "s": "o",
+        "en": "Perfect. Now, the other thing, that little fix for the leave report, the one showing part-timers with the wrong hours. Any chance you could squeeze it in before Christmas? It's only a small change, isn't it?",
+        "zh": "太好了。还有一件事，就是休假报表那个小修复，兼职员工工时显示错的那个。圣诞前有可能挤时间上线吗？改动挺小的，对吧？"
+      },
+      {
+        "s": "y",
+        "en": "It is fairly small, but we've got a change freeze from five o'clock today. That means nothing goes into production until the eleventh of January, unless it's critical.",
+        "zh": "确实不大，但我们从今天下午五点开始变更冻结。意思是 1 月 11 号之前任何改动都不上生产环境，除非是严重问题。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, that's a pain. So what counts as critical? 'Cause to be honest, payroll are gonna be on my back about that report the minute they're back.",
+        "zh": "哎，真麻烦。那什么算严重问题？说实话，薪酬组一回来就会追着我要那个报表。"
+      },
+      {
+        "s": "y",
+        "en": "Critical means the system is down, or people can't get paid or can't see their shifts. The leave report is annoying, but there's a workaround, so it wouldn't count. Just to confirm, payroll aren't using that report until mid-January, right?",
+        "zh": "严重问题是指系统宕机，或者员工发不了工资、看不到班表。休假报表虽然烦人，但有临时办法，所以不算。我确认一下，薪酬组要到一月中旬才会用那个报表，对吧？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, nah, you're right. They don't do the leave reconciliation till the end of Jan anyway. So it's not the end of the world. I just don't want it to slip through the cracks.",
+        "zh": "嗯……你说得对。他们反正要到一月底才核对休假数据。所以也不是天塌下来的事。我只是不想它被漏掉。"
+      },
+      {
+        "s": "y",
+        "en": "Totally understand. It'll be the first thing we do when I'm back. We'll test it that week and aim to release it by Friday the fifteenth. Would that work for you?",
+        "zh": "完全理解。我回来后第一件事就做它。那周测试，争取 15 号周五前上线。这样可以吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, that'd be ace. Can you pop that in the email as well, so I've got something to show the boss?",
+        "zh": "可以，太好了。你能把这个也写进邮件吗？这样我有东西给老板看。"
+      },
+      {
+        "s": "y",
+        "en": "Of course. So the email will have the on-call names and dates, the support number, the change freeze, and the plan for the leave report. Is there anything else you need from me?",
+        "zh": "当然。那邮件里会有值班人员和日期、支持电话、变更冻结说明，以及休假报表的修复计划。你还需要我提供别的吗？"
+      },
+      {
+        "s": "o",
+        "en": "Nah, I think that's about it. Oh, actually, one more. The Jan steerco, are we still on for the fourteenth, or is that a bit early with everyone just back?",
+        "zh": "没了，应该就这些。哦，其实还有一件。一月的 steerco，还是定在 14 号吗？还是大家刚回来有点太早？"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, which meeting do you mean? The steering committee with your managers?",
+        "zh": "不好意思，你说的是哪个会？和你们经理们开的项目指导委员会会议吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, that one, the big monthly one. I'm thinking we push it back to the twenty-first and give everyone a week to catch up.",
+        "zh": "对，就是那个每月的大会。我在想推到 21 号，给大家一周时间缓一缓、补补进度。"
+      },
+      {
+        "s": "y",
+        "en": "I think the twenty-first makes sense. I'll check with my manager and confirm by email in my first week back. Is that OK?",
+        "zh": "我觉得 21 号挺合理。我和我经理确认一下，回来第一周用邮件确认。可以吗？"
+      },
+      {
+        "s": "o",
+        "en": "Too easy. Righto, I'll let you go. Thanks for everything this year, honestly, it's been a big one. Have a good break, and don't even think about work.",
+        "zh": "没问题。好了，不耽误你了。今年真的谢谢你，这一年挺不容易的。好好休息，别想工作的事。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks, Phil, I really appreciate that. You too. Merry Christmas, and say hi to the team for me.",
+        "zh": "谢谢 Phil，真的很感谢。你也是。圣诞快乐，替我向团队问好。"
+      },
+      {
+        "s": "o",
+        "en": "Will do. Merry Christmas! Catch ya next year!",
+        "zh": "一定。圣诞快乐！明年见！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再讲一遍吗？"
+    },
+    {
+      "en": "Sorry, what does 'steerco' mean? I haven't heard that one.",
+      "zh": "不好意思，“steerco”是什么意思？我没听过这个词。"
+    },
+    {
+      "en": "Just to confirm, you mean ___, right?",
+      "zh": "我确认一下，你是说……对吧？"
+    },
+    {
+      "en": "Could you spell the name of that report for me?",
+      "zh": "能把那个报表的名字拼给我吗？"
+    },
+    {
+      "en": "I'll put all of that in an email this afternoon, so we're both on the same page.",
+      "zh": "我今天下午把这些都写进邮件，这样我们俩理解一致。"
+    }
+  ],
+  "checklist": [
+    "我能清楚说出自己的休假起止日期和公司关门日期（twenty-first / eleventh of January）",
+    "我能听懂 knock off、Chrissy、go pear-shaped、fall over、steerco 这些说法",
+    "我能介绍假期值班人、值班日期和紧急联系电话",
+    "我能礼貌地说明 change freeze，并解释什么算紧急问题",
+    "我拒绝“赶着上线”后，给出了一月的具体替代计划",
+    "通话中我至少礼貌追问/确认了 2 次，并主动提出发邮件书面确认"
+  ]
+}
