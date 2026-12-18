@@ -1,0 +1,315 @@
+{
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "category": "社交",
+  "title": "朋友家后院聚会被拉去玩板球听规则",
+  "titleEn": "Getting roped into backyard cricket at a friend's barbie",
+  "scene": [
+    "12 月 19 日周六下午，你带着孩子去朋友 Mel 家参加圣诞前的后院聚会。烤肉还没好，Mel 的老公 Dave 拿着一根旧球棒走过来，拉你和孩子们一起玩 backyard cricket（后院板球）。你从来没玩过板球，Dave 一边笑一边飞快地讲他们家的“家规”：垃圾桶当 stumps、打出栅栏算出局、一只手接住弹一次的球也算出局……他说话快，还夹着 howzat、tippity-run、have a hit 这类说法。",
+    "你的目标：① 坦白自己不会玩，请 Dave 慢点讲规则，并确认几条关键规则；② 轮到你击球、投球时听懂他的提示，礼貌地开开玩笑、融入大家；③ 中场休息时和 Dave 闲聊圣诞假期安排，自然地结束对话去帮忙端吃的。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "12 月 19 日周六下午 4 点左右，烤肉开吃前"
+    },
+    {
+      "k": "Where",
+      "v": "朋友 Mel 和 Dave 家后院（Prospect）"
+    },
+    {
+      "k": "Stumps",
+      "v": "绿色垃圾桶（wheelie bin）当三柱门"
+    },
+    {
+      "k": "House rules",
+      "v": "打出栅栏 = 出局｜单手接住弹一次的球 = 出局｜打中球必须跑｜小朋友第一球不算出局"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "rope someone in",
+      "zh": "拉某人来帮忙/参加",
+      "ex": "Dave roped me into a game of cricket."
+    },
+    {
+      "en": "have a hit",
+      "zh": "（板球/网球）上去打几下",
+      "ex": "Come on, grab the bat and have a hit."
+    },
+    {
+      "en": "have a bowl",
+      "zh": "投几个球",
+      "ex": "Do you want to have a bowl after this?"
+    },
+    {
+      "en": "the stumps",
+      "zh": "三柱门（后院常用垃圾桶代替）",
+      "ex": "The wheelie bin's the stumps."
+    },
+    {
+      "en": "house rules",
+      "zh": "（某家/某地）自己定的规矩",
+      "ex": "We've got a few house rules here."
+    },
+    {
+      "en": "six and out",
+      "zh": "打出界外（不落地过栅栏）就算出局",
+      "ex": "Over the fence is six and out."
+    },
+    {
+      "en": "one hand, one bounce",
+      "zh": "单手接住弹地一次的球也算接杀",
+      "ex": "It's one hand, one bounce, so watch the little ones."
+    },
+    {
+      "en": "tippity-run / tip and run",
+      "zh": "球碰到球拍就必须跑",
+      "ex": "It's tippity-run, so if you touch it, you go."
+    },
+    {
+      "en": "Howzat!",
+      "zh": "（喊裁判/大家）他出局了吧！",
+      "ex": "The kids all yelled \"Howzat!\""
+    },
+    {
+      "en": "go easy on someone",
+      "zh": "手下留情",
+      "ex": "Go easy on me, it's my first time."
+    },
+    {
+      "en": "a natural",
+      "zh": "天生的好手",
+      "ex": "Look at you, you're a natural!"
+    },
+    {
+      "en": "chuck another snag on",
+      "zh": "再扔一根香肠上烤架",
+      "ex": "I'll chuck another snag on for you."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Oi, you're not getting outta this one — grab the bat and have a hit!",
+      "sound": "“getting outta” 读成 “gedding-outta”，out of 缩成 outta；“have a hit” 连读成 “hava-hit”，意思是上去打几下。Oi 是随意的招呼，不是凶你。",
+      "zh": "喂，这次你可跑不掉——拿上球拍来打几下！",
+      "reply": "Oh no, I've never played cricket in my life! Go easy on me."
+    },
+    {
+      "en": "Bin's the stumps, fence on the full's six an' out, and it's one hand one bounce, alright?",
+      "sound": "一口气说了三条规则。“on the full” = 球没落地直接飞过去；“six an' out” 的 and 吞成 n；“one hand one bounce” = 单手接住弹一次的球也算出局。",
+      "zh": "垃圾桶是三柱门，球不落地飞出栅栏算出局，单手接住弹一次的球也算出局，懂了吧？",
+      "reply": "Sorry, could you say that again a bit slower? What does \"on the full\" mean?"
+    },
+    {
+      "en": "It's tippity-run, mate, so if ya nick it, ya gotta go.",
+      "sound": "“tippity-run” = 碰到球就得跑；“nick it” = 轻轻擦到球；“ya gotta go” = you've got to go（必须跑）。",
+      "zh": "是碰球必跑的规则，只要擦到球你就得跑。",
+      "reply": "Just to confirm — even if I only touch it, I have to run?"
+    },
+    {
+      "en": "Howzat! Ah, nah, she's not out — first ball, can't go out first ball.",
+      "sound": "Howzat = How's that，问“这算不算出局”；澳洲人常用 she 指代事物或局面；“can't go out first ball” = 第一球不算出局（照顾新手/小孩）。",
+      "zh": "出局了吧！啊，不不，她不算出局——第一个球，第一球不能出局。",
+      "reply": "That's a good rule. I think I need that rule too!"
+    },
+    {
+      "en": "Look at you, you're a natural! We'll have ya playin' for the Strikers next season.",
+      "sound": "“a natural” = 天生会玩的人；“have ya playin'” = 让你去打（玩笑话）；the Strikers 是阿德莱德的大板球联赛（BBL）球队。",
+      "zh": "看看你，天生就会！下个赛季让你去给 Strikers 打球。",
+      "reply": "Ha, I don't think so! Beginner's luck."
+    },
+    {
+      "en": "Righto, snags are about done — reckon we call it after this over?",
+      "sound": "“Righto” = 好了/行；“snags” = 香肠；“reckon” = 觉得；“call it” = 到此为止；“over” 是板球里一轮 6 个球。",
+      "zh": "好了，香肠快烤好了——打完这一轮就收工吧？",
+      "reply": "Sounds good. I'll go and give Mel a hand with the salads."
+    }
+  ],
+  "speech": {
+    "topic": "我第一次参加澳洲朋友家的后院聚会",
+    "paragraphs": [
+      "Today I want to talk about the first time I went to an Aussie backyard get-together. It was a Saturday afternoon just before Christmas, and my friend Mel invited my family over. She said, \"Nothing fancy, just bring a plate.\" I didn't know what that meant at first. I thought I needed to bring an empty plate! Later I learned it means you bring some food to share. So I made a big bowl of fried rice, and it was gone in twenty minutes.",
+      "Before the food was ready, Mel's husband Dave grabbed an old bat and said, \"Come on, have a hit.\" I had never played cricket before, so I was a bit nervous. The kids were already running around the yard. The green wheelie bin was the stumps, and Dave explained the house rules very quickly. I asked him to slow down, and he explained again with a big smile. Nobody cared that I was a beginner. When I hit the ball, everyone cheered, and when I got out, everyone cheered too.",
+      "What surprised me most was how relaxed everyone was. People sat on camping chairs, chatted about their Christmas plans, and nobody was in a hurry. I learned that small talk in Australia is not about saying something clever. It's about being friendly and having a laugh. Now, when I get invited to a barbie, I don't feel so worried. I bring a plate, I ask questions, and I say yes when someone hands me a bat. Next time, I might even ask to have a bowl."
+    ],
+    "zh": "我想讲讲第一次参加澳洲朋友家后院聚会的经历。圣诞前的一个周六下午，朋友 Mel 请我们全家去玩，说“没什么讲究，带个盘子来就行”。我一开始以为要带个空盘子，后来才知道是带一道菜大家分享。我做了一大盆炒饭，二十分钟就被吃光了。烤肉还没好，Mel 的老公 Dave 拿着旧球拍让我“上去打几下”。我从没玩过板球，有点紧张。绿色垃圾桶当三柱门，Dave 讲规则讲得很快，我请他慢一点，他笑着又讲了一遍。没人在意我是新手，我打中球大家欢呼，我出局大家也欢呼。最让我意外的是大家都很放松：坐在露营椅上聊圣诞计划，谁都不着急。我明白了在澳洲闲聊不需要说得多聪明，重要的是友好、一起笑。现在被邀请去 BBQ 我不那么紧张了：带道菜、多提问，有人递球拍就说好。下次我说不定还会主动要求投几个球。",
+    "patterns": [
+      {
+        "en": "I've never ___ in my life, so go easy on me.",
+        "zh": "说自己从没做过某事，请对方手下留情"
+      },
+      {
+        "en": "Sorry, what does \"___\" mean?",
+        "zh": "听到不懂的词直接问意思"
+      },
+      {
+        "en": "Just to confirm — if I ___, I have to ___?",
+        "zh": "复述规则确认自己理解对了"
+      },
+      {
+        "en": "I'll go and give ___ a hand with ___.",
+        "zh": "自然地结束聊天，去帮忙"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Dave",
+      "role": "朋友 Mel 的老公",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Oi, there you are! Come on, you're not getting outta this one. Grab the bat and have a hit!",
+        "zh": "喂，你在这儿呢！来吧，这次你跑不掉了。拿上球拍来打几下！"
+      },
+      {
+        "s": "y",
+        "en": "Oh no, Dave, I've never played cricket in my life! Go easy on me, okay?",
+        "zh": "哎呀 Dave，我这辈子都没玩过板球！你可要手下留情啊。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, you'll be right, it's only backyard cricket, mate. The kids've got no idea either. Right, so, bin's the stumps, fence on the full's six an' out, one hand one bounce, and it's tippity-run. Easy.",
+        "zh": "哎，没事的，就是后院板球嘛。孩子们也什么都不懂。好，听着：垃圾桶是三柱门，球不落地飞出栅栏就出局，单手接住弹一次的球算出局，碰球必跑。简单。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, that was a lot! Could you say that again a bit slower? What does \"on the full\" mean?",
+        "zh": "不好意思，一下子太多了！能再说慢一点吗？“on the full” 是什么意思？"
+      },
+      {
+        "s": "o",
+        "en": "Ha, yeah, sorry, I rattle it off. \"On the full\" means the ball goes over the fence without bouncing. If you whack it over Mrs Kowalski's fence like that, you're out, 'cause then someone's gotta go knock on her door and ask for the ball back.",
+        "zh": "哈，对不起，我一口气就说完了。“on the full” 就是球没落地直接飞过栅栏。要是你那样把球打进 Kowalski 太太家，你就出局，因为还得有人去敲她家门要球。"
+      },
+      {
+        "s": "y",
+        "en": "Okay, that makes sense. And \"tippity-run\" — just to confirm, you mean if I touch the ball at all, I have to run?",
+        "zh": "好，明白了。还有 “tippity-run”——我确认一下，意思是只要我碰到球，就必须跑？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. If ya nick it, ya gotta go. Run to the esky and back, that's one run. And if someone catches it one-handed after one bounce, you're gone too.",
+        "zh": "完全正确。擦到球就得跑。跑到冷藏箱再跑回来，算一分。要是有人在球弹一次后单手接住，你也出局。"
+      },
+      {
+        "s": "y",
+        "en": "Wow, there are a lot of ways to get out. Who's bowling?",
+        "zh": "哇，出局的方式还真多。谁来投球？"
+      },
+      {
+        "s": "o",
+        "en": "Me first, then the kids take turns. Don't stress, I'll bowl underarm to start with. Stand side-on, bat down near the bin, and just keep your eye on the ball.",
+        "zh": "先我来，然后孩子们轮流。别紧张，我先用下手投。侧身站，球拍放低靠近垃圾桶，眼睛盯着球就行。"
+      },
+      {
+        "s": "y",
+        "en": "Side-on, bat down, eye on the ball. Okay, I'm ready... I think.",
+        "zh": "侧身、球拍放低、盯着球。好，我准备好了……大概吧。"
+      },
+      {
+        "s": "o",
+        "en": "Here she comes... Oh, good shot! Run, run, run! Touch the esky! Yep, back you come — that's one!",
+        "zh": "来了……哦，打得好！跑，跑，跑！摸一下冷藏箱！对，跑回来——一分！"
+      },
+      {
+        "s": "y",
+        "en": "I did it! That was more running than I expected.",
+        "zh": "我打到了！跑得比我想的多。"
+      },
+      {
+        "s": "o",
+        "en": "Look at you, you're a natural! We'll have ya playin' for the Strikers next season. Right, little one's turn to bowl. Watch out, she's got a mean arm on her.",
+        "zh": "看看你，天生会打！下赛季让你去给 Strikers 打球。好，轮到小家伙投了。小心，她手劲可大了。"
+      },
+      {
+        "s": "y",
+        "en": "Ha, beginner's luck. Oh — she hit the bin! Am I out?",
+        "zh": "哈，新手运气。哦——她打中垃圾桶了！我出局了吗？"
+      },
+      {
+        "s": "o",
+        "en": "Howzat! Yep, you're bowled, mate. Bad luck. Your bowl now — pass the ball to Jack and he'll have a hit.",
+        "zh": "出局了吧！对，你被投杀了。运气不好。现在轮到你投——把球给 Jack，他来打。"
+      },
+      {
+        "s": "y",
+        "en": "Should I bowl underarm too, like you did?",
+        "zh": "我也像你那样用下手投吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, underarm's fine for the littlies. Nice and gentle, aim for the bat. Can't go out first ball either, so don't worry if you get him.",
+        "zh": "对，给小家伙投用下手就行。轻一点，瞄着球拍投。第一球也不能出局，所以打中他也别担心。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, \"can't go out first ball\" — so the first ball is always a practice one?",
+        "zh": "不好意思，“第一球不能出局”——就是说第一个球总是练习球？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, pretty much. Stops the tears. Anyway, what are you lot up to for Chrissy? Staying in Adelaide?",
+        "zh": "对，差不多。免得有人哭鼻子。对了，你们圣诞打算干嘛？待在阿德莱德吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, we're staying here. We'll have lunch at home on Christmas Day, and then maybe go to the beach on Boxing Day if it's not too hot.",
+        "zh": "对，我们待在这儿。圣诞节在家吃午饭，节礼日如果不太热，可能去海边。"
+      },
+      {
+        "s": "o",
+        "en": "Good on ya. Avoid Glenelg on Boxing Day though, it'll be chockers. Head down to Seacliff or Brighton, bit quieter. We're off to the in-laws in Victor for a few days, which'll be... an experience.",
+        "zh": "不错嘛。不过节礼日别去 Glenelg，肯定人挤人。去 Seacliff 或者 Brighton，人少点。我们要去 Victor Harbor 岳父母家住几天，那会是……一段经历。"
+      },
+      {
+        "s": "y",
+        "en": "Ha, sounds like an adventure. Thanks for the tip about the beach.",
+        "zh": "哈，听起来挺刺激的。谢谢你告诉我去哪个海滩。"
+      },
+      {
+        "s": "o",
+        "en": "No worries. Righto, snags are about done — reckon we call it after this over? I'll chuck another one on for ya, you've earned it.",
+        "zh": "不客气。好了，香肠快烤好了——打完这一轮就收工吧？我给你再烤一根，你应得的。"
+      },
+      {
+        "s": "y",
+        "en": "Sounds good, thanks Dave. I'll go and give Mel a hand with the salads. That was really fun!",
+        "zh": "好啊，谢谢 Dave。我去帮 Mel 弄沙拉。刚才真好玩！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, that was a lot. Could you go through the rules one more time?",
+      "zh": "不好意思，信息有点多，能再讲一遍规则吗？"
+    },
+    {
+      "en": "Sorry, what does \"___\" mean? I haven't heard that before.",
+      "zh": "不好意思，“___”是什么意思？我没听过。"
+    },
+    {
+      "en": "Could you say that a bit slower? I'm still learning.",
+      "zh": "能说慢一点吗？我还在学。"
+    },
+    {
+      "en": "Just to check — am I out, or is that okay?",
+      "zh": "确认一下——我是出局了还是没事？"
+    },
+    {
+      "en": "Could you show me what you mean?",
+      "zh": "你能示范一下吗？"
+    }
+  ],
+  "checklist": [
+    "能听懂 have a hit / have a bowl / Howzat 并作出反应",
+    "听到一串规则时，敢于请对方放慢并逐条确认（on the full、tippity-run）",
+    "能用 Just to confirm… 复述一条规则",
+    "能用 go easy on me、beginner's luck 自然地开玩笑",
+    "能简单说出自己的圣诞假期安排（Christmas Day / Boxing Day）",
+    "能用 I'll go and give ___ a hand 礼貌结束聊天"
+  ]
+}
