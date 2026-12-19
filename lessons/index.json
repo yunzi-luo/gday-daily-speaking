@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "lessons": [
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "category": "求职",
+      "title": "周日打给前任经理请他当推荐人",
+      "titleEn": "Asking your old boss to be a referee"
+    },
     {
       "id": "2026-12-19",
       "date": "2026-12-19",

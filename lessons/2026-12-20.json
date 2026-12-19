@@ -1,0 +1,317 @@
+{
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "category": "求职",
+  "title": "周日打给前任经理请他当推荐人",
+  "titleEn": "Asking your old boss to be a referee",
+  "scene": [
+    "12 月 20 日周日上午。你申请的大学 BA 合同岗已经进到最后一步，招聘顾问 Natalie 周五发邮件说：需要两位 referee（推荐人），最好其中一位是你以前的直属经理，她打算圣诞停工前（周二、周三）打电话做 reference check（背景调查）。你想请前一份工作的经理 Steve 帮忙。你们关系不错，但已经快一年没联系了。周日打电话有点冒昧，你先发了短信，他回：\"Ring me now if you like, I'm just at the beach.\" 电话那头有海风和孩子的声音，Steve 说话又快又随意。",
+    "你的目标：① 寒暄后说明来意，礼貌地问他愿不愿意当你的推荐人；② 讲清楚是什么岗位、谁会打给他、大概什么时候、要多长时间，并确认他的电话和邮箱可以给对方；③ 提醒他可以重点讲的一两个项目，听懂他的建议，最后道谢、约好把岗位描述发给他。"
+  ],
+  "facts": [
+    {
+      "k": "Role",
+      "v": "大学 BA 岗，12 个月合同（可能续约），已到最后一步"
+    },
+    {
+      "k": "Who calls",
+      "v": "大学招聘顾问 Natalie，电话号码可能显示为未知号码"
+    },
+    {
+      "k": "When",
+      "v": "本周二或周三（停工前），约 15–20 分钟；也可能拖到一月"
+    },
+    {
+      "k": "Steve's number",
+      "v": "0491 570 286（虚构号码）"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "referee",
+      "zh": "推荐人（澳洲求职常用，不是“裁判”）",
+      "ex": "Would you be happy to be one of my referees?"
+    },
+    {
+      "en": "reference check",
+      "zh": "背景调查（招聘方给推荐人打电话）",
+      "ex": "They'll do the reference checks before Christmas."
+    },
+    {
+      "en": "put someone down as …",
+      "zh": "把某人写成/列为……",
+      "ex": "Is it okay if I put you down as a referee?"
+    },
+    {
+      "en": "vouch for someone",
+      "zh": "为某人担保、说好话",
+      "ex": "I'm happy to vouch for you, no worries."
+    },
+    {
+      "en": "the final hurdle",
+      "zh": "最后一关",
+      "ex": "The reference check is the final hurdle."
+    },
+    {
+      "en": "be in the running",
+      "zh": "有机会入选、还在候选名单里",
+      "ex": "So you're still in the running for that uni job?"
+    },
+    {
+      "en": "put in a good word",
+      "zh": "帮忙说好话",
+      "ex": "I'll put in a good word for you."
+    },
+    {
+      "en": "jog someone's memory",
+      "zh": "帮某人回忆起来",
+      "ex": "I'll send a few dot points to jog your memory."
+    },
+    {
+      "en": "off the top of my head",
+      "zh": "不假思索地、凭印象",
+      "ex": "Off the top of my head, I'd say the claims project."
+    },
+    {
+      "en": "strengths and areas for development",
+      "zh": "优点和需要提升的地方（推荐人常被问）",
+      "ex": "They usually ask about your strengths and areas for development."
+    },
+    {
+      "en": "a heads-up",
+      "zh": "提前打个招呼",
+      "ex": "Thanks for the heads-up, I'll keep my phone on."
+    },
+    {
+      "en": "out of the blue",
+      "zh": "突然、毫无预兆",
+      "ex": "Sorry to call you out of the blue on a Sunday."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Hey, long time no hear! How're ya goin'? Still keepin' outta trouble?",
+      "sound": "How're ya goin' 连成 \"how-ya-GO-in\"；outta = out of；keepin' 吞掉 g。只是寒暄，不用认真回答“有没有惹麻烦”。",
+      "zh": "嘿，好久没联系了！最近怎么样？还安分吧？",
+      "reply": "Ha, trying to! I'm good, thanks Steve. Sorry to ring you on a Sunday."
+    },
+    {
+      "en": "Course I will, mate, wouldn't even think twice. Just tell me who's ringin' and when.",
+      "sound": "Course = of course；wouldn't even 连读成 \"wouden-even\"；ringin' = ringing（打电话）。\"wouldn't think twice\" 表示毫不犹豫。",
+      "zh": "当然可以，毫不犹豫。告诉我谁会打来、什么时候打就行。",
+      "reply": "Thanks so much. It'll be Natalie from the uni's recruitment team, probably Tuesday or Wednesday."
+    },
+    {
+      "en": "I'm down the coast till the second, but reception's hit and miss, so chuck 'em my email as a backup.",
+      "sound": "down the coast = 去海边度假；reception 指手机信号；hit and miss = 时好时坏；chuck 'em = chuck them（给他们）。",
+      "zh": "我在海边待到 2 号，但信号时有时无，你把我邮箱也给他们当备用。",
+      "reply": "No worries. Is your Gmail still the best one to give them?"
+    },
+    {
+      "en": "They'll prob'ly ask what you're like under pressure, so remind me of that go-live that went pear-shaped.",
+      "sound": "prob'ly = probably；go-live 上线；went pear-shaped = 出岔子、搞砸了。他想让你帮他回忆一个具体例子。",
+      "zh": "他们大概会问你压力下表现如何，提醒我一下那次出岔子的上线。",
+      "reply": "Yes, the claims portal go-live. I'll put a few dot points in an email to jog your memory."
+    },
+    {
+      "en": "Don't stress, I'll talk you up. Just don't go poachin' any of my team, alright?",
+      "sound": "talk you up = 夸你、替你说好话；poachin' = poaching，挖角。最后一句是开玩笑。",
+      "zh": "别担心，我会好好夸你。只是别挖我团队的人啊。",
+      "reply": "Ha, I promise! I really appreciate it."
+    },
+    {
+      "en": "Righto, I'd better get back before the kids bury me in the sand. Good luck with it!",
+      "sound": "Righto = 好吧（准备结束对话）；I'd better 读成 \"I'd-BEDder\"；bury 读 /ˈberi/。说明他要挂电话了。",
+      "zh": "好啦，我得回去了，不然孩子们要把我埋进沙子里了。祝你好运！",
+      "reply": "Thanks Steve, enjoy the beach. Have a great Christmas!"
+    }
+  ],
+  "speech": {
+    "topic": "一位让我成长很多的前任经理",
+    "paragraphs": [
+      "I'd like to talk about a manager who really helped me grow. His name was Steve, and he was my manager in my last job as a business analyst. I worked in his team for nearly three years.",
+      "When I first joined, I was quite nervous. My English was okay, but I was worried about speaking up in meetings. Steve noticed this. After my first big workshop, he took me for a coffee and said, \"Your ideas are good. People need to hear them.\" Then he gave me small chances to lead. First, I ran a short stand-up. Later, I ran full workshops with the business.",
+      "He also taught me how to handle problems. Once, a system go-live went badly. Some claims were not processed, and customers were upset. I thought he would be angry, but he stayed calm. He said, \"Let's fix it first, then work out why.\" We wrote a simple plan, checked the data together, and fixed the problem in two days. Afterwards, we wrote down what we learned, without blaming anyone.",
+      "The most important thing I learned from Steve is that a good manager gives you room to try. He trusted me before I trusted myself. Now, when I help new people in my team, I try to do the same thing. I give them clear feedback, and I let them make small mistakes.",
+      "So that's why, when I needed a referee for a new job, Steve was the first person I thought of. I'm really grateful for his support."
+    ],
+    "zh": "我想讲一位让我成长很多的经理 Steve，他是我上一份 BA 工作的上司，我在他团队待了将近三年。刚入职时我很紧张，不太敢在会上发言。Steve 注意到了，第一次大型工作坊后请我喝咖啡，说我的想法很好，应该让大家听到，然后逐步给我机会：先主持站会，后来主持完整的业务工作坊。他还教我如何处理问题：有一次系统上线出了状况，部分理赔没处理、客户不满，他很冷静，说“先解决，再找原因”，我们一起做计划、查数据，两天内解决，之后不追究个人地总结经验。我从他身上学到最重要的一点是：好经理会给你尝试的空间，他在我相信自己之前就信任我。现在我带新人也这样做。所以需要推荐人时，我第一个想到的就是他。",
+    "patterns": [
+      {
+        "en": "He gave me small chances to ___. First, ___. Later, ___.",
+        "zh": "描述别人如何一步步培养你"
+      },
+      {
+        "en": "I thought he would ___, but he ___.",
+        "zh": "用预期和实际的反差讲故事，很自然"
+      },
+      {
+        "en": "The most important thing I learned from ___ is that ___.",
+        "zh": "总结收获的万能句"
+      },
+      {
+        "en": "Is it okay if I put you down as ___?",
+        "zh": "礼貌请求把某人列为推荐人/联系人"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Steve",
+      "role": "前任直属经理",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hello, Steve speaking. Hey! Long time no hear! How're ya goin'?",
+        "zh": "喂，我是 Steve。嘿！好久没联系了！最近怎么样？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Steve, I'm good, thanks. Sorry to ring you out of the blue on a Sunday. Is now an okay time?",
+        "zh": "嗨 Steve，我挺好，谢谢。不好意思周日突然打给你。现在方便吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, all good. I'm just down the coast with the family, so if you hear seagulls screamin', that's why. What's up?",
+        "zh": "没事，方便。我和家人在海边，你要是听到海鸥乱叫，就是这个原因。什么事？"
+      },
+      {
+        "s": "y",
+        "en": "Well, I've applied for a business analyst role at one of the universities, and I've got through to the final stage.",
+        "zh": "是这样，我申请了一所大学的 BA 岗位，已经进到最后一轮了。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, good on ya! So you're still in the running? That's ace.",
+        "zh": "哦，真棒！所以你还在候选里？太好了。"
+      },
+      {
+        "s": "y",
+        "en": "Yes, fingers crossed. They need two referees, and I was hoping you'd be one of them. Would you be happy to do that?",
+        "zh": "是的，祈祷顺利吧。他们需要两位推荐人，我希望你能当其中一位。你愿意吗？"
+      },
+      {
+        "s": "o",
+        "en": "Course I will, mate, wouldn't even think twice. Just tell me who's ringin' and when, 'cause I'm off the grid a fair bit till the second.",
+        "zh": "当然可以，毫不犹豫。告诉我谁会打、什么时候打就行，因为我到 2 号之前经常不在线。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? Off the grid till when?",
+        "zh": "不好意思，能说慢一点吗？你到什么时候之前不在线？"
+      },
+      {
+        "s": "o",
+        "en": "Sorry, sorry. I'm away till the second of January, and the phone reception down here is pretty hit and miss.",
+        "zh": "抱歉抱歉。我在外面待到 1 月 2 号，这边手机信号时好时坏。"
+      },
+      {
+        "s": "y",
+        "en": "Got it, thanks. The call will come from Natalie in the uni's recruitment team. She said Tuesday or Wednesday, before they close for Christmas. It should take about fifteen to twenty minutes.",
+        "zh": "明白了，谢谢。打给你的会是大学招聘团队的 Natalie。她说是周二或周三，在他们圣诞放假前。大概 15 到 20 分钟。"
+      },
+      {
+        "s": "o",
+        "en": "No dramas. If I miss her, she can leave a message and I'll call back when I'm somewhere with a bar or two. Or chuck her my email as a backup.",
+        "zh": "没问题。要是我错过了，她可以留言，等我有信号了再回电。或者把我的邮箱给她当备用。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, is your number still 0491 570 286, and is your Gmail still the best email?",
+        "zh": "确认一下，你的号码还是 0491 570 286 吗？Gmail 还是最好的联系邮箱吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, same number, same email. Haven't changed a thing. Oh, and heads-up, her number might come up as private, so I'll pick up anything this week.",
+        "zh": "对，号码和邮箱都没变。哦，提醒一下，她的号码可能显示为隐藏号码，所以这周我陌生来电也会接。"
+      },
+      {
+        "s": "y",
+        "en": "Thank you, that's really helpful. I'll tell her you're on holidays, so she knows the reception might drop out.",
+        "zh": "谢谢，这很有帮助。我会告诉她你在度假，让她知道信号可能会断。"
+      },
+      {
+        "s": "o",
+        "en": "Good idea. Now, they'll prob'ly ask the usual: strengths, areas for development, what you're like under pressure. Anything you want me to focus on?",
+        "zh": "好主意。他们大概会问常规问题：优点、需要提升的地方、压力下表现如何。有什么想让我重点讲的吗？"
+      },
+      {
+        "s": "y",
+        "en": "Maybe the claims portal go-live? When it went wrong, I worked through the data with the team and we fixed it in two days.",
+        "zh": "也许可以讲理赔门户上线那次？出问题时我和团队一起查数据，两天就解决了。"
+      },
+      {
+        "s": "o",
+        "en": "Oh yeah, that one went properly pear-shaped, didn't it? You were a rock, mate. I remember you basically lived in that meeting room for a week. And you ran those workshops with the claims mob, too.",
+        "zh": "哦对，那次真是搞砸了，是吧？你当时特别靠谱。我记得你差不多在那间会议室里住了一个星期。还有你给理赔部门主持的那些工作坊。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, the claims mob? You mean the claims team?",
+        "zh": "不好意思，the claims mob？你是说理赔团队吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, sorry, the claims team. Mob's just slang for a group. Look, send me a few dot points tonight to jog my memory, plus the job ad, and I'll match it up.",
+        "zh": "对，抱歉，就是理赔团队。mob 是俚语，就是一帮人。这样，你今晚发几个要点帮我回忆一下，再加上招聘广告，我对照着讲。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect. I'll email you the job description and three or four dot points tonight.",
+        "zh": "太好了。我今晚把岗位描述和三四个要点发邮件给你。"
+      },
+      {
+        "s": "o",
+        "en": "Too easy. And don't stress, I'll talk you up. Just don't go poachin' any of my team, alright?",
+        "zh": "没问题。别担心，我会好好夸你的。只是别挖我团队的人啊。"
+      },
+      {
+        "s": "y",
+        "en": "Ha, I promise! Thanks so much, Steve. I really appreciate you doing this, especially on your holidays.",
+        "zh": "哈哈，我保证！太谢谢你了 Steve。特别感谢你在假期还帮这个忙。"
+      },
+      {
+        "s": "o",
+        "en": "Happy to, you deserve it. Righto, I'd better get back before the kids bury me in the sand. Good luck, and let me know how you go!",
+        "zh": "乐意帮忙，你值得。好啦，我得回去了，不然孩子们要把我埋进沙子里了。祝你好运，结果告诉我一声！"
+      },
+      {
+        "s": "y",
+        "en": "Will do. Enjoy the beach, and have a great Christmas!",
+        "zh": "一定。好好享受海边，圣诞快乐！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, the line's a bit patchy. Could you say that again?",
+      "zh": "不好意思，信号有点断断续续，能再说一遍吗？"
+    },
+    {
+      "en": "Sorry, could you slow down a little? I want to make sure I get the dates right.",
+      "zh": "不好意思，能说慢一点吗？我想确认日期没听错。"
+    },
+    {
+      "en": "Just to confirm, you're away until the second of January?",
+      "zh": "确认一下，你是到 1 月 2 号才回来？"
+    },
+    {
+      "en": "Could you spell your email address for me, please?",
+      "zh": "能帮我拼一下你的邮箱地址吗？"
+    },
+    {
+      "en": "I'll send you an email tonight with all the details, so you've got it in writing.",
+      "zh": "我今晚把所有细节发邮件给你，这样你有书面记录。"
+    }
+  ],
+  "checklist": [
+    "我能礼貌地为周日来电道歉，并问对方现在是否方便",
+    "我能清楚地请求：Would you be happy to be one of my referees?",
+    "我说清了岗位、来电人、大概时间和通话时长",
+    "我听懂了 down the coast、hit and miss、went pear-shaped、talk you up",
+    "遇到听不懂的俚语（如 the claims mob），我礼貌追问并确认意思",
+    "结束前约好今晚发邮件（岗位描述 + 要点），并真诚道谢"
+  ]
+}
