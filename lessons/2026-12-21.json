@@ -1,0 +1,323 @@
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "category": "房屋",
+  "title": "水管工上门修水槽漏水并讲清原因",
+  "titleEn": "The plumber explains the leak under your sink",
+  "scene": [
+    "12 月 21 日周一上午。上周刚搬进的租房，周末你发现厨房水槽下面的柜子湿了一大片，底板都泡软了，你放了个盆接水，并在物业 app 上报修。中介今天派了水管工 Gaz 上门。他九点半到，趴在水槽下面看了十分钟，一边擦手一边跟你解释问题。他说话快、口音重，还爱用 tradie（技工）行话，比如 flexi hose、mains、the tap's stuffed。你下午要开线上会，后天家里还要来客人过圣诞。",
+    "你的目标：① 听懂漏水的原因和他打算怎么修（要换什么、要不要关总水阀、要多久）；② 问清楚费用由谁付、是否需要你签字，以及修完要注意什么；③ 顺便问热水器下面那根管子一直滴水是否正常，最后确认他是否会把发票和照片发给中介。"
+  ],
+  "facts": [
+    {
+      "k": "Where",
+      "v": "租房：14 Wattle Street, Prospect（虚构地址），厨房水槽下"
+    },
+    {
+      "k": "Who",
+      "v": "中介派来的水管工 Gaz（plumber，澳洲人也叫 plumbo）"
+    },
+    {
+      "k": "Problem",
+      "v": "冷水软管鼓包渗水；龙头阀芯老化；热水器泄压阀滴水"
+    },
+    {
+      "k": "Bill",
+      "v": "发票直接寄给中介，由房东付，你不用付钱"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "flexi hose",
+      "zh": "水槽下连接龙头的金属编织软管",
+      "ex": "Your flexi hose is bulging, so it could burst any day."
+    },
+    {
+      "en": "turn the water off at the mains",
+      "zh": "关掉整栋房子的总水阀",
+      "ex": "I'll need to turn the water off at the mains for about twenty minutes."
+    },
+    {
+      "en": "water meter",
+      "zh": "水表（总阀通常就在旁边，多在前院靠路边）",
+      "ex": "The water meter's out the front, near the letterbox."
+    },
+    {
+      "en": "cartridge",
+      "zh": "（龙头里的）阀芯",
+      "ex": "The cartridge in the mixer is worn, that's why it drips."
+    },
+    {
+      "en": "mixer tap",
+      "zh": "冷热混水龙头",
+      "ex": "It's an old mixer tap, but it's still worth fixing."
+    },
+    {
+      "en": "bulging",
+      "zh": "鼓起来、鼓包",
+      "ex": "See how the hose is bulging here? That's not good."
+    },
+    {
+      "en": "burst",
+      "zh": "（管子）爆裂",
+      "ex": "If that hose bursts while you're at work, you'll have a flood."
+    },
+    {
+      "en": "stuffed",
+      "zh": "（口语）坏掉了、不行了",
+      "ex": "The old hose is stuffed. I'll chuck a new one on."
+    },
+    {
+      "en": "tempering valve / relief valve",
+      "zh": "热水器上的调温阀 / 泄压阀",
+      "ex": "A bit of a drip from the relief valve is normal when it's heating."
+    },
+    {
+      "en": "invoice the agent",
+      "zh": "把账单开给中介（由房东付）",
+      "ex": "Don't worry about paying, I'll invoice the agent."
+    },
+    {
+      "en": "water damage",
+      "zh": "水损（被水泡坏的地方）",
+      "ex": "I'll take a few photos of the water damage for the agent."
+    },
+    {
+      "en": "keep an eye on it",
+      "zh": "留意观察",
+      "ex": "Just keep an eye on it over the next couple of days."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Righto, found your culprit. It's the flexi hose on the cold side — she's bulgin' like nobody's business.",
+      "sound": "Righto 读 \"RYE-toe\"＝好了/行；culprit＝罪魁祸首（这里指漏水原因）；she's 指那根管子（澳洲人常用 she 指东西）；like nobody's business＝特别厉害。",
+      "zh": "好了，找到原因了。是冷水那边的软管，鼓得非常厉害。",
+      "reply": "Oh, okay. So the water's coming from that hose, not the pipe under the sink?"
+    },
+    {
+      "en": "I'll 'ave to knock the water off at the mains for twenty-odd minutes, that alright?",
+      "sound": "I'll 'ave 吞掉 h，听起来像 \"I'll-av\"；knock the water off＝关水；twenty-odd＝二十来分钟。",
+      "zh": "我得把总水阀关二十来分钟，可以吗？",
+      "reply": "Yep, that's fine. I just need to fill the kettle first, if that's okay."
+    },
+    {
+      "en": "Whilst I'm at it, the cartridge in that mixer's pretty stuffed too. Reckon I'll just swap it out.",
+      "sound": "Whilst I'm at it＝顺便；stuffed＝坏了；Reckon＝我觉得；swap it out 连读 \"swa-pi-tout\"。",
+      "zh": "顺便说一句，那个龙头里的阀芯也差不多坏了，我看就一起换了吧。",
+      "reply": "Sure. Just to check, does the agent need to approve that first?"
+    },
+    {
+      "en": "Nah, you're right, it's all under the one job. I'll invoice the agent, you won't see a bill.",
+      "sound": "Nah, you're right 是澳洲常用的\"不用担心\"，不是\"你说得对\"；under the one job＝算在同一个工单里；you won't see a bill＝你不会收到账单。",
+      "zh": "不用，没事，都算在同一单里。我开票给中介，你不会收到账单。",
+      "reply": "Great, thanks. That makes it easy."
+    },
+    {
+      "en": "That drip off the HWS? Nah, that's normal-ish. If it's pourin' out all day, sing out.",
+      "sound": "HWS 读成三个字母 \"aitch-double-you-ess\"＝hot water system 热水器；normal-ish＝基本正常；pourin' out 是粗口，意思是大量往外流；sing out＝说一声、叫我。",
+      "zh": "热水器那个滴水？嗯，基本算正常。要是一整天哗哗往外流，就跟我们说。",
+      "reply": "Okay. So a few drips when it's heating is fine, but a steady flow isn't?"
+    },
+    {
+      "en": "I'll flick the agent a couple of pics and a report this arvo, so it's all on record.",
+      "sound": "flick＝发送；pics＝照片；this arvo＝今天下午；on record＝有记录。",
+      "zh": "我今天下午会把几张照片和报告发给中介，这样都有记录。",
+      "reply": "Perfect. Could you please mention the water damage to the cabinet as well?"
+    }
+  ],
+  "speech": {
+    "topic": "我在澳洲租房时处理过的一次维修",
+    "paragraphs": [
+      "I'd like to talk about a small repair problem I had in my rental home. It wasn't a big disaster, but it taught me a lot about how things work in Australia.",
+      "Last week, we moved into a new rental. On the weekend, I opened the cupboard under the kitchen sink and found that everything was wet. The bottom of the cupboard was soft, and there was water dripping from a hose. I put a bowl under it and took some photos.",
+      "Then I reported it to the property manager on the app. I wrote down what I saw, when I found it, and I added the photos. On Monday morning, the agent sent a plumber. He found that one of the hoses was bulging and could burst. He replaced it and also fixed the old tap.",
+      "At first, I found him hard to understand. He spoke very fast and used words like \"flexi hose\" and \"the mains\". So I asked him to slow down, and I repeated the main points back to him. That really helped. I also asked who would pay. He said he would send the bill to the agent, because the owner pays for repairs like this.",
+      "From this experience, I learned three things. First, report problems early and in writing. Second, always take photos, because they protect you. And third, it's okay to ask questions. Most tradies are happy to explain if you ask politely.",
+      "Now, I know where the water meter is, and I feel much more confident when something goes wrong at home."
+    ],
+    "zh": "我想讲一次租房维修的经历。上周刚搬进新租房，周末发现厨房水槽下的柜子全湿了，底板泡软，一根软管在滴水。我先放盆接水、拍照，然后在物业 app 上报修，写清看到了什么、什么时候发现的并附上照片。周一中介派来水管工，他发现软管鼓包可能爆裂，就换掉了，顺便修了旧龙头。一开始我很难听懂他，他语速快，还用 flexi hose、the mains 这类词，于是我请他放慢，并把要点复述给他听，这很有用。我还问了谁付钱，他说把账单寄给中介，这类维修由房东付。我学到三点：尽早书面报修；一定拍照，照片能保护自己；可以大胆提问，礼貌地问大多数技工都愿意解释。现在我知道水表在哪了，家里出问题时也更有信心。",
+    "patterns": [
+      {
+        "en": "I found that ___ was ___, so I ___.",
+        "zh": "描述发现的问题和你采取的行动：I found that the cupboard was wet, so I put a bowl under it."
+      },
+      {
+        "en": "Just to check, does ___ need to ___ first?",
+        "zh": "确认流程/是否需要批准：Just to check, does the agent need to approve it first?"
+      },
+      {
+        "en": "So you mean ___, but not ___?",
+        "zh": "复述确认，区分两种情况：So you mean a few drips are fine, but not a steady flow?"
+      },
+      {
+        "en": "Could you please mention ___ in the report as well?",
+        "zh": "请对方在报告中写上某事：Could you please mention the water damage as well?"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Gaz",
+      "role": "中介派来的水管工",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "G'day, Gaz from Prospect Plumbing. The agent sent me round about a leak under the sink?",
+        "zh": "你好，我是 Prospect 水管公司的 Gaz。中介让我过来看水槽下漏水的事？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Gaz, thanks for coming. Yes, it's in the kitchen. Come on through.",
+        "zh": "你好 Gaz，谢谢你过来。对，在厨房。请进。"
+      },
+      {
+        "s": "o",
+        "en": "Cheers. Oh yeah, you've got a bowl under there. Give us a sec to have a squiz.",
+        "zh": "谢了。哦，你在下面放了个盆。给我一会儿看看。"
+      },
+      {
+        "s": "o",
+        "en": "Righto, found your culprit. It's the flexi hose on the cold side. She's bulgin' like nobody's business, and the water's weepin' out the crimp. Honestly, you're lucky it hasn't let go.",
+        "zh": "好了，找到原因了。是冷水那边的软管，鼓得特别厉害，水从接头压扣那里渗出来。说实话，还没爆算你运气好。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? Which part is leaking?",
+        "zh": "不好意思，你能说慢一点再讲一遍吗？是哪个部分在漏？"
+      },
+      {
+        "s": "o",
+        "en": "No worries. See this silver hose here, goes from the pipe up to the tap? That's the flexi hose. It's swollen, see? That means it could burst any day.",
+        "zh": "没问题。看到这根银色的管子了吗，从水管连到龙头的？那就是软管。它肿起来了，看到吗？说明随时可能爆。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, I see it now. So if it bursts while we're out, the whole kitchen could flood?",
+        "zh": "哦，我看到了。所以要是我们不在家时它爆了，整个厨房都可能被淹？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, that's the worst case. So I'll chuck new ones on, both hot and cold. I'll 'ave to knock the water off at the mains for twenty-odd minutes, that alright?",
+        "zh": "对，最坏的情况就是那样。所以我会换新的，冷热两根都换。我得把总水阀关二十来分钟，可以吗？"
+      },
+      {
+        "s": "y",
+        "en": "That's fine. Can I just fill the kettle first? And where is the mains, actually? I've only been here a week.",
+        "zh": "可以。我能先装一壶水吗？还有，总阀到底在哪？我才搬来一个星期。"
+      },
+      {
+        "s": "o",
+        "en": "Go for it. The meter's out the front, near the letterbox, under that little green lid. Tap's right next to it. Worth knowin' for next time.",
+        "zh": "去吧。水表在前院信箱旁边，那个绿色小盖子下面。阀门就在旁边。值得记住，以后用得上。"
+      },
+      {
+        "s": "y",
+        "en": "Great, thanks. That's really useful to know.",
+        "zh": "太好了，谢谢。知道这个很有用。"
+      },
+      {
+        "s": "o",
+        "en": "Now, whilst I'm at it, the cartridge in that mixer's pretty stuffed too. That's why it drips when you turn it off. Reckon I'll just swap it out.",
+        "zh": "还有，顺便说一下，那个混水龙头里的阀芯也差不多坏了，所以你关了它还在滴。我看就一起换了吧。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean the part inside the tap, not the whole tap?",
+        "zh": "确认一下，你是说龙头里面的零件，不是整个龙头？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. Just the guts of it. Tap itself's fine.",
+        "zh": "没错，就换里面的芯，龙头本身没问题。"
+      },
+      {
+        "s": "y",
+        "en": "Okay. Does the agent need to approve that first? And will I need to pay anything?",
+        "zh": "好的。这个需要中介先批准吗？我需要付钱吗？"
+      },
+      {
+        "s": "o",
+        "en": "Nah, you're right. It's all under the one job, and they gave me approval up to a few hundred. I'll invoice the agent, you won't see a bill.",
+        "zh": "不用，没事。都算在同一单里，他们给我批了几百块以内的额度。我开票给中介，你不会收到账单。"
+      },
+      {
+        "s": "y",
+        "en": "That's great. Oh, while you're here, there's a pipe on the hot water system outside that keeps dripping. Is that normal?",
+        "zh": "太好了。对了，你既然在，外面热水器上有根管子一直在滴水，这正常吗？"
+      },
+      {
+        "s": "o",
+        "en": "That drip off the HWS? Yeah, that's the relief valve. Normal-ish when it's heatin' up. If it's pourin' out all day, though, sing out.",
+        "zh": "热水器那个滴水？嗯，那是泄压阀。加热的时候滴一点基本正常。不过要是一整天哗哗往外流，就说一声。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, what's HWS? And just to check, so a few drips are fine, but a steady flow isn't?",
+        "zh": "不好意思，HWS 是什么？还有确认一下，就是说滴几滴没关系，但一直流就不行？"
+      },
+      {
+        "s": "o",
+        "en": "Ha, sorry, hot water system. And yep, you've got it. Steady stream, ring the agent and they'll get us back out.",
+        "zh": "哈，抱歉，就是热水器。对，你理解得没错。如果一直流，就打给中介，他们会再派我们来。"
+      },
+      {
+        "s": "y",
+        "en": "Got it. And what about the cupboard? The bottom is all soft from the water.",
+        "zh": "明白了。那柜子呢？底板都被水泡软了。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, that board's had it, mate. That's a carpenter job, not mine. I'll flick the agent a couple of pics and a report this arvo, so it's all on record.",
+        "zh": "嗯，那块板已经不行了。那是木工的活儿，不归我管。我今天下午会把几张照片和报告发给中介，这样都有记录。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect. Could you please mention the water damage in the report as well? We only moved in last week, so I don't want it to come off our bond.",
+        "zh": "太好了。能麻烦你在报告里也写上水损的情况吗？我们上周才搬进来，我不想到时候从押金里扣。"
+      },
+      {
+        "s": "o",
+        "en": "Good thinkin'. I'll put it in, no dramas. Keep the doors open for a day or two so it dries out. Right, I'll knock the water off now.",
+        "zh": "想得周到。我会写上，没问题。柜门开一两天让它晾干。好了，我现在去关水了。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks so much, Gaz. I'll be in the study if you need me. Just sing out.",
+        "zh": "太谢谢你了，Gaz。我在书房，需要我就叫一声。"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再讲一遍吗？"
+    },
+    {
+      "en": "Sorry, what does ___ mean? I haven't heard that word before.",
+      "zh": "不好意思，___ 是什么意思？我没听过这个词。"
+    },
+    {
+      "en": "Could you show me which part you mean?",
+      "zh": "你能指给我看是哪个部分吗？"
+    },
+    {
+      "en": "Just to confirm, you mean ___, right?",
+      "zh": "确认一下，你是说 ___ 对吧？"
+    },
+    {
+      "en": "Could you please send the report to the agent and cc me by email?",
+      "zh": "能把报告发给中介，并抄送一份到我的邮箱吗？"
+    }
+  ],
+  "checklist": [
+    "我能听懂 flexi hose、mains、cartridge、stuffed 这些水管工常用词",
+    "我能请对方放慢、并让他指给我看是哪个零件坏了",
+    "我能用 \"Just to confirm, you mean…?\" 复述维修方案",
+    "我问清楚了费用由谁付、要不要中介批准",
+    "我知道总水阀在哪里，以及热水器滴水什么情况下要报修",
+    "我请他在报告里写上柜子的水损，避免以后从押金里扣"
+  ]
+}

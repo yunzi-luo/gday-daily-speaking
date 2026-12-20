@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "lessons": [
+    {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "category": "房屋",
+      "title": "水管工上门修水槽漏水并讲清原因",
+      "titleEn": "The plumber explains the leak under your sink"
+    },
     {
       "id": "2026-12-20",
       "date": "2026-12-20",
