@@ -1,0 +1,327 @@
+{
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "category": "孩子学校/幼儿园",
+  "title": "打电话给游泳中心报名一月假期速成班",
+  "titleEn": "Booking a holiday swim intensive for January",
+  "scene": [
+    "学校放暑假了。你想给 7 岁的女儿报一个一月份的假期游泳速成班（holiday intensive：连续五天、每天半小时），在附近的 Prospect 游泳中心。你打电话过去，接电话的是游泳课协调员 Jo——她说话很快，会用到很多游泳课的行话，比如级别名称、\"wet weather\"、\"make-up lesson\"。",
+    "你的目标：①说清孩子现在的水平，让 Jo 帮你判断报哪个级别；②问清日期、时间、费用，以及能不能用南澳的 Sports Voucher 抵扣；③问清要带什么、天气太热或打雷时怎么办、缺课能不能补，最后确认报名信息并请她发邮件/短信确认。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "2027 年 1 月 11–15 日（周一到周五），每天 9:30–10:00"
+    },
+    {
+      "k": "Where",
+      "v": "Prospect 游泳中心（虚构），室外 25 米池旁边的学习池"
+    },
+    {
+      "k": "Who",
+      "v": "游泳课协调员 Jo（swim school coordinator）"
+    },
+    {
+      "k": "Cost",
+      "v": "五节课 $95，可用 $100 Sports Voucher 抵扣；你的电话 0491 570 268（虚构）"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "holiday intensive",
+      "zh": "假期速成班（连续几天每天上课）",
+      "ex": "We run a holiday intensive in the second week of January."
+    },
+    {
+      "en": "put her down for",
+      "zh": "给她报名/登记（某个班）",
+      "ex": "Shall I put her down for the nine-thirty class?"
+    },
+    {
+      "en": "assess / an assessment",
+      "zh": "（给孩子）测水平",
+      "ex": "The instructor will assess her on the first day."
+    },
+    {
+      "en": "bump her up / move her down",
+      "zh": "把她调到高一级 / 低一级",
+      "ex": "If she's too good for that group, we'll bump her up."
+    },
+    {
+      "en": "bathers",
+      "zh": "泳衣（澳洲说法）",
+      "ex": "Don't forget her bathers and a towel."
+    },
+    {
+      "en": "rashie",
+      "zh": "防晒泳衣（rash vest）",
+      "ex": "A long-sleeve rashie is a good idea in the sun."
+    },
+    {
+      "en": "a make-up lesson",
+      "zh": "补课",
+      "ex": "We can't offer a make-up lesson for intensives, sorry."
+    },
+    {
+      "en": "called off",
+      "zh": "（活动）取消",
+      "ex": "If there's lightning, the lesson gets called off."
+    },
+    {
+      "en": "credit",
+      "zh": "（不退钱但）记在账上的额度",
+      "ex": "You'll get a credit for any lesson we cancel."
+    },
+    {
+      "en": "redeem a voucher",
+      "zh": "使用/兑换代金券",
+      "ex": "You can redeem the Sports Voucher when you pay."
+    },
+    {
+      "en": "the shallow end",
+      "zh": "浅水区",
+      "ex": "The little ones stay in the shallow end."
+    },
+    {
+      "en": "booked solid / filling up fast",
+      "zh": "订满了 / 名额很快被订完",
+      "ex": "The ten o'clock is booked solid, but nine-thirty has spots."
+    }
+  ],
+  "listening": [
+    {
+      "en": "G'day, Prospect Aquatic, Jo speakin'. How can I help?",
+      "sound": "Prospect Aquatic 连读成 \"Prospec-tuh-QUAT-ic\"；speakin' 吞掉 g。这是接电话的标准开场：机构名 + 名字 + speaking。",
+      "zh": "你好，这里是 Prospect 游泳中心，我是 Jo。有什么可以帮你？",
+      "reply": "Hi Jo, I'm calling about the holiday swim intensive in January."
+    },
+    {
+      "en": "Righto, so how's she goin' in the water? Can she put her face in, do a bit of freestyle, that sort of thing?",
+      "sound": "how's she goin' 这里是问\"她游得怎么样\"；that sort of thing＝之类的。Jo 一口气问三件事，要抓住 face in（脸能不能入水）和 freestyle（自由泳）。",
+      "zh": "好的，那她在水里怎么样？脸能放进水里吗，能游一点自由泳吗，之类的？",
+      "reply": "She can put her face in and float on her back, and she can do about five metres of freestyle."
+    },
+    {
+      "en": "Sounds like she'd be a Stingray, Level Three — but the instructor'll assess her on day one and bump her up if she's too good for it.",
+      "sound": "instructor'll 读成 \"in-STRUC-tuh-rul\"；bump her up 连读 \"bum-per-up\"＝调到更高级别。Stingray（黄貂鱼）是很多游泳学校的级别名。",
+      "zh": "听起来她应该在 Stingray 三级。不过教练第一天会测一下，如果她游得比这个级别好，会把她往上调。",
+      "reply": "Great, that sounds right. So she'll be assessed on the first day?"
+    },
+    {
+      "en": "Nine-thirty's got a couple of spots left, but they're goin' quick, so I'd lock it in today if I were you.",
+      "sound": "Nine-thirty's 是 has got 的缩写；goin' quick＝很快没了；lock it in＝定下来。这句是在提醒你快报名。",
+      "zh": "九点半的班还剩几个名额，但很快就会没，要是我的话今天就定下来。",
+      "reply": "Okay, let's lock it in today then."
+    },
+    {
+      "en": "If it's over thirty-eight or there's lightning about, it gets called off and you'll get a credit — but no make-ups for intensives, I'm afraid.",
+      "sound": "thirty-eight 指 38 度；lightning about＝附近有闪电；called off＝取消；make-ups＝补课。注意 \"but\" 后面是坏消息：速成班不能补课。",
+      "zh": "如果超过 38 度或者附近有闪电，课会取消，你会拿到一个额度——不过速成班不能补课，抱歉。",
+      "reply": "Just to confirm, if a lesson is cancelled we get a credit, but if she's sick we don't get a make-up?"
+    },
+    {
+      "en": "No dramas. I'll flick you a confirmation email this arvo with the voucher bit in it.",
+      "sound": "No dramas＝没问题；flick you＝发给你；this arvo＝今天下午；the voucher bit＝关于代金券的那部分说明。",
+      "zh": "没问题。我今天下午给你发确认邮件，里面有代金券的说明。",
+      "reply": "Perfect, thanks Jo. You've been really helpful."
+    }
+  ],
+  "speech": {
+    "topic": "我想让孩子在澳洲学会游泳的原因",
+    "paragraphs": [
+      "Today I want to talk about why I think swimming lessons are so important for my kids here in Australia. Before we moved here, I didn't really think about swimming very much. I learned a little bit when I was young, but I was never a strong swimmer.",
+      "In Australia, water is everywhere. In summer, families go to the beach, the river or the local pool almost every weekend. Lots of houses have a pool in the backyard, and school camps often include water activities. I quickly realised that being able to swim is not just a sport here. It's a life skill, and it can keep my kids safe.",
+      "That's why I booked a holiday swim intensive for my daughter this January. It's five lessons in five days, so she can practise every morning and improve quickly. The swim school will check her level on the first day and move her up if she's ready. I like that, because I don't always know how to judge her skills myself.",
+      "I also want my kids to feel confident in the water. When I watch other children jump into the pool and laugh, I want my daughter to feel the same way. Confidence makes everything easier, from school swimming carnivals to beach days with friends.",
+      "Of course, lessons cost money, but in South Australia we can use a Sports Voucher, which helps a lot. And honestly, I think it's one of the best things I can spend money on. My goal is simple: by the end of summer, I want my kids to enjoy the water safely, and maybe I'll even take some adult lessons myself."
+    ],
+    "zh": "今天我想谈谈为什么我觉得在澳洲让孩子上游泳课很重要。来澳洲之前我没怎么想过游泳，我小时候学过一点，但游得不好。在澳洲到处都是水，夏天家家户户几乎每个周末都去海边、河边或游泳池，很多房子后院有泳池，学校营地也常有水上活动。我很快意识到，在这里会游泳不只是运动，而是生活技能，能保护孩子安全。所以我给女儿报了一月份的假期速成班，五天五节课，每天早上练习，进步快。游泳学校第一天会测她的水平，准备好了就往上调，我喜欢这样，因为我自己不太会判断她的水平。我也希望孩子在水里有自信。看到别的孩子跳进泳池哈哈大笑，我希望女儿也一样。自信让一切更容易，从学校游泳比赛到和朋友去海边。当然上课要花钱，但在南澳可以用 Sports Voucher，帮助很大。说实话，我觉得这是最值得花的钱之一。我的目标很简单：到夏天结束时，孩子们能安全地享受玩水，说不定我自己也去上个成人班。",
+    "patterns": [
+      {
+        "en": "Before we moved here, I didn't really think about ___.",
+        "zh": "讲来澳洲前后的变化：Before we moved here, I didn't really think about sunscreen."
+      },
+      {
+        "en": "I quickly realised that ___ is not just ___. It's ___.",
+        "zh": "表达新的认识：I quickly realised that small talk is not just politeness. It's how people build trust."
+      },
+      {
+        "en": "That's why I ___ for ___.",
+        "zh": "说明你因此做了什么：That's why I booked a holiday program for my son."
+      },
+      {
+        "en": "My goal is simple: by the end of ___, I want ___.",
+        "zh": "总结目标：My goal is simple: by the end of the year, I want to feel confident on the phone."
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Jo",
+      "role": "游泳中心的游泳课协调员",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "G'day, Prospect Aquatic, Jo speakin'. How can I help?",
+        "zh": "你好，这里是 Prospect 游泳中心，我是 Jo。有什么可以帮你？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Jo. I'm calling about the holiday swim intensive in January. I'd like to book my daughter in.",
+        "zh": "你好 Jo。我打电话是想问一月份的假期游泳速成班，想给我女儿报名。"
+      },
+      {
+        "s": "o",
+        "en": "Lovely, yeah, we've still got a few spots. How old is she?",
+        "zh": "好的，我们还有几个名额。她多大了？"
+      },
+      {
+        "s": "y",
+        "en": "She's seven. She's had a few lessons at school, but nothing regular.",
+        "zh": "她七岁。她在学校上过几节课，但没有定期学。"
+      },
+      {
+        "s": "o",
+        "en": "Righto, so how's she goin' in the water? Can she put her face in, do a bit of freestyle, that sort of thing?",
+        "zh": "好的，那她在水里怎么样？脸能放进水里吗，能游一点自由泳吗，之类的？"
+      },
+      {
+        "s": "y",
+        "en": "She can put her face in and float on her back. She can do maybe five metres of freestyle, but she gets a bit tired.",
+        "zh": "她能把脸放进水里，也能仰面漂浮。自由泳大概能游五米，但会有点累。"
+      },
+      {
+        "s": "o",
+        "en": "Yep, sounds like she'd be a Stingray, Level Three — but the instructor'll assess her on day one and bump her up if she's too good for it.",
+        "zh": "嗯，听起来她应该是 Stingray 三级——不过教练第一天会测一下，如果她游得比这个级别好，会往上调。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? What level did you say?",
+        "zh": "不好意思，能说慢一点再讲一遍吗？你说是什么级别？"
+      },
+      {
+        "s": "o",
+        "en": "No worries. Stingray. S-T-I-N-G-R-A-Y. It's Level Three. And on the first day the teacher checks her skills. If she's better than we think, she moves up a group.",
+        "zh": "没问题。Stingray，S-T-I-N-G-R-A-Y，是三级。第一天老师会检查她的技能，如果她比我们以为的好，就会升一组。"
+      },
+      {
+        "s": "y",
+        "en": "Great, that makes sense. What dates and times are the classes?",
+        "zh": "好的，明白了。课是哪几天、几点？"
+      },
+      {
+        "s": "o",
+        "en": "So it's Monday the eleventh through to Friday the fifteenth, half an hour a day. Nine-thirty's got a couple of spots left, but they're goin' quick, so I'd lock it in today if I were you. Ten o'clock's booked solid.",
+        "zh": "是 11 号周一到 15 号周五，每天半小时。九点半的班还剩几个名额，但很快就会没，要是我的话今天就定下来。十点的已经满了。"
+      },
+      {
+        "s": "y",
+        "en": "Nine-thirty works for us. How much is it for the five days?",
+        "zh": "九点半可以。五天一共多少钱？"
+      },
+      {
+        "s": "o",
+        "en": "Ninety-five all up. And if you've got a Sports Voucher, you can redeem it here, so it'd basically be covered.",
+        "zh": "一共 95 块。如果你有 Sports Voucher，可以在这儿用，那基本就全抵了。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, I can use the Sports Voucher for this course? Do I need to do anything first?",
+        "zh": "我确认一下，这个课可以用 Sports Voucher？我需要先做什么吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, you just need to give us her details when you pay, and we put it through on our end. I'll pop it all in the email.",
+        "zh": "可以，你付款时把她的信息给我们，我们这边处理。我都写在邮件里。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks. What does she need to bring?",
+        "zh": "谢谢。她需要带什么？"
+      },
+      {
+        "s": "o",
+        "en": "Bathers, towel, goggles if she likes 'em, and a rashie's a good idea 'cause it's an outdoor pool. Slip, slop, slap before she comes — sunscreen on at home, give it twenty minutes to soak in.",
+        "zh": "泳衣、毛巾，喜欢的话带泳镜，最好穿防晒泳衣，因为是室外泳池。来之前做好防晒——在家就抹好防晒霜，等二十分钟让它吸收。"
+      },
+      {
+        "s": "y",
+        "en": "Okay. And what happens if it's really hot, or there's a storm?",
+        "zh": "好的。如果天特别热或者有暴风雨怎么办？"
+      },
+      {
+        "s": "o",
+        "en": "If it's over thirty-eight or there's lightning about, it gets called off and you'll get a credit — but no make-ups for intensives, I'm afraid. So if she's crook, that one's just missed.",
+        "zh": "如果超过 38 度或者附近有闪电，课就取消，你会拿到一个额度——不过速成班没有补课，抱歉。所以如果她生病了，那节课就算错过了。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, just to check I've got that right — if you cancel, we get a credit, but if she's sick, there's no make-up lesson?",
+        "zh": "不好意思，我确认一下我理解得对不对——如果你们取消，我们拿额度；但如果她生病，就没有补课？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. Oh, and parents are welcome to watch — there's seating along the side, under the shade sail. Just no phones filming other kids, please.",
+        "zh": "完全正确。对了，家长可以在旁边看——遮阳棚下有座位。只是请不要用手机拍别的孩子。"
+      },
+      {
+        "s": "o",
+        "en": "Now, I'll just grab a few details. Her name, your mobile and email, and any medical stuff we should know about.",
+        "zh": "那我记一下信息。她的名字、你的手机号和邮箱，还有我们需要知道的身体情况。"
+      },
+      {
+        "s": "y",
+        "en": "Her name is Lily, L-I-L-Y. My mobile is 0491 570 268. No medical issues. Could you send me a confirmation by email or text?",
+        "zh": "她叫 Lily，L-I-L-Y。我的手机是 0491 570 268。没有健康问题。你能用邮件或短信发个确认给我吗？"
+      },
+      {
+        "s": "o",
+        "en": "No dramas. I'll flick you a confirmation email this arvo with the voucher bit in it, and a text the day before she starts. Anything else?",
+        "zh": "没问题。今天下午给你发确认邮件，里面有代金券的说明，开课前一天再发个短信。还有别的吗？"
+      },
+      {
+        "s": "y",
+        "en": "No, that's everything. Thanks so much, Jo. You've been really helpful.",
+        "zh": "没有了，就这些。非常感谢你，Jo，帮了大忙。"
+      },
+      {
+        "s": "o",
+        "en": "My pleasure. She'll have a ball. Have a good Christmas!",
+        "zh": "不客气。她会玩得很开心的。圣诞快乐！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that a bit slower? I'm writing it down.",
+      "zh": "不好意思，能说慢一点吗？我在记下来。"
+    },
+    {
+      "en": "Could you spell the name of that level for me?",
+      "zh": "能帮我拼一下那个级别的名字吗？"
+    },
+    {
+      "en": "Just to confirm, the class is at nine-thirty, Monday to Friday?",
+      "zh": "确认一下，课是周一到周五早上九点半，对吗？"
+    },
+    {
+      "en": "Sorry, what does \"a credit\" mean here? Is it a refund?",
+      "zh": "不好意思，这里说的 credit 是什么意思？是退款吗？"
+    },
+    {
+      "en": "Could you send all of that to me by email, so I don't miss anything?",
+      "zh": "能把这些都用邮件发给我吗？这样我不会漏掉。"
+    }
+  ],
+  "checklist": [
+    "我能用两三句话说清孩子的游泳水平（脸能否入水、能游几米）",
+    "我听懂了级别名（Stingray, Level Three）和 bump her up 是什么意思",
+    "我听清了日期、时间和费用（11–15 号、九点半、$95 all up）",
+    "我听懂了 called off、credit 和 no make-ups 的区别，并用 Just to confirm 复述了一遍",
+    "我至少礼貌追问了两次（请对方放慢、拼写或确认）",
+    "我在结束前请对方发邮件或短信确认"
+  ]
+}
