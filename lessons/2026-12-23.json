@@ -1,0 +1,326 @@
+{
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "category": "保险/医疗",
+  "title": "孩子要切扁桃体，致电保险查保障和自付",
+  "titleEn": "Calling your health fund before your child's tonsil surgery",
+  "scene": [
+    "你 7 岁的女儿今年扁桃体发炎了五次，耳鼻喉专科医生（ENT specialist）建议明年二月初在私立医院做扁桃体切除手术，可能顺便切掉腺样体（adenoids）。医生诊所给了你一张报价单。你家有私人医保的 hospital cover，但你不确定这个手术保不保、自己要掏多少钱。你打电话给健康保险公司 Harbour Health（虚构），接电话的是客服 Nathan——语速快，满口保险行话：excess、waiting period、gap、agreement hospital。",
+    "你的目标：①核实身份后，确认保单是否覆盖扁桃体手术、等待期是否已满、要不要付 excess；②搞清楚医院费用和医生费用的区别，问清可能的自付差额（gap）以及怎么拿到准确估价；③问能不能陪孩子住院过夜，最后要一个通话参考号，并请对方发短信确认。"
+  ],
+  "facts": [
+    {
+      "k": "Who",
+      "v": "健康保险公司客服 Nathan（Harbour Health，虚构）"
+    },
+    {
+      "k": "Policy",
+      "v": "Family Silver Plus 家庭住院险，已买三年多；会员号 4417 2093（虚构）"
+    },
+    {
+      "k": "Surgery",
+      "v": "2027 年 2 月初，Prospect Private Hospital（虚构）；外科医生报价 $1,450"
+    },
+    {
+      "k": "You",
+      "v": "地址 14 Wattle Street, Prospect；电话 0491 570 314（均为虚构）"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "hospital cover / extras",
+      "zh": "住院险 / 附加险（牙科、理疗、配镜等）",
+      "ex": "Tonsils come under your hospital cover, not your extras."
+    },
+    {
+      "en": "have her tonsils out / whip them out",
+      "zh": "把扁桃体切掉（口语）",
+      "ex": "The specialist reckons it's time to have her tonsils out."
+    },
+    {
+      "en": "waiting period",
+      "zh": "等待期（买保险后要等多久才能理赔）",
+      "ex": "There's a twelve-month waiting period for that procedure."
+    },
+    {
+      "en": "serve the waiting period",
+      "zh": "等待期已满",
+      "ex": "You've well and truly served the waiting period."
+    },
+    {
+      "en": "excess",
+      "zh": "免赔额（住院时自己先付的一笔钱）",
+      "ex": "There's no excess for kids on your policy."
+    },
+    {
+      "en": "agreement hospital",
+      "zh": "和保险公司有协议的医院（住院费直接结算）",
+      "ex": "It's one of our agreement hospitals, so the bill comes straight to us."
+    },
+    {
+      "en": "the gap / a known gap",
+      "zh": "自付差额 / 事先知道上限的差额",
+      "ex": "With a known gap, it's capped at five hundred dollars per doctor."
+    },
+    {
+      "en": "out of pocket",
+      "zh": "自掏腰包（的钱）",
+      "ex": "You might be out of pocket for the anaesthetist."
+    },
+    {
+      "en": "schedule fee",
+      "zh": "Medicare 规定的标准收费",
+      "ex": "Medicare pays seventy-five per cent of the schedule fee."
+    },
+    {
+      "en": "item numbers",
+      "zh": "（报价单上的）医疗项目编号",
+      "ex": "Can you read me the item numbers off the quote?"
+    },
+    {
+      "en": "pre-admission",
+      "zh": "入院前登记/手续",
+      "ex": "Mention it when you fill in the pre-admission forms."
+    },
+    {
+      "en": "premiums",
+      "zh": "保费",
+      "ex": "Just keep your premiums up to date."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Thanks for holdin', you're through to Harbour Health, Nathan speakin'.",
+      "sound": "holdin'、speakin' 都吞掉 g；you're through to 读成 \"yer-THROO-ta\"，意思是\"你现在接通的是……\"。",
+      "zh": "感谢您的等待，这里是 Harbour Health，我是 Nathan。",
+      "reply": "Hi Nathan, I'm calling to check my hospital cover for a surgery."
+    },
+    {
+      "en": "Before I go any further, I just need to grab a few details for security.",
+      "sound": "go any further 连成 \"go-wen-ee-FER-ther\"；grab a few 连读 \"gra-ba-FEW\"。for security = 核实身份。",
+      "zh": "在继续之前，我需要先核实几项信息。",
+      "reply": "Sure, my membership number is 4417 2093."
+    },
+    {
+      "en": "So little one's getting the tonsils whipped out, is she?",
+      "sound": "little one's 读 \"li'l-wunz\"，t 变成闪音；whipped out 连成 \"whip-TOUT\"。句尾 is she? 是确认语气，不是真的提问。",
+      "zh": "所以小家伙要把扁桃体切掉了，是吧？",
+      "reply": "Yes, she's seven. She's had tonsillitis five times this year."
+    },
+    {
+      "en": "You've well and truly served the twelve-month waiting period.",
+      "sound": "well and truly 连成 \"wel-en-TROO-lee\" = 完完全全、早就。",
+      "zh": "您的十二个月等待期早就满了。",
+      "reply": "Great. So there's no waiting at all?"
+    },
+    {
+      "en": "Prospect Private's one of our agreement hospitals, so you won't see that one.",
+      "sound": "Private's one of our 连成 \"PRY-vits-wun-uv-ar\"；you won't see that one = 那张账单你根本不会收到（直接寄给保险公司）。",
+      "zh": "Prospect 私立医院是我们的协议医院，那部分账单不会到你手上。",
+      "reply": "Just to confirm, the hospital bill is fully covered?"
+    },
+    {
+      "en": "Bear with me, I'll just pop you on hold for a tick.",
+      "sound": "bear with me 读 \"BEAR-with-mee\" = 请稍等；pop you on hold = 让你先等一下（放音乐）；for a tick = 一小会儿。",
+      "zh": "请稍等，我先让您保持一下。",
+      "reply": "No worries, I'll hang on."
+    }
+  ],
+  "speech": {
+    "topic": "我是怎么搞懂澳洲私人医保的",
+    "paragraphs": [
+      "When I first moved to Australia, private health insurance was a total mystery to me. I paid my premiums every month, but I didn't really know what I was paying for. Words like excess, waiting period and gap just went over my head.",
+      "Things changed when my daughter needed an operation. Her specialist said she had to have her tonsils out, and I panicked a little. I had no idea how much it would cost. So I made a list of questions and rang my health fund.",
+      "The person on the phone spoke very fast, but I asked him to slow down, and he was happy to. I learnt three important things. First, there is a big difference between the hospital bill and the doctors' bills. If the hospital has an agreement with your fund, you usually don't pay for the bed or the theatre. Second, the surgeon and the anaesthetist send their own bills, and that's where the gap comes in. Third, you can ask your doctor for the item numbers and send them to your fund to get an estimate before the surgery.",
+      "Now I feel much more confident. My advice to other parents is simple: don't be shy about asking questions. Write down the key words before you call, and always ask for a reference number at the end. If something is not clear, say, \"Just to confirm, you mean…?\" It might feel awkward, but it can save you hundreds of dollars and a lot of stress."
+    ],
+    "zh": "刚来澳洲时，我完全搞不懂私人医保，每月交保费却不知道买的是什么，excess、等待期、gap 这些词都听不懂。女儿要切扁桃体时我有点慌，于是列好问题打给保险公司。对方说话很快，但我请他放慢，他很乐意。我学到三点：医院账单和医生账单是两回事，协议医院的床位和手术室费用通常不用自己付；外科医生和麻醉师会单独收费，自付差额就出在这里；可以向医生要项目编号，提前发给保险公司估价。现在我自信多了。我给其他家长的建议是：大胆提问，打电话前写下关键词，最后一定要参考号；没听清就说 \"Just to confirm, you mean…?\"，这能省下几百块钱和很多烦恼。",
+    "patterns": [
+      {
+        "en": "___ was a total mystery to me.",
+        "zh": "___ 对我来说完全是个谜（形容以前完全不懂）"
+      },
+      {
+        "en": "There's a big difference between ___ and ___.",
+        "zh": "___ 和 ___ 是两回事"
+      },
+      {
+        "en": "That's where ___ comes in.",
+        "zh": "这就是 ___ 起作用/出现的地方"
+      },
+      {
+        "en": "It might feel awkward, but it can save you ___.",
+        "zh": "可能有点尴尬，但能帮你省下 ___"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Nathan",
+      "role": "健康保险公司客服",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Thanks for holdin', you're through to Harbour Health, Nathan speakin'. How can I help you today?",
+        "zh": "感谢您的等待，这里是 Harbour Health，我是 Nathan。今天有什么可以帮您？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Nathan. I'm calling about my family's hospital cover. My daughter needs to have her tonsils out, and I'd like to check what's covered.",
+        "zh": "你好 Nathan。我想问一下我家的住院险。我女儿要切扁桃体，我想确认一下哪些能保。"
+      },
+      {
+        "s": "o",
+        "en": "No worries at all, happy to help with that. Before I go any further, I just need to grab a few details for security. Can I get your membership number and your date of birth, please?",
+        "zh": "没问题，很乐意帮您。在继续之前，我需要先核实几项信息。请告诉我您的会员号和出生日期。"
+      },
+      {
+        "s": "y",
+        "en": "Sure. The membership number is 4417 2093, and my date of birth is the ninth of March, 1988.",
+        "zh": "好的。会员号是 4417 2093，我的生日是 1988 年 3 月 9 日。"
+      },
+      {
+        "s": "o",
+        "en": "Lovely, that's all matched up. So little one's getting the tonsils whipped out, is she? Poor thing. How old is she?",
+        "zh": "好的，信息都对上了。所以小家伙要切扁桃体了是吧？可怜的孩子。她多大了？"
+      },
+      {
+        "s": "y",
+        "en": "She's seven. She's had tonsillitis five times this year, so the specialist reckons it's time. He might take out her adenoids as well.",
+        "zh": "七岁。她今年扁桃体发炎了五次，所以专科医生觉得该做了。他可能会顺便把腺样体也切掉。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, fair enough, that's pretty common at that age. Righto, give us a sec while I pull up your policy... Okay, so you're on Family Silver Plus, ear, nose and throat's included, so tonsils and adenoids are both covered, and you've been with us three-odd years, so you've well and truly served the twelve-month waiting period.",
+        "zh": "嗯，也是，这个年纪很常见。好，稍等我调出您的保单……好的，您是 Family Silver Plus，包含耳鼻喉，所以扁桃体和腺样体都保。您在我们这儿三年多了，十二个月的等待期早就满了。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? I didn't catch the part about the waiting period.",
+        "zh": "不好意思，能说慢一点再说一遍吗？等待期那部分我没听清。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, sorry, I do race a bit. You've had the policy for over three years. The waiting period is only twelve months. So you're all good there. No waiting.",
+        "zh": "哦，抱歉，我说得有点快。您买这份保险三年多了，等待期只有十二个月，所以没问题，不用等。"
+      },
+      {
+        "s": "y",
+        "en": "Great, thanks. And what about the excess? Will I have to pay that?",
+        "zh": "太好了，谢谢。那免赔额呢？我需要付吗？"
+      },
+      {
+        "s": "o",
+        "en": "Good news on that front. On your policy there's no excess for kids, so for her admission you won't pay an excess at all.",
+        "zh": "这方面是好消息。您的保单孩子没有免赔额，所以她这次住院您完全不用付免赔额。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, that's a relief. The surgery's booked at Prospect Private Hospital in early February. Is that hospital okay?",
+        "zh": "哦，那就放心了。手术约在二月初，在 Prospect 私立医院。这家医院可以吗？"
+      },
+      {
+        "s": "o",
+        "en": "Let me just check... Yep, Prospect Private's one of our agreement hospitals, so the hospital bill, the bed, the theatre, all that, comes straight to us. You won't see that one. Where it can get a bit tricky is the doctors' bills. The surgeon and the anaesthetist bill you separately, and that's where you might be out of pocket.",
+        "zh": "我查一下……是的，Prospect 私立是我们的协议医院，所以医院账单，床位、手术室那些，都直接发给我们，您不会收到。容易复杂的是医生的账单。外科医生和麻醉师会单独给您开账单，您可能要在那部分自掏腰包。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean the hospital is fully covered, but the doctors might charge me a gap?",
+        "zh": "我确认一下，您的意思是医院费用全保，但医生可能会收我一笔差额？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. Medicare covers seventy-five per cent of the schedule fee, we chip in the rest, and if the doctor charges above that, the difference is the gap. If they use our gap cover scheme, it's either no gap or a known gap, capped at five hundred bucks per doctor.",
+        "zh": "完全正确。Medicare 付标准收费的 75%，剩下的我们补。如果医生收得比这高，差的那部分就是 gap。如果医生参加我们的差额计划，要么没有差额，要么是已知差额，每位医生最多 500 块。"
+      },
+      {
+        "s": "y",
+        "en": "Okay. The surgeon gave me a quote for one thousand four hundred and fifty dollars. How do I know if he uses your gap scheme?",
+        "zh": "好的。外科医生给我的报价是 1450 澳元。我怎么知道他有没有参加你们的差额计划？"
+      },
+      {
+        "s": "o",
+        "en": "Best bet is to ring his rooms and ask straight out. And grab the item numbers off the quote, they're the five-digit codes next to each line. If you flick those through to us, we can give you a proper estimate.",
+        "zh": "最好是直接打电话到他诊所问。再把报价单上的项目编号找出来，就是每一行旁边的五位数代码。您把那些发给我们，我们就能给您一个准确的估价。"
+      },
+      {
+        "s": "y",
+        "en": "How should I send them? Is it by email?",
+        "zh": "我该怎么发？用邮件吗？"
+      },
+      {
+        "s": "o",
+        "en": "Easiest way's the app. Go into Claims, then Get a quote, and pop the item numbers in. Or you can email them through. I'll text you the link so you don't have to write anything down.",
+        "zh": "最简单是用 app。进 Claims，再点 Get a quote，把项目编号填进去。或者也可以发邮件。我把链接短信发给您，您就不用记了。"
+      },
+      {
+        "s": "y",
+        "en": "That would be great, thank you. One more thing. Can I stay overnight with her? She'll be really nervous.",
+        "zh": "那太好了，谢谢。还有一件事，我能陪她住一晚吗？她会很紧张。"
+      },
+      {
+        "s": "o",
+        "en": "Absolutely. For under-eighteens, one parent's accommodation is covered, so you can stay in the room with her. Just let the hospital know when you do the pre-admission paperwork.",
+        "zh": "当然可以。十八岁以下的孩子，一位家长的住宿是保的，您可以和她住同一间。办入院前手续时告诉医院一声就行。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect. Could I get a reference number for this call, please?",
+        "zh": "太好了。能给我这次通话的参考号吗？"
+      },
+      {
+        "s": "o",
+        "en": "Course. It's H-H-seven-two-eight-one-five. I'll pop that in the text as well. Anything else I can help with today?",
+        "zh": "当然。是 HH72815。我也会写在短信里。今天还有别的需要帮忙的吗？"
+      },
+      {
+        "s": "y",
+        "en": "No, that's everything. Thanks so much, Nathan. You've been really helpful.",
+        "zh": "没有了，就这些。非常感谢 Nathan，你帮了大忙。"
+      },
+      {
+        "s": "o",
+        "en": "No worries at all. All the best to your daughter. Plenty of ice-cream afterwards, eh? Have a good Christmas!",
+        "zh": "不客气。祝您女儿一切顺利，术后多吃点冰淇淋哈！圣诞快乐！"
+      },
+      {
+        "s": "y",
+        "en": "You too. Bye!",
+        "zh": "你也是，再见！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再说一遍吗？"
+    },
+    {
+      "en": "Sorry, what does \"known gap\" mean exactly?",
+      "zh": "不好意思，\"known gap\" 具体是什么意思？"
+    },
+    {
+      "en": "Just to confirm, you mean I won't pay anything for the hospital itself?",
+      "zh": "我确认一下，您是说医院本身的费用我一分不用付？"
+    },
+    {
+      "en": "Could you spell that reference number for me, one letter at a time?",
+      "zh": "能把参考号一个字母一个字母地拼给我吗？"
+    },
+    {
+      "en": "Could you text or email me a summary of what we discussed?",
+      "zh": "能把我们刚才谈的内容用短信或邮件发我一份吗？"
+    }
+  ],
+  "checklist": [
+    "我能流利报出会员号和生日，配合对方核实身份",
+    "我听懂了 waiting period、excess、agreement hospital 三个词，并能用自己的话复述",
+    "我能说清医院账单和医生账单（外科、麻醉师）的区别，知道 gap 出在哪里",
+    "我至少用了一次 \"Just to confirm, you mean…?\" 确认关键信息",
+    "我问到了拿准确估价的办法（item numbers 发给保险公司）",
+    "我要到了参考号，并请对方发短信/邮件确认"
+  ]
+}
