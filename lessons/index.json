@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "lessons": [
+    {
+      "id": "2026-12-24",
+      "date": "2026-12-24",
+      "category": "日常",
+      "title": "平安夜去邮局取错过的包裹顺便寄卡",
+      "titleEn": "Picking up a missed parcel at the post office on Christmas Eve"
+    },
     {
       "id": "2026-12-23",
       "date": "2026-12-23",

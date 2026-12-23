@@ -1,0 +1,326 @@
+{
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "category": "日常",
+  "title": "平安夜去邮局取错过的包裹顺便寄卡",
+  "titleEn": "Picking up a missed parcel at the post office on Christmas Eve",
+  "scene": [
+    "12 月 23 日你上班时，快递员来送一个国外寄来的包裹（里面是外婆给孩子的圣诞礼物），家里没人，门上留了一张 \"Sorry we missed you\" 取件卡。平安夜早上你赶去附近的邮局（post office）取件。店里排着长队，柜台的工作人员 Kev 说话很快，一边找包裹一边跟你聊。麻烦来了：你的驾照上还是旧地址，和包裹上的新地址对不上。",
+    "你的目标：①出示取件卡和证件，听懂对方对地址不符的说法，用别的证明（手机上的账单）把包裹取到手；②顺便寄一张圣诞卡去墨尔本，听懂\"明天前到不了\"的解释，在普通邮寄和快递之间做选择；③问清楚圣诞节和节礼日（Boxing Day）的营业时间，以及以后怎么避免错过包裹（包裹柜 parcel locker）。"
+  ],
+  "facts": [
+    {
+      "k": "Who",
+      "v": "邮局柜台工作人员 Kev（语速快，很热心）"
+    },
+    {
+      "k": "Card",
+      "v": "取件卡编号 7731 0562（虚构），包裹从英国寄来，约 4 公斤"
+    },
+    {
+      "k": "Problem",
+      "v": "驾照还是旧地址；包裹寄到 14 Wattle Street, Prospect（虚构）"
+    },
+    {
+      "k": "Also",
+      "v": "要寄一张圣诞卡去墨尔本；手机 0491 570 218（虚构）"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "a card in the letterbox / a missed delivery card",
+      "zh": "信箱里的取件通知卡",
+      "ex": "I've got a missed delivery card from yesterday."
+    },
+    {
+      "en": "ready to collect",
+      "zh": "可以取件了",
+      "ex": "It says it's ready to collect after two."
+    },
+    {
+      "en": "chockers / flat out",
+      "zh": "挤满了 / 忙得不可开交",
+      "ex": "Sorry about the wait, we've been flat out all week."
+    },
+    {
+      "en": "out the back",
+      "zh": "后面（仓库/后屋）",
+      "ex": "Give me a sec, I'll have a look out the back."
+    },
+    {
+      "en": "doesn't match up",
+      "zh": "对不上",
+      "ex": "The address on your licence doesn't match up."
+    },
+    {
+      "en": "proof of address",
+      "zh": "地址证明",
+      "ex": "Have you got any proof of address on you?"
+    },
+    {
+      "en": "a utility bill",
+      "zh": "水电煤气账单",
+      "ex": "A utility bill on your phone is fine."
+    },
+    {
+      "en": "sign for it",
+      "zh": "签收",
+      "ex": "Just sign for it on the screen there."
+    },
+    {
+      "en": "won't get there in time",
+      "zh": "来不及按时送到",
+      "ex": "Sorry, it won't get there in time for Christmas."
+    },
+    {
+      "en": "express post / regular post",
+      "zh": "特快邮寄 / 普通邮寄",
+      "ex": "Express post is your best bet, but no promises."
+    },
+    {
+      "en": "no promises",
+      "zh": "不敢保证",
+      "ex": "It should be there Monday, but no promises."
+    },
+    {
+      "en": "a parcel locker",
+      "zh": "包裹自提柜",
+      "ex": "Next time, get it sent to a parcel locker."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Who's next? Come on down, sorry 'bout the wait, it's been a madhouse.",
+      "sound": "'bout = about；Come on down 是\"请过来\"的随意说法；madhouse 字面\"疯人院\"，这里指\"忙疯了\"。",
+      "zh": "下一位？过来吧，抱歉让你久等，今天忙疯了。",
+      "reply": "No worries. I've got a card for a parcel."
+    },
+    {
+      "en": "Righto, chuck us the card and some ID and I'll go have a squiz out the back.",
+      "sound": "chuck us = 给我（us 在这里指 me）；have a squiz 读 \"hav-a-SKWIZ\"，\"看一眼\"。",
+      "zh": "好嘞，把卡和证件给我，我去后面找找。",
+      "reply": "Here you go. It's under my name."
+    },
+    {
+      "en": "Ah, the address on your licence doesn't match up with the one on the parcel, that's the only thing.",
+      "sound": "doesn't match up 连读成 \"dzn-MA-chup\"；that's the only thing = 就这一个问题。",
+      "zh": "啊，你驾照上的地址和包裹上的对不上，就这一个问题。",
+      "reply": "Yeah, we moved recently. Can I show you a bill on my phone?"
+    },
+    {
+      "en": "Gotta be honest, anything going interstate today's not gonna make it by Christmas.",
+      "sound": "Gotta = got to；interstate 发音 \"IN-ter-state\"，指寄到别的州；not gonna make it = 赶不上。",
+      "zh": "说实话，今天寄到外州的东西都赶不上圣诞节了。",
+      "reply": "Fair enough. What's the quickest option then?"
+    },
+    {
+      "en": "We're shut Christmas Day and Boxing Day, back Monday the twenty-eighth, normal hours.",
+      "sound": "shut = closed；twenty-eighth 读 \"twenny-AYTH\"，t 常被吞掉。",
+      "zh": "我们圣诞节和节礼日都关门，28 号周一恢复正常营业。",
+      "reply": "Good to know, thanks."
+    },
+    {
+      "en": "Easiest thing next time's just get it sent to a locker, saves ya the trip.",
+      "sound": "next time's = next time is；saves ya = saves you，\"省得你跑一趟\"。",
+      "zh": "下次最省事就是寄到包裹柜，省得你跑一趟。",
+      "reply": "That's a good idea. How do I set that up?"
+    }
+  ],
+  "speech": {
+    "topic": "我在澳洲过圣诞节的一件小事",
+    "paragraphs": [
+      "I'd like to share a small story about Christmas in Australia. Before I moved here, I always imagined Christmas with snow, warm drinks and big coats. My first Australian Christmas was completely different. It was thirty-eight degrees, and we had a barbecue in the backyard.",
+      "This year, something small reminded me how busy this time of year is. My mum sent a present for my daughter from overseas, but I missed the delivery because I was at work. On Christmas Eve, I went to the post office to pick it up. The line went almost out the door, and the staff were flat out. There was a problem with my ID because I had moved house, but the man at the counter was really patient. He let me show a bill on my phone, and I got the parcel in the end. My daughter was so excited when she saw it.",
+      "What I noticed was how friendly everyone was, even when they were tired and stressed. People chatted in the line, wished each other a merry Christmas, and nobody complained too much. That made me feel part of the community.",
+      "I've learned a few things since then. First, don't leave things to the last minute. Second, if you don't understand someone, it's fine to ask them to slow down. And third, a smile and a \"thanks, mate\" go a long way. Christmas here may not have snow, but it has its own kind of warmth."
+    ],
+    "zh": "我想讲一个在澳洲过圣诞的小故事。来之前我以为圣诞节就是雪、热饮和大衣，但第一个澳洲圣诞是 38 度，在后院烧烤。今年我妈从国外给女儿寄了礼物，我上班错过了派送，平安夜去邮局取。队伍排到门口，工作人员忙得团团转。因为搬家，我的证件地址对不上，但柜台的人很耐心，让我用手机上的账单证明，最后取到了包裹。我发现即使大家又累又忙，依然很友好，排队时聊天、互相祝圣诞快乐，让我有融入社区的感觉。我学到：别拖到最后一刻；听不懂就请对方说慢点；一个微笑和一句 \"thanks, mate\" 很管用。这里的圣诞没有雪，却有它自己的温暖。",
+    "patterns": [
+      {
+        "en": "Before I moved here, I always imagined ___.",
+        "zh": "来这里之前，我总以为……"
+      },
+      {
+        "en": "Something small reminded me how ___ this time of year is.",
+        "zh": "一件小事让我想起每年这个时候有多……"
+      },
+      {
+        "en": "What I noticed was how ___ everyone was.",
+        "zh": "我注意到的是大家多么……"
+      },
+      {
+        "en": "___ goes a long way.",
+        "zh": "……很管用 / 作用很大"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Kev",
+      "role": "邮局柜台工作人员",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Who's next? Come on down. Sorry 'bout the wait, it's been an absolute madhouse this mornin'.",
+        "zh": "下一位？过来吧。抱歉让你久等，今天上午简直忙疯了。"
+      },
+      {
+        "s": "y",
+        "en": "No worries, I can imagine. I've got a card for a parcel. I missed the delivery yesterday.",
+        "zh": "没关系，能想象。我有一张取件卡，昨天错过了派送。"
+      },
+      {
+        "s": "o",
+        "en": "Righto, chuck us the card and some ID and I'll go have a squiz out the back. Might take a tick, it's chockers back there.",
+        "zh": "好嘞，把卡和证件给我，我去后面找找。可能要一会儿，后面堆满了。"
+      },
+      {
+        "s": "y",
+        "en": "Sure. Here's the card, and here's my driver's licence.",
+        "zh": "好的。这是取件卡，这是我的驾照。"
+      },
+      {
+        "s": "o",
+        "en": "Lovely. Back in a sec.",
+        "zh": "好。马上回来。"
+      },
+      {
+        "s": "o",
+        "en": "Found it, from the UK, weighs a fair bit too. Only thing is, the address on your licence doesn't match up with the one on the parcel, so technically I'm not s'posed to hand it over.",
+        "zh": "找到了，英国寄来的，还挺沉。就是有一点，你驾照上的地址和包裹上的对不上，按规定我不该交给你。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? You can't give it to me because of the address?",
+        "zh": "抱歉，能说慢一点再讲一遍吗？是因为地址的问题不能给我？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, sorry, I'm going a hundred miles an hour today. The name's fine, it's just the address. Have you got any proof you live at Wattle Street? A utility bill, a bank statement, anything like that?",
+        "zh": "对，抱歉，我今天说话太快了。名字没问题，就是地址。你有住在 Wattle Street 的证明吗？水电账单、银行对账单之类的都行。"
+      },
+      {
+        "s": "y",
+        "en": "We moved last month and I haven't updated my licence yet. I've got an electricity bill on my phone. Is that okay?",
+        "zh": "我们上个月刚搬家，驾照还没改。我手机上有一张电费账单，可以吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, that'll do the trick. Just pop it up so I can see the name and address. Beauty, that's all good.",
+        "zh": "可以，那就行。打开让我看看名字和地址。好，没问题了。"
+      },
+      {
+        "s": "y",
+        "en": "Thank you so much. It's a Christmas present for my daughter, so I was a bit worried.",
+        "zh": "太感谢了。这是给我女儿的圣诞礼物，我还挺担心的。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, can't have that. Just sign for it on the screen there. And do yourself a favour, get your licence sorted in the new year or you'll have the same drama next time.",
+        "zh": "那可不能耽误。在那个屏幕上签收就行。还有，帮自己个忙，新年把驾照地址改了，不然下次还是一样麻烦。"
+      },
+      {
+        "s": "y",
+        "en": "Will do. While I'm here, I'd also like to post this card to Melbourne. Will it get there before Christmas?",
+        "zh": "一定。我在这儿顺便想把这张卡寄去墨尔本。圣诞前能到吗？"
+      },
+      {
+        "s": "o",
+        "en": "Gotta be honest with ya, anything going interstate today's not gonna make it by tomorrow. Regular post, you're lookin' at early next week, maybe later with the backlog.",
+        "zh": "说实话，今天寄到外州的东西明天前都到不了。普通邮寄大概下周初，有积压的话可能更晚。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean it won't arrive by Christmas Day either way?",
+        "zh": "我确认一下，你的意思是不管怎么寄，圣诞节当天都到不了？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. Express post'd probably get there Tuesday, but no promises. It's a bit over thirteen bucks for the small envelope, versus about two-fifty for a normal stamp.",
+        "zh": "对。特快大概周二能到，但不敢保证。小号特快信封十三块多，普通邮票大概两块五。"
+      },
+      {
+        "s": "y",
+        "en": "Then regular post is fine. It's only a card. Could I get a stamp, please?",
+        "zh": "那普通邮寄就行，只是张卡片。给我一张邮票好吗？"
+      },
+      {
+        "s": "o",
+        "en": "Easy. Pop it in the red box out the front when you leave. Anything else for ya?",
+        "zh": "没问题。走的时候投到门口的红色邮筒。还要别的吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, one more thing. Are you open over Christmas? My mum might send something else.",
+        "zh": "还有一件事。你们圣诞期间开门吗？我妈可能还会寄东西。"
+      },
+      {
+        "s": "o",
+        "en": "We're shut Christmas Day and Boxing Day, back Monday the twenty-eighth, normal hours. Mind you, easiest thing next time's just get it sent to a parcel locker, saves ya the trip and the queue.",
+        "zh": "圣诞节和节礼日关门，28 号周一恢复正常营业。不过下次最省事是寄到包裹柜，省得你跑一趟还要排队。"
+      },
+      {
+        "s": "y",
+        "en": "That sounds good. How do I set that up?",
+        "zh": "听起来不错。怎么设置呢？"
+      },
+      {
+        "s": "o",
+        "en": "Download the app, sign up, pick a locker near you. There's one at the shopping centre round the corner, open twenty-four seven. You get a code by text when it's in.",
+        "zh": "下载 app、注册、选一个离你近的柜子。拐角购物中心就有一个，24 小时开放。包裹到了会短信发你一个取件码。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, did you say I get a code by text, or by email?",
+        "zh": "抱歉，你说取件码是短信发还是邮件发？"
+      },
+      {
+        "s": "o",
+        "en": "Text, and it pops up in the app too. Right, that's two-fifty for the stamp. Tap whenever you're ready.",
+        "zh": "短信，app 里也会显示。好，邮票两块五。准备好就刷卡吧。"
+      },
+      {
+        "s": "y",
+        "en": "Great, thanks for your help, Kev. Merry Christmas!",
+        "zh": "太好了，谢谢你的帮忙，Kev。圣诞快乐！"
+      },
+      {
+        "s": "o",
+        "en": "No worries at all. Merry Christmas, enjoy the break. Who's next?",
+        "zh": "不客气。圣诞快乐，好好休息。下一位？"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "抱歉，能慢一点再说一遍吗？"
+    },
+    {
+      "en": "Just to confirm, you mean ___?",
+      "zh": "我确认一下，你的意思是……？"
+    },
+    {
+      "en": "Sorry, did you say ___ or ___?",
+      "zh": "抱歉，你说的是……还是……？"
+    },
+    {
+      "en": "What else can I use as proof of address?",
+      "zh": "还有什么可以当地址证明？"
+    },
+    {
+      "en": "Could you write that down for me, please?",
+      "zh": "能帮我写下来吗？"
+    }
+  ],
+  "checklist": [
+    "能说清楚来意：有取件卡、错过了派送",
+    "听懂 doesn't match up / proof of address，并主动提出用手机账单证明",
+    "听懂 \"not gonna make it by tomorrow\"，能比较普通邮寄和特快的时间和价格",
+    "至少用了 2 次礼貌追问（说慢点 / Just to confirm / A or B?）",
+    "问清圣诞节、节礼日的营业时间",
+    "能复述包裹柜怎么用：下载 app、选柜子、短信收取件码"
+  ]
+}
