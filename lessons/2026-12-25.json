@@ -1,0 +1,323 @@
+{
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "category": "社交",
+  "title": "圣诞午餐在朋友家和她妈妈闲聊",
+  "titleEn": "Chatting with your friend's mum over Christmas lunch",
+  "scene": [
+    "今天是圣诞节。你的澳洲朋友 Sarah 知道你们一家在这边没有亲戚，特地邀请你们去她父母家吃圣诞午餐（Christmas lunch）。外面 36 度，大家在有空调的客厅和后院之间来回走。你带了一盘自己包的饺子。Sarah 的妈妈 Margaret（大家叫她 Marg）是主人，热情、话多、语速快，一边张罗吃的一边拉着你聊天，桌上有虾、火腿、pavlova，还有拉炮（bonbons）。",
+    "你的目标：①大方接受招待，听懂桌上各种圣诞食物和习俗（拉炮、纸帽子、笑话、Kris Kringle）；②吃饱了要能礼貌地说\"不用了\"，听不懂的地方请对方放慢或解释；③聊聊你们老家怎么过节、明天 Boxing Day 的打算，最后道谢并接受打包剩菜。"
+  ],
+  "facts": [
+    {
+      "k": "Who",
+      "v": "朋友 Sarah 的妈妈 Marg（女主人，退休小学老师）"
+    },
+    {
+      "k": "When",
+      "v": "12 月 25 日中午 12 点半开饭，36 度"
+    },
+    {
+      "k": "Menu",
+      "v": "冷虾、蜂蜜火腿、烤土豆、沙拉、pavlova、圣诞布丁"
+    },
+    {
+      "k": "You brought",
+      "v": "一盘自己包的猪肉白菜饺子"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "Merry Chrissy",
+      "zh": "圣诞快乐（Christmas 的口语缩写）",
+      "ex": "Merry Chrissy! Come in, get out of the heat."
+    },
+    {
+      "en": "a stinker",
+      "zh": "大热天",
+      "ex": "It's a real stinker today, thirty-six they reckon."
+    },
+    {
+      "en": "tuck in / dig in",
+      "zh": "开吃吧，别客气",
+      "ex": "Don't be shy, tuck in before it gets warm."
+    },
+    {
+      "en": "help yourself",
+      "zh": "自己拿，随便吃",
+      "ex": "The prawns are on the table, help yourself."
+    },
+    {
+      "en": "a bonbon",
+      "zh": "圣诞拉炮（英国叫 cracker）",
+      "ex": "Grab the other end of my bonbon and pull."
+    },
+    {
+      "en": "a dad joke",
+      "zh": "冷笑话（老爸式笑话）",
+      "ex": "The jokes inside are all terrible dad jokes."
+    },
+    {
+      "en": "pav",
+      "zh": "pavlova 蛋白霜水果蛋糕",
+      "ex": "Save some room for the pav."
+    },
+    {
+      "en": "save room for",
+      "zh": "留点肚子给……",
+      "ex": "I'm saving room for dessert."
+    },
+    {
+      "en": "I'm stuffed / I couldn't fit another thing",
+      "zh": "我吃撑了 / 一口都吃不下了",
+      "ex": "Thanks, but I'm absolutely stuffed."
+    },
+    {
+      "en": "leftovers",
+      "zh": "剩菜",
+      "ex": "We'll be eating leftovers till New Year's."
+    },
+    {
+      "en": "Boxing Day sales",
+      "zh": "节礼日大减价（12 月 26 日）",
+      "ex": "Are you braving the Boxing Day sales tomorrow?"
+    },
+    {
+      "en": "a food coma",
+      "zh": "吃太饱后昏昏欲睡",
+      "ex": "Everyone's in a food coma on the couch."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Merry Chrissy, love! Come in, come in, get outta that heat, it's a stinker.",
+      "sound": "Chrissy 读 \"KRI-see\"；outta = out of；love 是长辈对人的亲昵称呼，不是\"爱\"的意思；stinker 这里指热得要命的一天。",
+      "zh": "圣诞快乐，亲爱的！快进来，别在外面晒，热死了。",
+      "reply": "Merry Christmas, Marg! Thanks so much for having us."
+    },
+    {
+      "en": "Oh, you shouldn't have! Whack 'em on the table next to the prawns, they'll go in no time.",
+      "sound": "You shouldn't have 是收到礼物/带来的食物时的客气话\"你太客气了\"；whack 'em on = 放上去；go in no time = 一下就会被吃光。",
+      "zh": "哎呀，你太客气了！放桌上虾旁边吧，一会儿就会被抢光。",
+      "reply": "I hope everyone likes them. They're pork and cabbage."
+    },
+    {
+      "en": "Righto, grab the other end of me bonbon — on three. Ooh, you've got the big bit, you get the hat and the joke.",
+      "sound": "me = my（澳洲口语常把 my 说成 me）；on three = 数到三一起拉；拉到大半边的人得到里面的纸帽子和笑话。",
+      "zh": "好了，拉住我拉炮的另一头，数到三。噢，你拉到大的那半，帽子和笑话归你。",
+      "reply": "Oh, okay! Do I have to read the joke out loud?"
+    },
+    {
+      "en": "Go on, have another slice of ham, there's heaps, we'll be eating it till New Year's otherwise.",
+      "sound": "Go on 是劝人多吃的\"来嘛\"；heaps = 很多；otherwise 吞音成 \"OTH-a-wize\"。",
+      "zh": "来嘛，再来一片火腿，多得是，不然要吃到新年了。",
+      "reply": "It's delicious, but I'm saving room for the pav."
+    },
+    {
+      "en": "Watch out for the pud, there's a coin in there somewhere, don't go breakin' a tooth on Christmas Day.",
+      "sound": "pud = pudding（圣诞布丁）；breakin' = breaking，吞掉 g；布丁里藏硬币是英澳老传统，吃到的人有好运。",
+      "zh": "吃布丁小心点，里面藏了个硬币，可别在圣诞节把牙磕坏了。",
+      "reply": "Sorry, a coin? Is that a tradition?"
+    },
+    {
+      "en": "You'll take some leftovers home, won't ya? I'll pop a bit of everything in a container for yas.",
+      "sound": "won't ya = won't you；yas / yous = 你们（澳洲口语复数 you）；pop … in = 放进去。",
+      "zh": "你们带点剩菜回去吧？我每样给你们装一点。",
+      "reply": "That's so kind of you. Are you sure?"
+    }
+  ],
+  "speech": {
+    "topic": "我在澳洲过圣诞节和在老家过节有什么不一样",
+    "paragraphs": [
+      "Today I want to talk about Christmas in Australia, and how different it feels from holidays back home.",
+      "The first thing I noticed is the weather. In movies, Christmas always has snow, warm jumpers and a fire. Here in Adelaide, it is usually over thirty degrees. People go to the beach, eat cold seafood and play cricket in the backyard. The first time I saw Santa in shorts, I couldn't stop laughing.",
+      "The second difference is the food. Back home, our biggest family meal is at Chinese New Year, with dumplings, fish and lots of hot dishes. In Australia, Christmas lunch is often prawns, ham, salads and a pavlova. It is lighter, and a lot of it is cold, which makes sense in the heat. This year I brought dumplings to a friend's lunch, and they were gone in ten minutes.",
+      "The third thing is the little traditions. I love the bonbons, the silly paper hats and the terrible jokes inside. Everyone wears the hats, even the grandparents, and nobody takes it too seriously. There is also Boxing Day the next day, when many people go to the sales or just relax at home and watch the cricket.",
+      "What feels the same is the most important part. It is a time when families get together, eat too much and talk for hours. Living far from my relatives can be hard at this time of year, so being invited into a friend's home means a lot to me.",
+      "Maybe one day my kids will think a hot Christmas is normal, and snow is just something from the movies."
+    ],
+    "zh": "我想聊聊在澳洲过圣诞和在老家过节的不同。第一是天气：电影里的圣诞有雪和壁炉，阿德莱德的圣诞却常常三十多度，大家去海边、吃冷海鲜、在后院打板球，第一次看到穿短裤的圣诞老人我笑个不停。第二是食物：老家最隆重的家宴是春节，有饺子、鱼和很多热菜；澳洲圣诞午餐多是虾、火腿、沙拉和 pavlova，清淡、很多是凉的，适合热天。今年我带饺子去朋友家，十分钟就被吃光了。第三是小传统：拉炮、纸帽子和很烂的笑话，连爷爷奶奶都戴帽子；第二天是 Boxing Day，很多人去抢打折或在家看板球。相同的是最重要的部分：家人团聚、吃太多、聊好几个小时。离亲戚很远，这个时候被邀请到朋友家对我意义很大。也许有一天我的孩子会觉得热天过圣诞才正常，雪只是电影里的东西。",
+    "patterns": [
+      {
+        "en": "The first thing I noticed is ___.",
+        "zh": "我注意到的第一件事是……（分点讲的开头）"
+      },
+      {
+        "en": "Back home, ___. In Australia, ___.",
+        "zh": "在老家……，在澳洲……（做对比）"
+      },
+      {
+        "en": "___, which makes sense in the heat.",
+        "zh": "……，这在大热天很合理（用 which 补充评论）"
+      },
+      {
+        "en": "Being invited ___ means a lot to me.",
+        "zh": "被邀请……对我意义很大（表达感谢）"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Marg",
+      "role": "朋友 Sarah 的妈妈、聚会女主人",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Merry Chrissy, love! Come in, come in, get outta that heat. It's a real stinker, thirty-six they reckon.",
+        "zh": "圣诞快乐，亲爱的！快进来，别在外面晒。今天热死了，说是有三十六度。"
+      },
+      {
+        "s": "y",
+        "en": "Merry Christmas, Marg! Thank you so much for having us. I made some dumplings for the table.",
+        "zh": "圣诞快乐，Marg！非常感谢你邀请我们。我做了些饺子带来。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, you shouldn't have! Look at these, they're gorgeous. Whack 'em on the table next to the prawns, they'll go in no time. Did ya make 'em yourself?",
+        "zh": "哎呀，你太客气了！看看，真漂亮。放桌上虾旁边吧，一会儿就被抢光。是你自己包的吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, the kids helped too, so some of them look a bit funny. They're pork and cabbage.",
+        "zh": "是的，孩子们也帮忙了，所以有几个样子有点怪。是猪肉白菜馅的。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, they'll be a hit. Now, don't be shy, grab a plate and tuck in. Prawns, ham, potatoes, the salads are out the back, and Trev's on the barbie doin' a few snags for the little ones.",
+        "zh": "啊，肯定大受欢迎。别客气，拿个盘子开吃吧。虾、火腿、土豆，沙拉在后院，Trev 在烧烤架上给小孩烤几根香肠。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? Where are the salads?",
+        "zh": "不好意思，能再说慢一点吗？沙拉在哪儿？"
+      },
+      {
+        "s": "o",
+        "en": "Sorry, love, I talk a mile a minute when I'm flustered! The salads are out the back, on the table under the umbrella. And Trev, my husband, is cooking sausages for the kids.",
+        "zh": "抱歉，亲爱的，我一忙起来说话就特别快！沙拉在后院伞下面那张桌子上。我老公 Trev 在给孩子们烤香肠。"
+      },
+      {
+        "s": "y",
+        "en": "Got it, thanks. Everything looks amazing. Is seafood a normal thing for Christmas here?",
+        "zh": "明白了，谢谢。一切看起来都很棒。在这里圣诞节吃海鲜很普遍吗？"
+      },
+      {
+        "s": "o",
+        "en": "Oh yeah, prawns are a must. Too hot for a big roast, really, though my mum still did one every year, bless her. Righto, before we sit down, grab the other end of me bonbon. On three — one, two, three!",
+        "zh": "是啊，虾是必须的。天太热，其实不适合做大烤肉，不过我妈以前每年还是照做，真是的。好了，坐下前先拉住我拉炮的另一头。数到三——一、二、三！"
+      },
+      {
+        "s": "y",
+        "en": "Oh! That was loud. What's inside?",
+        "zh": "哦！好响。里面是什么？"
+      },
+      {
+        "s": "o",
+        "en": "You've got the big bit, so you get the hat and the joke. Pop the hat on, everyone's gotta wear one, no exceptions, even Trev. And read us the joke, they're always shockers.",
+        "zh": "你拉到大的那半，帽子和笑话归你。把帽子戴上，每个人都得戴，没有例外，连 Trev 也得戴。再给我们念念笑话，每次都烂得要命。"
+      },
+      {
+        "s": "y",
+        "en": "Okay, here goes. \"What do you call a reindeer with no eyes?\" \"No idea.\" Wait, I don't get it.",
+        "zh": "好，我念了。\"没有眼睛的驯鹿叫什么？\"\"No idea。\"等等，我没懂。"
+      },
+      {
+        "s": "o",
+        "en": "No-eye deer! No idea! See, it's a terrible dad joke. Don't worry, nobody laughs at 'em, we just groan. Now, go on, have some more ham, there's heaps.",
+        "zh": "No-eye deer（没眼睛的鹿）！和 No idea 同音！看吧，典型的冷笑话。别担心，没人会笑，我们只会哀嚎。来，再吃点火腿，多得是。"
+      },
+      {
+        "s": "y",
+        "en": "It's delicious, thanks, but I'm saving room for dessert. Sarah said you make a famous pavlova.",
+        "zh": "很好吃，谢谢，不过我要留点肚子吃甜点。Sarah 说你做的 pavlova 很有名。"
+      },
+      {
+        "s": "o",
+        "en": "Famous is a stretch, but the pav's not bad. There's pud too, but watch out, there's a coin in there somewhere. Don't go breakin' a tooth on Christmas Day.",
+        "zh": "有名谈不上，不过 pavlova 还不错。还有圣诞布丁，但小心点，里面藏了一个硬币。可别在圣诞节把牙磕坏了。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean there's a real coin inside the pudding? Is that a tradition?",
+        "zh": "我确认一下，你是说布丁里真有一个硬币？这是传统吗？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, an old English thing. Whoever finds it gets good luck for the year. So, what do you lot usually do for Christmas back home?",
+        "zh": "对，英国的老传统。谁吃到谁一整年好运。那你们在老家一般怎么过圣诞？"
+      },
+      {
+        "s": "y",
+        "en": "Christmas isn't a big family holiday in China. Our big one is Chinese New Year. That's when we eat dumplings, so today feels a little bit like home.",
+        "zh": "在中国圣诞不是重要的家庭节日。我们最大的节日是春节，那时会吃饺子，所以今天有一点家的感觉。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, that's lovely. Well, you're family here today. What are you up to tomorrow? Braving the Boxing Day sales?",
+        "zh": "哦，真好。今天在这儿你们就是一家人。明天打算干嘛？去挤节礼日大减价吗？"
+      },
+      {
+        "s": "y",
+        "en": "Maybe in the afternoon. The kids want new bikes. Is it very crowded?",
+        "zh": "可能下午去。孩子们想要新自行车。人很多吗？"
+      },
+      {
+        "s": "o",
+        "en": "Oh, it's a zoo first thing, people lined up from six. Go after lunch, it calms down. Or do what Trev does — stay home and watch the Test all day.",
+        "zh": "哦，一大早人山人海，有人六点就排队了。午饭后去吧，人会少点。或者学 Trev——在家看一整天板球对抗赛。"
+      },
+      {
+        "s": "y",
+        "en": "That sounds more relaxing. Marg, I'm completely stuffed. Thank you, this was the best Christmas we've had here.",
+        "zh": "听起来更轻松。Marg，我真的吃撑了。谢谢你，这是我们在这里过得最好的一个圣诞。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, you're very welcome, love. You'll take some leftovers home, won't ya? I'll pop a bit of everything in a container for yas.",
+        "zh": "啊，不客气，亲爱的。你们带点剩菜回去吧？我每样给你们装一点。"
+      },
+      {
+        "s": "y",
+        "en": "That's so kind. Are you sure? Then please keep some dumplings for you and Trev.",
+        "zh": "你太好了。真的可以吗？那请留些饺子给你和 Trev。"
+      },
+      {
+        "s": "o",
+        "en": "Deal. Trev's already had about ten of 'em, so I'd better hide the rest. Now go sit down, have a cold drink and enjoy the food coma.",
+        "zh": "成交。Trev 已经吃了差不多十个了，我得把剩下的藏起来。快去坐会儿，喝点冰的，好好享受吃饱后的犯困。"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再说一遍吗？"
+    },
+    {
+      "en": "Sorry, I didn't catch that. What was the last bit?",
+      "zh": "抱歉，我没听清。最后那部分是什么？"
+    },
+    {
+      "en": "Just to confirm, you mean ___?",
+      "zh": "我确认一下，你是说……？"
+    },
+    {
+      "en": "What does \"___\" mean? I haven't heard that one before.",
+      "zh": "\"……\"是什么意思？我以前没听过这个说法。"
+    },
+    {
+      "en": "Sorry, I don't get the joke. Could you explain it?",
+      "zh": "不好意思，我没听懂这个笑话，能解释一下吗？"
+    }
+  ],
+  "checklist": [
+    "进门能自然地说 Merry Christmas 并感谢对方邀请（Thanks so much for having us）",
+    "听懂 tuck in / help yourself / out the back，知道吃的放在哪",
+    "拉炮时能听懂 on three，知道纸帽子和笑话怎么回事",
+    "吃饱了能礼貌拒绝：I'm saving room for… / I'm stuffed",
+    "至少用了一次 Sorry, could you say that again… 或 Just to confirm…",
+    "能用两三句话介绍老家怎么过节，并聊明天 Boxing Day 的打算"
+  ]
+}
