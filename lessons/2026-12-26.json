@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "category": "房屋",
+  "title": "暴风雨后大树枝砸坏围栏，打紧急报修",
+  "titleEn": "Calling the after-hours repair line after a storm",
+  "scene": [
+    "12 月 26 日 Boxing Day 傍晚。下午一场雷暴加大风，后院那棵大桉树（gum tree）断了一根大树枝，砸塌了和邻居之间的一段 Colorbond 铁皮围栏，还压在孩子的蹦床上。没人受伤，但两家的院子现在是通的，邻居家的狗能跑过来，树枝还有一截挂在半空。中介放假到 1 月 5 日，你按租约上写的号码打给中介的假期紧急维修热线（after-hours emergency maintenance line），接电话的是值班的 Shaz。她语速很快，会问一连串问题来判断算不算紧急（urgent repair）。",
+    "你的目标：① 说清楚出了什么事、在哪、有没有人受伤、有没有碰到电线或房子；② 听懂她的安全提醒、今晚和明天分别会怎么处理、谁来、大概几点；③ 问清楚费用谁出、蹦床坏了怎么办、要不要拍照，并要一个工单号（job number）。"
+  ],
+  "facts": [
+    {"k": "Where", "v": "租房：14 Wattle Street, Prospect（虚构地址），后院"},
+    {"k": "Who", "v": "中介假期紧急维修热线值班员 Shaz"},
+    {"k": "Damage", "v": "桉树大树枝折断，砸塌约三块围栏板，压坏蹦床；未碰到电线和房顶"},
+    {"k": "Numbers", "v": "SES 风暴救援 132 500；有生命危险打 000"}
+  ],
+  "vocab": [
+    {"en": "after-hours line", "zh": "下班/假期后的紧急电话", "ex": "The agency's closed, so I'm calling the after-hours line."},
+    {"en": "urgent repair", "zh": "紧急维修（法律上房东必须尽快处理的类别）", "ex": "A broken fence can count as an urgent repair if the place isn't secure."},
+    {"en": "come down", "zh": "（树枝）掉下来、倒下", "ex": "A big branch came down in the storm this afternoon."},
+    {"en": "flatten", "zh": "压扁、压塌", "ex": "It flattened part of the fence."},
+    {"en": "make it safe", "zh": "先做临时安全处理（不是彻底修好）", "ex": "Tonight they'll just make it safe, and fix it properly later."},
+    {"en": "arborist", "zh": "树木修剪师（专门砍树、修树的人）", "ex": "We'll send an arborist out first thing tomorrow."},
+    {"en": "power lines", "zh": "电线", "ex": "Is the branch anywhere near the power lines?"},
+    {"en": "secure", "zh": "（房子/院子）安全、封闭的", "ex": "Is the property secure, or can people walk in?"},
+    {"en": "temporary fencing", "zh": "临时围栏", "ex": "They might put up some temporary fencing until the new panels arrive."},
+    {"en": "contents insurance", "zh": "租客自己的财物保险", "ex": "The trampoline is yours, so that's for your contents insurance."},
+    {"en": "keep well clear", "zh": "离远一点，别靠近", "ex": "Keep the kids well clear of that branch."},
+    {"en": "job number", "zh": "工单号", "ex": "Can I grab a job number, please?"}
+  ],
+  "listening": [
+    {
+      "en": "After-hours maintenance, Shaz speakin', how can I help?",
+      "sound": "speakin' 吞掉 g，听起来像 \"SPEE-kin\"；Shaz 是 Sharon 的昵称。开头一句话就报完部门和名字，别慌，听到 maintenance 就知道打对了。",
+      "zh": "这里是下班后维修热线，我是 Shaz，有什么可以帮你？",
+      "reply": "Hi Shaz. I'm a tenant at 14 Wattle Street, Prospect. A tree branch has come down in our backyard."
+    },
+    {
+      "en": "First things first — anyone hurt? And is it anywhere near the power lines?",
+      "sound": "First things first＝先说最要紧的；anyone hurt 连读成 \"en-ee-wun-HURT\"；anywhere near 是“离……近不近”。",
+      "zh": "先问最重要的：有人受伤吗？离电线近不近？",
+      "reply": "No, everyone's fine. And no, it's nowhere near the power lines. It's on the back fence."
+    },
+    {
+      "en": "Righto. If it's on the house or the roof's leakin', ring the SES — that's one-three-two, five-double-oh.",
+      "sound": "leakin' 吞 g；five-double-oh＝500，澳洲人报号码常说 double；SES 是州应急服务（State Emergency Service），暴风雨压房、漏水找他们。",
+      "zh": "好的。如果压到房子或者房顶漏水，就打 SES，号码 132 500。",
+      "reply": "Okay, so 132 500 for the roof. Luckily the house is fine."
+    },
+    {
+      "en": "We'll get someone out tonight to make it safe, but the proper fix'll be after the break, I'm afraid.",
+      "sound": "get someone out＝派人来；make it safe＝临时处理保证安全；fix'll＝fix will；after the break＝假期以后。",
+      "zh": "今晚我们会派人来做安全处理，但真正修好恐怕要等假期以后了。",
+      "reply": "That's fine. So tonight is just to make it safe, and the full repair is in January?"
+    },
+    {
+      "en": "Is the yard secure, or can the neighbour's dog get through?",
+      "sound": "secure 读 \"si-KYOOR\"；get through＝穿过来。她在判断是不是“必须马上处理”。",
+      "zh": "院子还是封闭的吗？邻居家的狗能不能穿过来？",
+      "reply": "Not really. There's a big gap, and the dog next door has already come through once."
+    },
+    {
+      "en": "The tramp's yours, love? Yeah, that'd be one for your contents insurance, not the owner's.",
+      "sound": "tramp＝trampoline（蹦床）的口语缩写；love 是对陌生人的亲切称呼，没别的意思；one for…＝那属于……的范围。",
+      "zh": "蹦床是你自己的吧？那要走你自己的财物保险，不归房东。",
+      "reply": "Right, I see. I'll call my insurer then. Should I take photos for them?"
+    }
+  ],
+  "speech": {
+    "topic": "在澳洲遇到的一次极端天气",
+    "paragraphs": [
+      "I'd like to talk about a storm we had at our rental home on Boxing Day. It was scary, but it also taught me what to do in an emergency.",
+      "In the afternoon, the sky went dark very quickly. There was thunder, heavy rain and very strong wind. Then we heard a loud crack. A big branch from the gum tree in our backyard came down. It flattened part of the back fence and landed on my kids' trampoline.",
+      "First, I checked that everyone was okay. Nobody was hurt, and the branch wasn't near the power lines or the house. I told the kids to stay inside and keep well clear of the tree. Then I took photos from the back door.",
+      "Next, I called the agency's after-hours line. The lady on the phone spoke very fast and asked a lot of questions. When I didn't understand, I asked her to slow down, and I repeated the important parts back to her. She said someone would come that night to make it safe, and an arborist would come the next morning. She also gave me a job number.",
+      "I learned three useful things. First, keep the emergency numbers somewhere easy to find, like on the fridge. Second, the owner pays for the fence and the tree, but my own things need my contents insurance. And third, staying calm and asking clear questions really helps.",
+      "Now, whenever there's a storm warning, I put away loose things in the yard and charge my phone."
+    ],
+    "zh": "我想讲 Boxing Day 那天我们租房遇到的一场暴风雨。下午天一下子就黑了，打雷、大雨、狂风，然后听到很响的一声断裂，后院桉树的一根大树枝掉下来，压塌了一段后围栏，还砸在孩子的蹦床上。我先确认大家都没事：没人受伤，树枝也不靠近电线和房子。我让孩子待在屋里、离树远点，然后从后门拍了照片。接着我打了中介的紧急热线。接电话的女士语速很快，问了很多问题。听不懂时我就请她放慢，并把要点复述给她。她说当晚会派人来做安全处理，第二天早上会有树木修剪师来，还给了我工单号。我学到三点：把紧急电话放在好找的地方，比如贴在冰箱上；围栏和树由房东负责，但自己的东西要靠自己的财物保险；保持冷静、问清楚问题真的很有用。现在每次有风暴预警，我都会收好院子里的零碎东西，并把手机充满电。",
+    "patterns": [
+      {"en": "A ___ came down and ___ the ___.", "zh": "描述东西掉下/倒下造成的损坏：A big branch came down and flattened the fence."},
+      {"en": "Nobody's hurt, and it's nowhere near ___.", "zh": "先报平安并排除危险：Nobody's hurt, and it's nowhere near the power lines."},
+      {"en": "So tonight you'll ___, and then ___?", "zh": "复述两步安排：So tonight you'll make it safe, and then fix it in January?"},
+      {"en": "Who looks after ___ — the owner or me?", "zh": "问责任和费用归谁：Who looks after the trampoline — the owner or me?"}
+    ]
+  },
+  "dialogue": {
+    "other": {"name": "Shaz", "role": "中介假期紧急维修热线值班员", "voice": "f"},
+    "lines": [
+      {"s": "o", "en": "After-hours maintenance, Shaz speakin', how can I help?", "zh": "这里是下班后维修热线，我是 Shaz，有什么可以帮你？"},
+      {"s": "y", "en": "Hi Shaz. I'm a tenant at 14 Wattle Street, Prospect. A big tree branch has come down in our backyard in the storm.", "zh": "你好 Shaz。我是 Prospect 区 Wattle 街 14 号的租客。刚才暴风雨，我们后院一根大树枝掉下来了。"},
+      {"s": "o", "en": "Oh no, you and half of Adelaide this arvo, love. First things first — anyone hurt? And is it anywhere near the power lines?", "zh": "哎呀，今天下午半个阿德莱德都在打这个电话。先问最要紧的：有人受伤吗？离电线近不近？"},
+      {"s": "y", "en": "No, everyone's fine. And it's nowhere near the power lines. It's on the back fence.", "zh": "没有，大家都没事。离电线也很远，砸在后围栏上。"},
+      {"s": "o", "en": "Good, good. Has it hit the house at all? Roof, gutters, windows? 'Cause if the roof's leakin', you ring the SES — that's one-three-two, five-double-oh — they'll come and tarp it.", "zh": "好。那有没有砸到房子？房顶、排水槽、窗户？如果房顶漏水，就打 SES，132 500，他们会来盖防水布。"},
+      {"s": "y", "en": "Sorry, could you say that number again a bit slower?", "zh": "不好意思，那个号码能再慢一点说一遍吗？"},
+      {"s": "o", "en": "No worries. One-three-two, five-zero-zero. But it sounds like you don't need 'em if the house is alright.", "zh": "没问题。132 500。不过如果房子没事，听起来你不用打。"},
+      {"s": "y", "en": "Yes, the house is fine. The branch flattened about three fence panels, and it's sitting on my kids' trampoline. Part of it is still hanging from the tree.", "zh": "对，房子没事。树枝压塌了大概三块围栏板，还压在我孩子的蹦床上。有一截还挂在树上。"},
+      {"s": "o", "en": "Right. Is the yard secure, or can the neighbour's dog get through?", "zh": "好。院子还封闭吗？邻居家的狗能不能穿过来？"},
+      {"s": "y", "en": "Not really. There's a big gap, and their dog has already come through once.", "zh": "不太行。有个大缺口，他们家的狗已经跑过来一次了。"},
+      {"s": "o", "en": "Yeah, so that's an urgent one then. Here's the go: I'll get one of our contractors out tonight to make it safe — chuck up some temporary fencing, maybe cut down the bit that's hangin'. Then an arborist'll come first thing tomorrow to deal with the rest of the branch. The new panels won't be till after the break, though, 'cause the fencing blokes are all off till the fifth.", "zh": "嗯，那就算紧急的了。安排是这样：今晚我派一个承包商来做安全处理——先装临时围栏，可能把挂着的那截锯下来。明天一早树木修剪师会来处理剩下的树枝。不过新的围栏板要等假期以后，因为做围栏的师傅都放假到 5 号。"},
+      {"s": "y", "en": "Just to confirm, so tonight someone comes to make it safe, tomorrow morning an arborist comes, and the new fence is after the fifth of January?", "zh": "我确认一下：今晚有人来做安全处理，明天早上树木修剪师来，新围栏在 1 月 5 号以后？"},
+      {"s": "o", "en": "Spot on. Tonight could be a bit late, mind you — we're flat out. I'd say somewhere between seven and ten. He'll give you a buzz when he's on his way.", "zh": "完全正确。不过今晚可能会比较晚，我们忙疯了。我估计七点到十点之间。他出发时会给你打电话。"},
+      {"s": "y", "en": "That's okay. Is there anything I should do in the meantime?", "zh": "没关系。这期间我需要做些什么吗？"},
+      {"s": "o", "en": "Keep the kiddies well clear of it, don't try and move the branch yourself, and grab a few photos if you can do it safely. Pop 'em in an email to the office too, so the owner's got 'em on file.", "zh": "让孩子们离远点，别自己去搬树枝，在安全的情况下拍几张照片。也发邮件给办公室，好让房东存档。"},
+      {"s": "y", "en": "Okay. And who pays for all this? I just want to check it's not us.", "zh": "好的。这些费用由谁付？我想确认一下不是我们付。"},
+      {"s": "o", "en": "Nah, you're right. Storm damage to the tree and the fence goes to the owner, and probably their building insurance. The fence is shared with next door, so they might split it with the neighbour, but that's not your problem.", "zh": "不用，你放心。树和围栏的风暴损坏由房东负责，可能走他们的房屋保险。围栏是和隔壁共用的，他们可能跟邻居分摊，但这跟你无关。"},
+      {"s": "y", "en": "That's good to know. What about the trampoline? It's ours, and I think the frame is bent.", "zh": "这个好知道。那蹦床呢？是我们自己的，我觉得架子弯了。"},
+      {"s": "o", "en": "The tramp's yours, love? Yeah, that'd be one for your contents insurance, not the owner's, sorry. Give your insurer a ring and tell 'em it was storm damage — most policies cover that.", "zh": "蹦床是你自己的吧？那要走你自己的财物保险，不归房东，抱歉。给你的保险公司打电话，说是风暴造成的，大多数保单都赔。"},
+      {"s": "y", "en": "Sorry, did you say contents insurance? So I claim it myself, and the photos will help with that too?", "zh": "不好意思，你是说财物保险吗？所以我自己去索赔，照片对这个也有用？"},
+      {"s": "o", "en": "Exactly. Same photos, two birds, one stone. Now, can I grab a phone number for the contractor?", "zh": "没错。同一批照片，一举两得。好，能给我一个电话号码给承包商吗？"},
+      {"s": "y", "en": "Sure, it's 0491 570 156. Could I also get a job number, please?", "zh": "好的，0491 570 156。能给我一个工单号吗？"},
+      {"s": "o", "en": "Course. It's SW-four-four-eight-one. I'll text that through to you as well, so you don't have to scribble it down.", "zh": "当然。SW4481。我也会短信发给你，你不用急着记。"},
+      {"s": "y", "en": "Thanks so much, Shaz. You've been really helpful.", "zh": "非常感谢你，Shaz。你帮了大忙。"},
+      {"s": "o", "en": "No worries at all. Stay inside till it settles down, eh? Hope the rest of your Boxing Day's a bit quieter!", "zh": "不客气。等天气稳定下来之前待在屋里哈。希望你 Boxing Day 剩下的时间能清静点！"}
+    ]
+  },
+  "rescue": [
+    {"en": "Sorry, could you say that number again a bit slower?", "zh": "不好意思，那个号码能再慢一点说一遍吗？"},
+    {"en": "Just to confirm, someone's coming tonight, not tomorrow?", "zh": "确认一下，是今晚有人来，不是明天？"},
+    {"en": "Sorry, what does \"make it safe\" mean exactly?", "zh": "不好意思，“make it safe”具体是指什么？"},
+    {"en": "Could you spell the contractor's company name for me?", "zh": "能帮我拼一下承包商公司的名字吗？"},
+    {"en": "Could you text me the job number, please?", "zh": "能把工单号用短信发给我吗？"}
+  ],
+  "checklist": [
+    "我能一开口就说清地址、出了什么事和“没人受伤、不靠近电线”",
+    "我听懂了 SES 号码 132 500（one-three-two, five-double-oh）以及什么情况打它",
+    "我能复述“今晚临时处理、明早树木修剪师、1 月 5 号以后换新围栏”三步安排",
+    "我知道围栏和树归房东，自己的蹦床要走 contents insurance",
+    "我至少礼貌追问了两次，并拿到了工单号",
+    "我能听懂 tramp、arvo、flat out、give you a buzz、two birds, one stone 这些口语"
+  ]
+}
