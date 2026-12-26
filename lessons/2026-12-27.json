@@ -1,0 +1,318 @@
+{
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "category": "工作",
+  "title": "节后返工第一天茶水间和同事聊假期",
+  "titleEn": "Catching up with a colleague on your first day back",
+  "scene": [
+    "一月初，圣诞假期（Christmas break / shutdown）结束后回公司上班的第一天早上。你在办公室茶水间排队用咖啡机，隔壁财务组的同事 Mick 也刚到，一边等咖啡一边跟你闲聊：假期去哪玩了、天气多热、看没看板球，还吐槽邮箱爆满。他说话很快，吞音多，还会冒出 back into the swing of things、still in holiday mode、how'd you pull up 这类说法。聊着聊着他顺口提到这周四有个 all-hands（全员会），还想约你找时间对一下年底没做完的报表需求。",
+    "你的目标：① 自然回应寒暄，用两三句话讲讲自己的假期，并反问对方；② 听懂他的澳式说法和快语速信息（全员会时间、他想约你谈的事）；③ 礼貌确认细节、约好时间，然后得体地结束聊天回到工位。"
+  ],
+  "facts": [
+    {
+      "k": "When",
+      "v": "节后第一天，周一早上 8:45，茶水间"
+    },
+    {
+      "k": "Who",
+      "v": "隔壁财务组同事 Mick（不太熟但常打照面）"
+    },
+    {
+      "k": "Heads-up",
+      "v": "周四上午 10 点 all-hands 全员会；Mick 想约周三下午对报表需求"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "the break / the shutdown",
+      "zh": "（圣诞到新年的）假期 / 公司停工放假期间",
+      "ex": "How was the break? Did you get away anywhere?"
+    },
+    {
+      "en": "get up to much",
+      "zh": "（假期）干了些什么吗（随口问）",
+      "ex": "Did you get up to much over Chrissy?"
+    },
+    {
+      "en": "get away",
+      "zh": "出门去玩、出去度假",
+      "ex": "We managed to get away for a few days down the coast."
+    },
+    {
+      "en": "pull up (how'd you pull up)",
+      "zh": "（玩累/吃喝后）恢复得怎么样",
+      "ex": "How'd you pull up after New Year's Eve?"
+    },
+    {
+      "en": "still in holiday mode",
+      "zh": "还没从假期状态里出来",
+      "ex": "Sorry, I'm still in holiday mode this morning."
+    },
+    {
+      "en": "back into the swing of things",
+      "zh": "重新进入工作节奏",
+      "ex": "It'll take me a day or two to get back into the swing of things."
+    },
+    {
+      "en": "catch up on emails",
+      "zh": "补看、处理积压的邮件",
+      "ex": "I'll spend this morning catching up on emails."
+    },
+    {
+      "en": "be snowed under",
+      "zh": "忙得不可开交、被工作淹没",
+      "ex": "I'm snowed under with month-end at the moment."
+    },
+    {
+      "en": "an all-hands (meeting)",
+      "zh": "全员大会",
+      "ex": "There's an all-hands on Thursday at ten."
+    },
+    {
+      "en": "touch base",
+      "zh": "简单碰一下、联系一下",
+      "ex": "Can we touch base about the report this week?"
+    },
+    {
+      "en": "pick up where we left off",
+      "zh": "从上次停下的地方接着做",
+      "ex": "Let's pick up where we left off before Christmas."
+    },
+    {
+      "en": "I'll let you get on",
+      "zh": "不耽误你了（结束闲聊）",
+      "ex": "Anyway, I'll let you get on. Good to see you!"
+    }
+  ],
+  "listening": [
+    {
+      "en": "Hey, look who it is! How was the break? Get up to much?",
+      "sound": "Get up to much 连成 \"ged-up-ta-MUCH\"，前面的 Did you 被省掉了。break 在这里指圣诞假期，不是“休息一下”。",
+      "zh": "嘿，看看这是谁！假期过得怎么样？干了啥没？",
+      "reply": "Hey Mick! Yeah, it was lovely, thanks. Nothing too big. How about you?"
+    },
+    {
+      "en": "How'd ya pull up after New Year's? I'm still a bit second-hand, to be honest.",
+      "sound": "How'd ya 读成 \"HOW-juh\"。pull up 是问“缓过来没”；second-hand 在这里是开玩笑说自己“有点废、累”。",
+      "zh": "跨年之后缓过来没？说实话我还有点没缓过来。",
+      "reply": "Ha, not too bad! We were in bed by half twelve, so I pulled up alright."
+    },
+    {
+      "en": "Reckon it'll take me till Wednesdee to get back into the swing of things.",
+      "sound": "Reckon 前省掉了 I；Wednesdee 是澳洲人常把 -day 读成 \"-dee\"。swing of things 连读成 \"SWING-a-things\"。",
+      "zh": "我估计要到周三才能重新进入状态。",
+      "reply": "Same here. I'm still in holiday mode."
+    },
+    {
+      "en": "Opened me inbox this mornin' — two hundred-odd emails. Cracker of a start.",
+      "sound": "me inbox = my inbox；mornin' 吞掉 g；two hundred-odd = 两百多封；Cracker of a start 是反话，意思是“开局真够呛”。",
+      "zh": "今早打开邮箱——两百多封邮件。这开局可真“精彩”。",
+      "reply": "Oh no! I've got about a hundred and fifty. I'll be catching up all morning."
+    },
+    {
+      "en": "Oh, heads-up — there's an all-hands Thursdee at ten, the new CEO's doin' the rounds.",
+      "sound": "heads-up = 提前提醒一声；all-hands = 全员会；Thursdee = Thursday；doin' the rounds 这里指“到各部门露脸见面”。这句信息最多：周四、十点、全员会。",
+      "zh": "对了提醒你一下——周四十点有个全员会，新 CEO 要来各部门见见大家。",
+      "reply": "Thanks for the heads-up. Sorry, was that Thursday at ten?"
+    },
+    {
+      "en": "No rush, but can we touch base on that report sometime this week? Pick up where we left off?",
+      "sound": "touch base 连读 \"tuch-BASE\"；Pick up where we left off 前省掉了 Can we，语调上扬就是在问你。",
+      "zh": "不急，不过这周找时间碰一下那个报表好吗？接着上次的继续？",
+      "reply": "Sure. Would Wednesday afternoon work for you?"
+    }
+  ],
+  "speech": {
+    "topic": "我的圣诞假期是怎么过的",
+    "paragraphs": [
+      "This year we didn't go overseas for the Christmas break. We decided to keep it simple and stay in Adelaide. To be honest, after a busy year at work and with the kids at school, a quiet holiday was exactly what we needed.",
+      "On Christmas Day we had lunch at a friend's place. It was a real Aussie Christmas, with prawns, ham, salad and pavlova, and it was almost forty degrees, so we spent most of the afternoon in the shade. Her family were really welcoming, and the kids played backyard cricket with the other children until it got dark.",
+      "After Christmas we managed to get away for three days down the coast. We stayed in a small cabin near the beach. Every morning we went for a walk, and in the afternoon the kids swam and built sandcastles. One evening we had fish and chips on the beach and watched the sunset. That was probably my favourite moment of the whole break.",
+      "On New Year's Eve we watched the fireworks on TV at home, because the kids were too tired to go into the city. I made a small resolution for this year: I want to speak up more in meetings and chat more with my colleagues.",
+      "Now I'm back at work and still a little bit in holiday mode. My inbox is full, but I feel rested and ready to get back into the swing of things. I think a good break really helps you start the new year with more energy."
+    ],
+    "zh": "今年圣诞假期没有出国，选择留在阿德莱德简单过。忙了一年，安静的假期正是需要的。圣诞节在朋友家吃了很地道的澳式圣诞午餐（大虾、火腿、沙拉、pavlova），天气接近 40 度，孩子们和别的小朋友玩后院板球到天黑。节后去海边住了三天小木屋，每天早上散步、下午孩子游泳堆沙堡，有一晚在海滩吃炸鱼薯条看日落，是整个假期最喜欢的时刻。跨年夜在家看电视烟花，新年小目标是开会时多发言、多和同事聊天。现在回到工作，还有点假期状态，邮箱爆满，但休息好了，准备重新进入节奏。",
+    "patterns": [
+      {
+        "en": "We managed to get away for ___ down ___.",
+        "zh": "讲假期出游：We managed to get away for a few days down the coast."
+      },
+      {
+        "en": "It was a quiet one — we just ___.",
+        "zh": "假期没干啥时的自然说法：It was a quiet one — we just stayed home and caught up with friends."
+      },
+      {
+        "en": "My favourite bit was probably ___.",
+        "zh": "讲印象最深的部分：My favourite bit was probably the fish and chips on the beach."
+      },
+      {
+        "en": "It'll take me ___ to get back into the swing of things.",
+        "zh": "说自己还没进入状态：It'll take me a couple of days to get back into the swing of things."
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Mick",
+      "role": "隔壁财务组同事",
+      "voice": "m"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hey, look who it is! Happy New Year! How was the break? Get up to much?",
+        "zh": "嘿，看看这是谁！新年快乐！假期怎么样？干了啥没？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Mick, Happy New Year! Yeah, it was lovely, thanks. Nothing too big. How about you?",
+        "zh": "嗨 Mick，新年快乐！挺好的，谢谢。没干什么大事。你呢？"
+      },
+      {
+        "s": "o",
+        "en": "Ah, can't complain. We took the van up to the Riverland for a week. Stinkin' hot, mind you — forty-three one day. The kids basically lived in the river.",
+        "zh": "啊，挺好的。我们开房车去 Riverland 待了一周。不过热死了——有一天 43 度。孩子们基本泡在河里没上来。"
+      },
+      {
+        "s": "y",
+        "en": "Forty-three! That's crazy. Sorry, where did you go? The River…?",
+        "zh": "43 度！太夸张了。不好意思，你们去了哪？River……什么？"
+      },
+      {
+        "s": "o",
+        "en": "The Riverland. Up near Renmark, along the Murray. Couple of hours' drive. Did you get away anywhere?",
+        "zh": "Riverland。在 Renmark 那边，沿着墨累河。开车两个来小时。你们出去玩了吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, we managed to get away for three days down the coast after Christmas. We stayed in a little cabin near the beach. The kids loved it.",
+        "zh": "去了，圣诞节后我们去海边玩了三天，住在海滩附近的小木屋。孩子们特别喜欢。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, beautiful. Nothin' better than a bit of beach time. And Christmas Day? Big family do?",
+        "zh": "哦，真好。没什么比在海边待几天更舒服的了。那圣诞节呢？大家庭聚会？"
+      },
+      {
+        "s": "y",
+        "en": "We had lunch at a friend's place — prawns, ham and pavlova. My first proper Aussie Christmas, actually. I ate way too much.",
+        "zh": "我们在朋友家吃的午饭——大虾、火腿和 pavlova。其实这是我第一次过正宗的澳洲圣诞。吃得太多了。"
+      },
+      {
+        "s": "o",
+        "en": "Ha! That's the whole point, isn't it? So how'd ya pull up after New Year's? I'm still a bit second-hand, to be honest.",
+        "zh": "哈！不就是为了这个嘛。那跨年之后缓过来没？说实话我还有点没缓过来。"
+      },
+      {
+        "s": "y",
+        "en": "Not too bad! We watched the fireworks on TV and were in bed by half twelve. Did you watch the cricket over the break?",
+        "zh": "还行！我们在电视上看的烟花，十二点半就睡了。假期你看板球了吗？"
+      },
+      {
+        "s": "o",
+        "en": "Oh mate, don't get me started. We got absolutely smashed on day one, then the boys turned it round. Had it on the radio the whole trip. Anyway — reckon it'll take me till Wednesdee to get back into the swing of things.",
+        "zh": "哎哥们，别提了。第一天被打得落花流水，后来队员们扳回来了。一路上都开着收音机听。总之——我估计要到周三才能进入状态。"
+      },
+      {
+        "s": "y",
+        "en": "Same here. I'm still in holiday mode. How many emails did you come back to?",
+        "zh": "我也是，还在假期状态里。你回来有多少封邮件？"
+      },
+      {
+        "s": "o",
+        "en": "Opened me inbox this mornin' — two hundred-odd. Cracker of a start. Half of 'em are 'out of office' replies, mind you.",
+        "zh": "今早打开邮箱——两百多封。这开局真“精彩”。不过一半是自动回复。"
+      },
+      {
+        "s": "y",
+        "en": "Oh no! I've got about a hundred and fifty. I'll be catching up on emails all morning.",
+        "zh": "哎呀！我大概一百五十封。我得一上午处理邮件了。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, heads-up while I think of it — there's an all-hands Thursdee at ten, the new CEO's doin' the rounds. They want everyone in the office for it, not on Teams.",
+        "zh": "对了，趁我想起来提醒你一下——周四十点有个全员会，新 CEO 要来各部门见大家。他们希望所有人都到办公室参加，不要在 Teams 上。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks for the heads-up. Sorry, could you say that again a bit slower? Was that Thursday at ten, in person?",
+        "zh": "谢谢提醒。不好意思，能稍微慢一点再说一遍吗？是周四十点，要到现场？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, Thursday, ten o'clock, level three boardroom. In person. There'll be a morning tea after, so that's the drawcard.",
+        "zh": "对，周四十点，三楼大会议室。要到现场。之后有茶点，算是个吸引人的地方。"
+      },
+      {
+        "s": "y",
+        "en": "Great, I'll put it in my calendar. Free morning tea always helps.",
+        "zh": "好的，我记到日历里。有免费茶点总是好的。"
+      },
+      {
+        "s": "o",
+        "en": "Ha, exactly. Oh, and no rush, but can we touch base on that cost report sometime this week? Pick up where we left off before Chrissy? Finance are already on me back about it.",
+        "zh": "哈，没错。哦还有，不急，不过这周找时间碰一下那个成本报表好吗？接着圣诞前的继续？财务那边已经在催我了。"
+      },
+      {
+        "s": "y",
+        "en": "Sure. Just to confirm, you mean the monthly cost report with the new filters?",
+        "zh": "当然。确认一下，你是说那个加新筛选条件的月度成本报表吗？"
+      },
+      {
+        "s": "o",
+        "en": "That's the one. Shouldn't take long — half an hour, tops.",
+        "zh": "就是那个。不会太久——最多半小时。"
+      },
+      {
+        "s": "y",
+        "en": "Would Wednesday afternoon work for you? Maybe two o'clock? I'm snowed under on Monday and Tuesday.",
+        "zh": "周三下午你方便吗？两点怎么样？我周一周二忙得不行。"
+      },
+      {
+        "s": "o",
+        "en": "Wednesdee at two's perfect. I'll chuck an invite in your calendar.",
+        "zh": "周三两点很好。我给你发个日历邀请。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect, thanks. Anyway, I'll let you get on. Good to see you, Mick!",
+        "zh": "好的，谢谢。那不耽误你了。见到你真好，Mick！"
+      },
+      {
+        "s": "o",
+        "en": "You too. Good luck with that inbox!",
+        "zh": "我也是。祝你搞定邮箱！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, I missed that. Could you say it again a bit slower?",
+      "zh": "不好意思没听清，能慢一点再说一遍吗？"
+    },
+    {
+      "en": "Sorry, where did you say you went? Could you spell that for me?",
+      "zh": "不好意思，你说去了哪儿？能拼一下吗？"
+    },
+    {
+      "en": "Just to confirm, the meeting's on Thursday at ten, in person?",
+      "zh": "确认一下，会议是周四十点，要到现场对吗？"
+    },
+    {
+      "en": "Sorry, what do you mean by 'second-hand'?",
+      "zh": "不好意思，你说的 second-hand 是什么意思？"
+    },
+    {
+      "en": "Could you send me the details on Teams, just so I don't forget?",
+      "zh": "能在 Teams 上把细节发给我吗？免得我忘了。"
+    }
+  ],
+  "checklist": [
+    "我能听懂 Get up to much? 和 How'd you pull up? 并自然回答",
+    "我能用两三句话讲自己的假期（去哪、做了什么、最喜欢什么），并反问对方",
+    "我能听懂 still in holiday mode、back into the swing of things、two hundred-odd 这类说法",
+    "我听到快语速的 all-hands 信息时，能礼貌请对方放慢并确认时间、地点",
+    "我能确认对方想谈的是哪个报表，并主动约一个具体时间",
+    "我能用 I'll let you get on 得体地结束闲聊"
+  ]
+}
