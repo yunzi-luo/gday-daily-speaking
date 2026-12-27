@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "category": "求职",
+  "title": "招聘顾问来电发口头 offer，谈薪资和入职日",
+  "titleEn": "Getting a verbal job offer and negotiating salary and start date",
+  "scene": [
+    "圣诞和新年之间的周一上午，你在家休假，手机响了——是之前给你做电话初筛的大学招聘顾问 Natalie。你面试的 BA 12 个月合同岗已经做完背景调查，她打来正式口头发 offer（verbal offer）。她心情很好，说话飞快，一口气报出年薪、super 比例、合同期、试用期和希望你入职的日期，还会夹杂 wiggle room、COB、flick it through、no pressure 这类说法。问题是：薪资比你期望低一点，她希望的入职日也太早，你现在的工作还有四周通知期。",
+    "你的目标：① 表达高兴和感谢，但先别当场一口答应，听清楚数字（是否含 super、试用期多久）；② 礼貌地谈薪资，说出你的理由，争取往上调；③ 说明通知期，商定一个现实的入职日期，并确认书面 offer 什么时候发、几时之前要回复、还有哪些入职手续。"
+  ],
+  "facts": [
+    {"k": "Offer", "v": "12 个月合同 BA，起初报价 $108,000 + 17% super，谈到 $112,000"},
+    {"k": "Start date", "v": "对方想要 1 月 11 日；你有四周通知期，商定 2 月 1 日（周一）"},
+    {"k": "Next steps", "v": "今天下午邮件发书面 offer，周三下班前（COB）电子签回；另需做 national police check"}
+  ],
+  "vocab": [
+    {"en": "a verbal offer", "zh": "口头 offer（电话里先通知录用，书面合同随后发）", "ex": "I'm ringing with some good news — I'd like to make you a verbal offer."},
+    {"en": "come back (from referees)", "zh": "（推荐人的反馈）回来了", "ex": "Your references came back really positive."},
+    {"en": "plus super / inclusive of super", "zh": "另加养老金 / 含养老金（年薪数字差别很大）", "ex": "Is that one-oh-eight plus super, or inclusive?"},
+    {"en": "a fixed-term contract", "zh": "固定期限合同", "ex": "It's a twelve-month fixed-term contract with a view to extending."},
+    {"en": "a probation period", "zh": "试用期", "ex": "There's a six-month probation period, which is standard here."},
+    {"en": "wiggle room", "zh": "（价格、条件上）可商量的余地", "ex": "Is there any wiggle room on the salary?"},
+    {"en": "meet somewhere in the middle", "zh": "各让一步、取个中间值", "ex": "Could we meet somewhere in the middle, say one-twelve?"},
+    {"en": "a notice period", "zh": "（辞职需提前通知的）通知期", "ex": "I've got a four-week notice period at my current job."},
+    {"en": "hand in my notice / resign", "zh": "递交辞呈", "ex": "I'll hand in my notice once I've signed the contract."},
+    {"en": "COB (close of business)", "zh": "下班前、当天工作日结束前", "ex": "Could you sign it by COB Wednesday?"},
+    {"en": "an offer letter / e-sign", "zh": "书面录用信 / 电子签名", "ex": "The offer letter will come through by email for you to e-sign."},
+    {"en": "a national police check", "zh": "全国无犯罪记录核查（入职常见手续）", "ex": "We'll just need you to do a national police check online."}
+  ],
+  "listening": [
+    {
+      "en": "Hiya, it's Natalie from the uni's recruitment team — is now an alright time? I've got some news for ya.",
+      "sound": "Hiya = Hi there；is now an alright time 连成 \"iz-now-an-awl-RIGHT-time\"，意思是“现在方便说话吗”；for ya = for you。",
+      "zh": "嗨，我是大学招聘组的 Natalie，现在方便吗？有消息要告诉你。",
+      "reply": "Oh, hi Natalie! Yes, now's fine. Thanks for calling."
+    },
+    {
+      "en": "So your referees came back glowing, and Andrew's keen to get you on board — so I'd love to make you a verbal offer.",
+      "sound": "came back glowing = 推荐人评价非常好；keen to get you on board 连读成 \"KEEN-tuh-get-cha-on-BORD\"，“很想让你加入”。",
+      "zh": "你的推荐人反馈特别好，Andrew 很想让你加入，所以我想正式给你一个口头 offer。",
+      "reply": "That's fantastic news, thank you so much! Could you run me through the details?"
+    },
+    {
+      "en": "We're lookin' at one-oh-eight base, plus super — and super's seventeen per cent with us, which is a nice little bonus.",
+      "sound": "lookin' at 吞掉 g；one-oh-eight = 108,000（澳洲人谈年薪常省掉“千”）；base 指底薪。注意听 plus super，说明 108k 不含养老金。",
+      "zh": "底薪是十万八，另加 super——我们这儿 super 是 17%，算是个小福利。",
+      "reply": "Just to confirm, that's a hundred and eight thousand plus seventeen per cent super?"
+    },
+    {
+      "en": "I had a chat to Andrew before I rang — there's a bit of wiggle room, but not heaps, to be honest.",
+      "sound": "had a chat to = 和……聊过（澳洲常用 to 而不是 with）；rang = 打过电话（ring 的过去式）；not heaps = 不太多。",
+      "zh": "打给你之前我跟 Andrew 聊过——有一点商量余地，但说实话不多。",
+      "reply": "I appreciate that. Would one-twelve be possible?"
+    },
+    {
+      "en": "Ideally they'd love you to start on the eleventh — any chance of that, or is that a big ask?",
+      "sound": "the eleventh 指 1 月 11 日；any chance of that 连成 \"EN-ee-chance-a-that\"；a big ask = 要求有点过分、不太容易做到。",
+      "zh": "理想的话他们希望你 11 号入职——有可能吗，还是有点强人所难？",
+      "reply": "It's a bit of a big ask, sorry. I've got four weeks' notice, so the first of February would work."
+    },
+    {
+      "en": "No pressure, but if you could flick it back signed by COB Wednesdee, that'd be ace.",
+      "sound": "flick it back = 签好发回来；COB = close of business 下班前；Wednesdee = Wednesday；ace = 太好了。",
+      "zh": "不催你，但如果能在周三下班前签好发回来，那就太好了。",
+      "reply": "No worries, I'll read through it and get it back to you by Wednesday."
+    }
+  ],
+  "speech": {
+    "topic": "接受一份新工作之前，我会考虑哪些事情",
+    "paragraphs": [
+      "When I get a job offer, I feel excited, but I try not to say yes straight away. A new job is a big change for me and my family, so I like to think about a few things first.",
+      "The first thing is the money. I always check whether the salary is plus super or inclusive of super, because the difference can be quite big. I also do some research before the call, so I know the normal salary range for the role. If the offer is a bit low, I politely ask if there is any wiggle room. I explain my reasons, like my experience and the skills I can bring to the team. Most of the time, people are happy to talk about it.",
+      "The second thing is time. I have a four-week notice period, and I don't want to leave my current team in a difficult spot. So I am honest about when I can start. I never hand in my notice until I have signed the written contract.",
+      "The third thing is the job itself. I want to know about the team, the probation period, and whether I can work from home some days. As a parent, flexible hours are really important to me, because I need to do school pick-ups.",
+      "Finally, I ask for everything in writing, and I read the offer letter carefully before I sign it. In the past, I was too shy to ask questions about money. Now I know that asking questions is normal and professional, and it helps me start a new job with a clear head."
+    ],
+    "zh": "拿到 offer 时我很兴奋，但不会马上答应，因为换工作对我和家人都是大事。首先是钱：我会确认年薪是否含 super，事先查好这个岗位的正常薪资范围，如果报价偏低就礼貌地问有没有商量余地，并说明我的经验和能带来的价值。其次是时间：我有四周通知期，不想让现在的团队为难，所以会如实说明何时能入职，而且没签书面合同前绝不辞职。第三是工作本身：团队情况、试用期、能否部分在家办公——作为家长，灵活时间对我很重要。最后，我要求所有内容书面确认，签字前仔细读。以前我不好意思谈钱，现在我知道提问是正常、专业的做法。",
+    "patterns": [
+      {"en": "Just to confirm, is that ___ plus super or inclusive?", "zh": "确认数字是否含养老金：填年薪数字"},
+      {"en": "Is there any wiggle room on the ___?", "zh": "询问某项条件能否商量：salary / start date / days in the office"},
+      {"en": "Based on my experience with ___, I was hoping for something closer to ___.", "zh": "给出理由再提期望：经验/项目 + 目标数字"},
+      {"en": "I've got a ___ notice period, so ___ would be more realistic.", "zh": "说明通知期并提出可行的入职日期"}
+    ]
+  },
+  "dialogue": {
+    "other": {"name": "Natalie", "role": "大学招聘顾问（HR）", "voice": "f"},
+    "lines": [
+      {"s": "o", "en": "Hiya, is that Amy? It's Natalie from the uni's recruitment team. Is now an alright time? I know it's that dead week between Christmas and New Year.", "zh": "嗨，是 Amy 吗？我是大学招聘组的 Natalie。现在方便吗？我知道这是圣诞到新年之间没人干活的那一周。"},
+      {"s": "y", "en": "Hi Natalie! Yes, now's perfect. I'm at home on leave, so it's nice and quiet here.", "zh": "嗨 Natalie！现在正好方便。我在家休假，挺安静的。"},
+      {"s": "o", "en": "Lovely. Well, I won't keep you in suspense. Your referees came back glowing, Andrew's keen to get you on board, so I'm ringing to make you a verbal offer for the BA role. Congrats!", "zh": "太好了。那我就不卖关子了。你的推荐人反馈特别好，Andrew 很想让你加入，所以我打来正式给你 BA 岗位的口头 offer。恭喜！"},
+      {"s": "y", "en": "Oh, wow, that's fantastic news! Thank you so much. Could you run me through the details?", "zh": "哇，太好了！非常感谢。能给我讲讲具体条件吗？"},
+      {"s": "o", "en": "Course. So it's the twelve-month fixed-term we talked about, with a view to extending. We're lookin' at one-oh-eight base, plus super, and super's seventeen per cent with us, which is a nice little bonus. There's a six-month probation, three days on campus, two from home. Pretty standard stuff.", "zh": "当然。就是之前说的 12 个月固定期限合同，之后有望续约。底薪十万八，另加 super，我们这儿 super 是 17%，算个小福利。试用期六个月，三天在校园、两天在家。都挺常规的。"},
+      {"s": "y", "en": "Sorry, could you say the salary part again a bit slower? Just to confirm, that's a hundred and eight thousand, plus seventeen per cent super on top?", "zh": "不好意思，薪资那部分能说慢一点再说一遍吗？确认一下，是十万八千，另外再加 17% 的 super？"},
+      {"s": "o", "en": "Yep, spot on. One hundred and eight thousand base, and the super goes on top of that.", "zh": "对，完全正确。底薪十万八，super 另外加。"},
+      {"s": "y", "en": "Thanks. I'm really excited about the role. But to be honest, I was hoping for something closer to one-fifteen. With my experience in payroll and finance systems, I think I can hit the ground running. Is there any wiggle room on the salary?", "zh": "谢谢。我对这个岗位真的很期待。不过说实话，我原本希望接近十一万五。凭我在薪酬和财务系统方面的经验，我觉得能很快上手。薪资方面还有商量余地吗？"},
+      {"s": "o", "en": "Yeah, look, I thought you might ask. I had a chat to Andrew before I rang. There's a bit of wiggle room, but not heaps, to be honest. One-fifteen's the top of the band, and they usually keep that for internal people who've been around a while.", "zh": "嗯，说实话，我就猜你会问。打电话前我和 Andrew 聊过。有一点余地，但不多。十一万五是这个级别的上限，一般留给在这儿干了挺久的内部员工。"},
+      {"s": "y", "en": "That makes sense. Could we meet somewhere in the middle? Would one-twelve be possible?", "zh": "可以理解。那我们能各让一步吗？十一万二可以吗？"},
+      {"s": "o", "en": "Mm, I reckon I can get one-twelve over the line. He did say he didn't want to lose you over a few grand. Leave it with me, but let's pencil in one-twelve.", "zh": "嗯，我觉得十一万二能谈下来。他确实说过不想为了几千块失去你。交给我吧，我们先暂定十一万二。"},
+      {"s": "y", "en": "That would be great. Thank you, I really appreciate it.", "zh": "那太好了。谢谢，真的很感激。"},
+      {"s": "o", "en": "No worries at all. Now, the other thing. Ideally the team'd love you to start on the eleventh, 'cause they've got a big piece of work kicking off. Any chance of that, or is that a big ask?", "zh": "完全没问题。还有一件事。理想情况下团队希望你 11 号入职，因为有个大项目要启动。有可能吗，还是有点强人所难？"},
+      {"s": "y", "en": "Sorry, do you mean Monday the eleventh of January?", "zh": "不好意思，您是说 1 月 11 日周一吗？"},
+      {"s": "o", "en": "Yeah, that's the one. Monday the eleventh.", "zh": "对，就是那天。11 号周一。"},
+      {"s": "y", "en": "I'm afraid that's a bit too soon. I've got a four-week notice period, and my office is closed until the fourth. I don't want to leave my current team in the lurch. So Monday the first of February would be more realistic.", "zh": "恐怕太早了。我有四周通知期，而且我们办公室 4 号才开门。我不想把现在的团队撂下不管。所以 2 月 1 日周一会比较现实。"},
+      {"s": "o", "en": "Fair enough, that's totally reasonable. Andrew'll be fine with that, he'd rather wait for the right person. First of Feb it is.", "zh": "合情合理，完全没问题。Andrew 会同意的，他宁愿等合适的人。那就定 2 月 1 日。"},
+      {"s": "y", "en": "Great. And what happens next? Should I wait for something in writing before I hand in my notice?", "zh": "好的。那接下来呢？我是不是应该等收到书面文件再递辞呈？"},
+      {"s": "o", "en": "Yeah, definitely, don't resign off the back of a phone call. I'll get the offer letter updated with the new figure and flick it through this arvo for you to e-sign. No pressure, but if you could get it back to me by COB Wednesdee, that'd be ace.", "zh": "对，一定要等。别光凭一个电话就辞职。我会把新的薪资数字改进录用信，今天下午发给你电子签名。不催你，但如果能在周三下班前签好发回来，那就太好了。"},
+      {"s": "y", "en": "Sorry, COB Wednesday, so by five o'clock on Wednesday?", "zh": "不好意思，COB Wednesday，是指周三五点前吗？"},
+      {"s": "o", "en": "Yep, five-ish is fine. Oh, and there's a national police check, it's all online. There'll be a link in the email, takes about ten minutes, and the uni covers the cost.", "zh": "对，五点左右就行。哦，还有一个全国无犯罪记录核查，全在网上做。邮件里有链接，大概十分钟，费用学校出。"},
+      {"s": "y", "en": "Perfect. Could you also put the hybrid arrangement in the letter, the three days on campus and two from home?", "zh": "好的。能不能把混合办公的安排也写进信里，就是三天在校园、两天在家？"},
+      {"s": "o", "en": "Good thinking. I'll pop that in. Anything else you wanna run past me?", "zh": "想得周到。我会写进去。还有别的想跟我确认的吗？"},
+      {"s": "y", "en": "No, I think that's everything. Thank you so much, Natalie. I'll look out for your email this afternoon.", "zh": "没有了，应该都说清楚了。非常感谢你，Natalie。我下午留意你的邮件。"},
+      {"s": "o", "en": "My pleasure. Enjoy the rest of your break, and welcome aboard! Give us a bell if anything comes up.", "zh": "不客气。好好享受剩下的假期，欢迎加入！有任何问题给我打电话。"}
+    ]
+  },
+  "rescue": [
+    {"en": "Sorry, could you repeat the numbers a bit slower? I'd like to write them down.", "zh": "不好意思，能把数字慢一点再说一遍吗？我想记下来。"},
+    {"en": "Just to confirm, is that plus super or inclusive of super?", "zh": "确认一下，是另加 super 还是含 super？"},
+    {"en": "Could you send all of that through in writing, please?", "zh": "能把这些都书面发给我吗？"},
+    {"en": "I'm really keen, but could I have a day or two to think it over?", "zh": "我很想接受，但能给我一两天考虑一下吗？"},
+    {"en": "Sorry, what does COB mean exactly? What time is the deadline?", "zh": "不好意思，COB 具体是什么意思？截止时间是几点？"}
+  ],
+  "checklist": [
+    "我能听懂 one-oh-eight、one-twelve 这种年薪说法，并确认是 plus super 还是 inclusive",
+    "我能先表达高兴和感谢，再用理由礼貌地问 Is there any wiggle room?",
+    "我能提出折中方案：Could we meet somewhere in the middle?",
+    "我能说明四周通知期，并提出一个现实的入职日期",
+    "我至少礼貌追问了两次（数字、日期、COB 的意思）",
+    "我确认了书面 offer 何时发、何时签回、还有哪些入职手续，并要求把混合办公写进合同"
+  ]
+}
