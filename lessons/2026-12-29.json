@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "category": "孩子学校/幼儿园",
+  "title": "打给校服店订孩子新学期校服和帽子",
+  "titleEn": "Ordering school uniforms for the new year over the phone",
+  "scene": [
+    "学校放暑假了，7 岁的女儿明年上 Year 2，去年的校服明显短了、帽子也找不到了。学校指定的校服由附近一家校服专卖店（Prospect Schoolwear，虚构）供应。你想避开一月开学前的抢购高峰，现在就打电话过去订。接电话的是店员 Deb——她很热情，但说话快，满嘴校服店的行话，比如 skort、size up、back-order、click and collect。",
+    "你的目标：①说清孩子的年级和大概身高，让 Deb 帮你判断尺码，问要不要买大一号；②订好夏季校服（polo 衫、skort/短裤）和宽檐帽，问清哪些缺货、什么时候到货；③问清价格、取货方式和时间、不合身能不能换，最后请她短信或邮件确认订单。"
+  ],
+  "facts": [
+    {
+      "k": "Who",
+      "v": "校服店店员 Deb（Prospect Schoolwear，虚构）"
+    },
+    {
+      "k": "Order",
+      "v": "2 件 polo 衫、2 条 skort、1 顶宽檐帽，名字贴另买"
+    },
+    {
+      "k": "Pick-up",
+      "v": "1 月 6 日起到店取货（click and collect），1 月中旬人最多"
+    },
+    {
+      "k": "Phone",
+      "v": "你的电话 0491 570 314（虚构）"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "go a size up",
+      "zh": "买大一号",
+      "ex": "I'd go a size up so she's got room to grow."
+    },
+    {
+      "en": "room to grow",
+      "zh": "（衣服）留有长个子的余量",
+      "ex": "A size eight gives her a bit of room to grow."
+    },
+    {
+      "en": "skort",
+      "zh": "裙裤（外面是裙子、里面是短裤）",
+      "ex": "Most girls wear the skort in summer."
+    },
+    {
+      "en": "broad-brimmed hat",
+      "zh": "宽檐帽（学校夏天要求戴）",
+      "ex": "The school only allows the broad-brimmed hat, not caps."
+    },
+    {
+      "en": "No hat, no play",
+      "zh": "不戴帽子就不能出去玩（澳洲学校防晒规定）",
+      "ex": "It's no hat, no play from Term 1, so she'll need one."
+    },
+    {
+      "en": "out of stock / sold out",
+      "zh": "缺货 / 卖完了",
+      "ex": "We're out of stock in the size six polos."
+    },
+    {
+      "en": "on back-order",
+      "zh": "已向厂家补订、等到货",
+      "ex": "The jumpers are on back-order till February."
+    },
+    {
+      "en": "click and collect",
+      "zh": "网上/电话下单、到店自取",
+      "ex": "I'll pop it through as click and collect."
+    },
+    {
+      "en": "the January rush",
+      "zh": "一月开学前的购买高峰",
+      "ex": "You've beaten the January rush by calling now."
+    },
+    {
+      "en": "unworn with the tags on",
+      "zh": "没穿过、吊牌还在（退换条件）",
+      "ex": "You can swap it if it's unworn with the tags on."
+    },
+    {
+      "en": "pre-loved / second-hand",
+      "zh": "二手的（pre-loved 更客气）",
+      "ex": "The school runs a pre-loved uniform rack."
+    },
+    {
+      "en": "iron-on name labels",
+      "zh": "熨烫式名字贴",
+      "ex": "Pop iron-on name labels on everything, or it'll walk."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Prospect Schoolwear, Deb speakin', how can I help ya?",
+      "sound": "speakin' 吞掉 g；help ya＝help you。店名 + 名字 + speaking 是接电话标准开场。",
+      "zh": "Prospect 校服店，我是 Deb，有什么能帮你？",
+      "reply": "Hi Deb, I'd like to order some summer uniform for my daughter for next year."
+    },
+    {
+      "en": "No worries. What year's she goin' into, and roughly how tall is she — just ballpark?",
+      "sound": "What year's 是 What year is；goin' into＝要升入；ballpark＝大概数字就行。",
+      "zh": "没问题。她明年上几年级，大概多高——说个大概就行？",
+      "reply": "She's going into Year 2, and she's about a hundred and twenty-five centimetres."
+    },
+    {
+      "en": "Honestly, I'd go a size up — they shoot up over the year and you don't wanna be back here by June.",
+      "sound": "go a size up＝买大一号；shoot up＝个子猛长；wanna＝want to；by June 读得很快，意思是\"不到六月\"。",
+      "zh": "说实话，我建议买大一号——孩子一年里长得很快，你也不想到六月又得来买。",
+      "reply": "That makes sense. So a size eight instead of a six?"
+    },
+    {
+      "en": "The polos are fine, but the hats in medium are on back-order — should be in first week of Jan, fingers crossed.",
+      "sound": "on back-order＝补货中；first week of Jan 的 Jan 读 \"Jan\"（January 缩写）；fingers crossed＝但愿如此，说明不保证。",
+      "zh": "polo 衫没问题，但中号帽子在补货——应该一月第一周到，但愿吧。",
+      "reply": "Just to confirm, the hat might not be here until early January?"
+    },
+    {
+      "en": "If it doesn't fit, bring it back unworn with the tags on and we'll swap it, no dramas — but no refunds on change of mind.",
+      "sound": "unworn with the tags on 是退换条件；swap it＝换；no dramas＝没问题；but 后面是限制：改主意不退款。",
+      "zh": "不合身就拿回来，没穿过、吊牌在，我们给你换，没问题——但改主意不退款。",
+      "reply": "Okay, so I can exchange it, but not get my money back. Got it."
+    },
+    {
+      "en": "I'll pop it through as click and collect and flick you a text when it's ready to grab.",
+      "sound": "pop it through＝（在系统里）下单；flick you a text＝给你发短信；ready to grab＝可以来拿了。",
+      "zh": "我帮你下成到店自取的订单，好了就给你发短信来拿。",
+      "reply": "Perfect, thank you. Could you text me the order number as well?"
+    }
+  ],
+  "speech": {
+    "topic": "我对澳洲学校穿校服的看法",
+    "paragraphs": [
+      "Today I'd like to talk about school uniforms in Australia. When my daughter started school here, I was surprised by how simple the uniform is. In summer, she wears a polo shirt, a skort or shorts, and a big hat. In winter, she adds a jumper and long pants. That's pretty much it.",
+      "I think uniforms make mornings much easier. We don't argue about what to wear, and I don't have to worry about her clothes getting dirty at school. Kids here play outside a lot, so comfortable clothes are really important. I also like that nobody can tell who has expensive clothes and who doesn't. Everyone looks the same, and that feels fair.",
+      "The hat rule was new for me. In Australia, the sun is very strong, so most schools have a \"no hat, no play\" rule. If a child forgets their hat, they have to stay in the shade at lunchtime. At first I thought it was too strict, but now I think it's a good habit for life.",
+      "There are a few downsides. Uniforms aren't cheap, and kids grow fast, so we usually buy one size up. Things also go missing all the time. My tip is to put name labels on everything and check the lost property box every few weeks. Some schools also sell pre-loved uniforms, which is great for saving money.",
+      "Overall, I'm a big fan of school uniforms. They save time, they're practical, and they help kids feel part of the school community."
+    ],
+    "zh": "我想聊聊澳洲的学校校服。女儿刚上学时，我很惊讶校服这么简单：夏天是 polo 衫、裙裤或短裤和一顶大帽子，冬天加毛衣和长裤。校服让早上轻松很多，不用为穿什么吵架，也不怕衣服在学校弄脏；大家穿一样，也显得公平。\"不戴帽子不能玩\"的规定一开始让我觉得太严，现在觉得是受益终身的好习惯。缺点是校服不便宜、孩子长得快，通常买大一号，而且东西老是丢——我的建议是都贴上名字，定期去失物招领箱看看，也可以买学校的二手校服。总的来说，我很支持校服：省时间、实用，还让孩子有归属感。",
+    "patterns": [
+      {
+        "en": "I was surprised by how ___ the ___ is.",
+        "zh": "我很惊讶……这么……（表达第一印象）"
+      },
+      {
+        "en": "At first I thought ___, but now I think ___.",
+        "zh": "一开始我觉得……，现在我觉得……（讲看法的变化）"
+      },
+      {
+        "en": "There are a few downsides. ___, and ___.",
+        "zh": "也有几个缺点：……，还有……"
+      },
+      {
+        "en": "My tip is to ___.",
+        "zh": "我的建议是……"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Deb",
+      "role": "校服店店员",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Prospect Schoolwear, Deb speakin', how can I help ya?",
+        "zh": "Prospect 校服店，我是 Deb，有什么能帮你？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Deb. I'd like to order some summer uniform for my daughter for next year, if that's possible over the phone.",
+        "zh": "你好 Deb。我想给女儿订明年的夏季校服，不知道能不能电话下单。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, course you can. Good on ya for gettin' in early — you've beaten the January rush. Once mid-Jan hits, this place is an absolute zoo. Which school is she at?",
+        "zh": "当然可以。你挺有先见之明，提早来了——躲过了一月的高峰。一到一月中旬，这里简直跟动物园一样乱。她在哪所学校？"
+      },
+      {
+        "s": "y",
+        "en": "Prospect Primary. She's going into Year 2.",
+        "zh": "Prospect 小学。她明年上 Year 2。"
+      },
+      {
+        "s": "o",
+        "en": "Lovely. And roughly how tall is she — just ballpark? And what size is she in at the moment?",
+        "zh": "好的。她大概多高——说个大概？现在穿几号？"
+      },
+      {
+        "s": "y",
+        "en": "She's about a hundred and twenty-five centimetres. She's in a size six, but it's getting a bit short.",
+        "zh": "大概 125 厘米。现在穿 6 号，但已经有点短了。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, honestly, I'd go a size up. They shoot up over the year, and you don't wanna be back here by June. An eight'll be a bit roomy now, but she'll grow into it.",
+        "zh": "嗯，说实话我建议买大一号。孩子一年里长得飞快，你也不想到六月又来买。8 号现在会有点宽，但她会长到合身的。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? Did you say a size eight?",
+        "zh": "不好意思，能稍微说慢一点再说一遍吗？你是说 8 号吗？"
+      },
+      {
+        "s": "o",
+        "en": "Sorry, love, I do rattle on. Yep — size eight. Gives her a bit of room to grow.",
+        "zh": "抱歉亲爱的，我说话太快了。对——8 号，给她留点长个子的余量。"
+      },
+      {
+        "s": "y",
+        "en": "Great. Then I'd like two polo shirts and two skorts in a size eight, please.",
+        "zh": "好的。那我要两件 8 号 polo 衫和两条 8 号裙裤。"
+      },
+      {
+        "s": "o",
+        "en": "Easy. The polos are twenty-four ninety-five each, and the skorts are twenty-nine. Is she right for a hat? It's no hat, no play from day one, and they're pretty strict about it.",
+        "zh": "没问题。polo 衫一件 24.95，裙裤 29 块。她帽子够用吗？从开学第一天就是\"不戴帽子不能玩\"，学校挺严的。"
+      },
+      {
+        "s": "y",
+        "en": "Actually, she lost her hat last term, so I'll need a new one too.",
+        "zh": "其实她上学期把帽子弄丢了，所以也要一顶新的。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, classic. Okay, so the broad-brimmed ones in medium are on back-order at the mo. Should be in first week of Jan, fingers crossed, but I can't promise.",
+        "zh": "啊，常有的事。好，中号宽檐帽现在在补货。应该一月第一周到，但愿吧，我不敢保证。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean the hat might not arrive until early January, but it should be here before school starts?",
+        "zh": "跟你确认一下，你是说帽子可能一月初才到，但开学前应该能到？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. Worst case, I'll hold the rest of your order till it lands, or you can grab the polos and skorts now and come back for the hat. Up to you.",
+        "zh": "没错。最坏的情况，我把你其余的东西先留着等帽子到，或者你先来拿 polo 衫和裙裤，帽子以后再来拿。你决定。"
+      },
+      {
+        "s": "y",
+        "en": "I think I'll wait and pick everything up together. What happens if something doesn't fit?",
+        "zh": "我想等一等，一次全拿。要是有东西不合身怎么办？"
+      },
+      {
+        "s": "o",
+        "en": "Just bring it back unworn with the tags on and we'll swap it, no dramas. We don't do refunds on change of mind, though. Oh, and pop iron-on name labels on everything, or it'll walk. Lost property's a black hole.",
+        "zh": "拿回来就行，没穿过、吊牌还在，我们就给你换，没问题。不过改主意不退款。哦对了，所有东西都烫上名字贴，不然会\"自己长腿跑掉\"。失物招领就是个无底洞。"
+      },
+      {
+        "s": "y",
+        "en": "Good tip, thanks. Do you sell the name labels as well?",
+        "zh": "好建议，谢谢。你们也卖名字贴吗？"
+      },
+      {
+        "s": "o",
+        "en": "We don't, sorry — most people order 'em online. Righto, so that's two polos, two skorts and a medium hat. All up, that's a hundred and twenty-four eighty. You can pay over the phone now or when you pick up.",
+        "zh": "我们不卖，抱歉——大部分人在网上订。好，那就是两件 polo、两条裙裤和一顶中号帽子。一共 124.80。可以现在电话付款，也可以取货时付。"
+      },
+      {
+        "s": "y",
+        "en": "I'll pay when I pick up, please. Sorry, was that one twenty-four eighty?",
+        "zh": "我取货时付吧。不好意思，是 124.80 吗？"
+      },
+      {
+        "s": "o",
+        "en": "That's the one. I'll pop it through as click and collect under your mobile number. What's the best number for ya?",
+        "zh": "对。我帮你下成到店自取，用你的手机号登记。你最方便的号码是多少？"
+      },
+      {
+        "s": "y",
+        "en": "It's 0491 570 314. Could you text me the order number, please?",
+        "zh": "0491 570 314。能把订单号短信发给我吗？"
+      },
+      {
+        "s": "o",
+        "en": "Will do. I'll flick you a text with the order number now, and another one when it's all ready to grab. We're open from the sixth of Jan, nine till four.",
+        "zh": "好的。我现在先发订单号给你，等东西齐了再发一条通知你来拿。我们一月六号开门，九点到四点。"
+      },
+      {
+        "s": "y",
+        "en": "Perfect. Thanks so much for your help, Deb. Have a good New Year.",
+        "zh": "太好了。非常感谢你的帮助，Deb。新年快乐。"
+      },
+      {
+        "s": "o",
+        "en": "You too, love. Enjoy the rest of the hols!",
+        "zh": "你也是，亲爱的。好好享受剩下的假期！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再说一遍吗？"
+    },
+    {
+      "en": "Sorry, did you say a size six or a size eight?",
+      "zh": "不好意思，你说的是 6 号还是 8 号？"
+    },
+    {
+      "en": "Could you spell the name of that item for me?",
+      "zh": "能把那件东西的名字拼给我吗？"
+    },
+    {
+      "en": "Just to confirm, the total is ___, and I pay when I pick up?",
+      "zh": "确认一下，总价是……，取货时付款，对吗？"
+    },
+    {
+      "en": "Could you text me the order details, please?",
+      "zh": "能把订单详情短信发给我吗？"
+    }
+  ],
+  "checklist": [
+    "我能说清孩子明年上几年级、大概身高和现在的尺码",
+    "我听懂了 go a size up / room to grow，并能决定要不要买大一号",
+    "我听懂了 on back-order 和 fingers crossed 的意思（补货中、不保证到货时间）",
+    "我问清了退换条件：unworn with the tags on 可以换，change of mind 不退款",
+    "我在对话中至少礼貌追问了 2 次（请对方放慢、确认尺码或总价）",
+    "我请对方用短信确认了订单号和取货时间"
+  ]
+}
