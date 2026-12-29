@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "category": "保险/医疗",
+  "title": "孩子游泳后耳朵疼，打护士热线咨询",
+  "titleEn": "Calling a nurse health line about your child's sore ear",
+  "scene": [
+    "圣诞到新年之间，你常去的家庭诊所放假关门到 1 月 5 日。7 岁的女儿这几天天天去海边和泳池玩水，昨晚开始说右耳朵疼，早上起来耳朵碰一下就喊疼，还有点低烧。你不确定要不要去急诊，于是打了澳洲的免费健康热线 healthdirect（1800 022 222），接电话的是注册护士 Lisa。她会先问很多问题来判断轻重（triage），语速快，还会用很多医疗口语，比如 swimmer's ear、discharge、keep an eye on、after-hours GP。",
+    "你的目标：①说清孩子的年龄、症状和开始的时间，回答护士的问题；②听懂她的判断：需不需要看医生、多快要看、去哪里看（after-hours GP、telehealth 还是急诊）；③问清在家怎么护理、出现哪些情况要马上去急诊，最后请她把建议发短信给你。"
+  ],
+  "facts": [
+    {
+      "k": "Who",
+      "v": "healthdirect 注册护士 Lisa（热线 1800 022 222，24 小时免费）"
+    },
+    {
+      "k": "Symptoms",
+      "v": "女儿 7 岁，右耳疼一晚，低烧约 37.8°C，没有流脓，听力正常"
+    },
+    {
+      "k": "Advice",
+      "v": "24 小时内看医生（after-hours GP 或 telehealth），耳朵保持干燥"
+    },
+    {
+      "k": "Phone",
+      "v": "你的电话 0491 570 226（虚构）"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "a nurse on call / health line",
+      "zh": "值班护士 / 健康咨询热线",
+      "ex": "The clinic's shut, so I rang the health line to speak to a nurse."
+    },
+    {
+      "en": "sore ear / earache",
+      "zh": "耳朵疼",
+      "ex": "She woke up in the night with a really sore ear."
+    },
+    {
+      "en": "swimmer's ear",
+      "zh": "外耳道炎（游泳后进水引起，俗称游泳耳）",
+      "ex": "It sounds like swimmer's ear from all that time in the pool."
+    },
+    {
+      "en": "discharge / anything coming out",
+      "zh": "（耳朵）流出的液体、分泌物",
+      "ex": "Is there any discharge or anything coming out of the ear?"
+    },
+    {
+      "en": "a temp / run a temperature",
+      "zh": "发烧",
+      "ex": "She's running a bit of a temp, about thirty-seven point eight."
+    },
+    {
+      "en": "tender to touch",
+      "zh": "一碰就疼",
+      "ex": "The outside of her ear is tender to touch."
+    },
+    {
+      "en": "pain relief",
+      "zh": "止痛药（如 Panadol、Nurofen）",
+      "ex": "Have you given her any pain relief this morning?"
+    },
+    {
+      "en": "within 24 hours",
+      "zh": "24 小时以内",
+      "ex": "I'd recommend she sees a doctor within 24 hours."
+    },
+    {
+      "en": "after-hours GP / home visit",
+      "zh": "下班后/假期的全科医生 / 上门看诊",
+      "ex": "There's an after-hours GP that does home visits in your area."
+    },
+    {
+      "en": "telehealth appointment",
+      "zh": "视频或电话看诊",
+      "ex": "A telehealth appointment might be quicker over the holidays."
+    },
+    {
+      "en": "keep an eye on",
+      "zh": "留意观察",
+      "ex": "Keep an eye on her temperature through the day."
+    },
+    {
+      "en": "go straight to ED",
+      "zh": "直接去急诊（ED＝Emergency Department）",
+      "ex": "If she gets very drowsy, go straight to ED."
+    }
+  ],
+  "listening": [
+    {
+      "en": "You're through to healthdirect, my name's Lisa, I'm a registered nurse. Is this an emergency?",
+      "sound": "You're through to＝你接通的是……；registered nurse 连读成 \"rejistid-nurse\"。护士第一句一定先问是不是紧急情况。",
+      "zh": "这里是 healthdirect，我叫 Lisa，是注册护士。请问是紧急情况吗？",
+      "reply": "No, I don't think so. I'm calling about my daughter — she's got a sore ear."
+    },
+    {
+      "en": "Righto, before we get into it, can I grab her name, date of birth and a postcode?",
+      "sound": "Righto＝好的；get into it＝开始说正事；grab＝记下、要一下（不是\"抓\"）。",
+      "zh": "好的，开始之前，能告诉我她的名字、出生日期和邮编吗？",
+      "reply": "Sure. Her name's Mia, she was born on the fourteenth of March 2019, and the postcode is 5082."
+    },
+    {
+      "en": "Any discharge, any gunk comin' out of the ear, and how's her hearing — is she sayin' it sounds muffled?",
+      "sound": "gunk＝黏糊糊的东西；comin'/sayin' 吞 g；muffled＝闷闷的、像隔着东西。这句一连问了三个问题，可以一个一个答。",
+      "zh": "耳朵有没有流东西出来？听力怎么样——她有没有说声音闷闷的？",
+      "reply": "No discharge that I can see. Her hearing seems fine, she hasn't said it's muffled."
+    },
+    {
+      "en": "Does it hurt more if you give the outer bit of the ear a gentle tug?",
+      "sound": "outer bit＝外面那部分；give it a gentle tug＝轻轻拉一下。护士用这个判断是不是外耳道炎。",
+      "zh": "你轻轻拉一下她的外耳，会不会更疼？",
+      "reply": "Yes, she screamed when I touched it this morning."
+    },
+    {
+      "en": "So what I'd recommend is she sees a GP within twenty-four hours — not tonight, but sooner rather than later.",
+      "sound": "what I'd recommend is＝我的建议是；sooner rather than later＝越早越好，语速常很快。关键信息是 within twenty-four hours。",
+      "zh": "我的建议是她在 24 小时内看全科医生——不用今晚，但越早越好。",
+      "reply": "Okay, within 24 hours. But our clinic's closed until the fifth — where can we go?"
+    },
+    {
+      "en": "In the meantime, keep it nice and dry — no swimmin', and pop a bit of cotton wool with Vaseline in when she's in the shower.",
+      "sound": "in the meantime＝在这期间；nice and dry＝保持干燥（nice and 只是加强语气）；pop … in＝放进去；cotton wool＝棉球。",
+      "zh": "在这期间，耳朵要保持干燥——不要游泳，洗澡时塞一点抹了凡士林的棉球。",
+      "reply": "Got it. No swimming for now. How long should she stay out of the water?"
+    }
+  ],
+  "speech": {
+    "topic": "讲一次在澳洲孩子生病、你打电话求助的经历",
+    "paragraphs": [
+      "I'd like to talk about a time my daughter got sick during the Christmas holidays. It was a hot week, and she spent almost every day at the beach or the pool. One night she woke up crying because her ear really hurt. In the morning she had a small temperature, and she didn't want me to touch her ear at all.",
+      "The hard part was that our GP clinic was closed until January. I didn't know if it was serious enough for the emergency department. Then a friend told me about the free nurse health line. I was a bit nervous, because medical words on the phone are hard for me, and nurses often speak very fast.",
+      "The nurse was really kind. She asked me lots of questions, like when the pain started, whether anything was coming out of the ear, and if my daughter had a fever. A couple of times I didn't catch what she said, so I asked her to say it again more slowly. She didn't mind at all.",
+      "In the end, she said it was probably swimmer's ear. She told me to see a doctor within twenty-four hours, to keep the ear dry, and to go straight to the hospital if things got worse. She even sent me a text with the advice and some after-hours clinics nearby.",
+      "We got a telehealth appointment that afternoon, and my daughter was much better after a few days. What I learned is that it's okay to ask people to slow down or repeat things. Most people are happy to help, and asking is much better than guessing."
+    ],
+    "zh": "我想讲讲圣诞假期女儿生病的一次经历。那周很热，她几乎每天都去海边或泳池。一天夜里她哭醒说耳朵很疼，早上有点低烧，一碰耳朵就喊疼。难的是诊所放假到一月，我不知道要不要去急诊。朋友告诉我有免费的护士热线。我有点紧张，因为电话里的医疗词很难，护士说话也快。护士很亲切，问了很多问题，比如什么时候开始疼、有没有流东西、有没有发烧。有几次我没听清，就请她放慢再说一遍，她一点也不介意。最后她说可能是游泳耳，让我们 24 小时内看医生、保持耳朵干燥、如果变严重就直接去医院，还把建议和附近的下班后诊所用短信发给我。当天下午我们约到了视频看诊，几天后女儿就好多了。我学到的是：请别人放慢或重复完全没问题，大多数人都愿意帮忙，问清楚总比瞎猜好。",
+    "patterns": [
+      {
+        "en": "One night she woke up ___ because ___.",
+        "zh": "描述症状开始：某天夜里她因为……醒了"
+      },
+      {
+        "en": "I didn't know if it was serious enough for ___.",
+        "zh": "表达犹豫：不确定严重到需不需要……"
+      },
+      {
+        "en": "A couple of times I didn't catch what she said, so I ___.",
+        "zh": "讲自己怎么应对听不懂"
+      },
+      {
+        "en": "What I learned is that ___.",
+        "zh": "收尾总结：我学到的是……"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Lisa",
+      "role": "健康热线注册护士",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Hi, you're through to healthdirect, my name's Lisa, I'm a registered nurse. Before we start, is this an emergency?",
+        "zh": "你好，这里是 healthdirect，我叫 Lisa，是注册护士。开始前先问一下，是紧急情况吗？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Lisa. No, I don't think it's an emergency. I'm calling about my daughter. She's got a really sore ear.",
+        "zh": "你好 Lisa。不，我觉得不算紧急。我是为我女儿打的，她耳朵很疼。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, poor thing. Righto, can I just grab her first name, date of birth and your postcode?",
+        "zh": "哎呀，可怜的孩子。好的，能告诉我她的名字、出生日期和你们的邮编吗？"
+      },
+      {
+        "s": "y",
+        "en": "Her name's Mia, M-I-A. She was born on the fourteenth of March 2019, so she's seven. Our postcode is 5082.",
+        "zh": "她叫 Mia，M-I-A。2019 年 3 月 14 日出生，七岁。我们的邮编是 5082。"
+      },
+      {
+        "s": "o",
+        "en": "Lovely, thanks. So tell me what's been goin' on. When did the ear start botherin' her?",
+        "zh": "好的，谢谢。说说是什么情况吧。她的耳朵什么时候开始不舒服的？"
+      },
+      {
+        "s": "y",
+        "en": "Last night, around eleven. She woke up crying. It's her right ear. She's been at the beach and the pool nearly every day this week.",
+        "zh": "昨晚十一点左右，她哭醒了。是右耳。这周她几乎每天都去海边和泳池。"
+      },
+      {
+        "s": "o",
+        "en": "Okay. Any discharge, any gunk comin' out of the ear, and how's her hearing on that side — is she sayin' it sounds a bit muffled?",
+        "zh": "好。耳朵有没有流东西、黏糊糊的出来？那边听力怎么样——她有没有说声音有点闷？"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? I didn't catch the word after \"any\".",
+        "zh": "抱歉，能说慢一点再说一遍吗？我没听清 any 后面那个词。"
+      },
+      {
+        "s": "o",
+        "en": "No worries. Is anything coming out of her ear, like liquid or pus? And can she hear normally, or does it sound blocked?",
+        "zh": "没关系。她耳朵有没有流出东西，比如液体或脓？她能正常听见吗，还是觉得像被堵住了？"
+      },
+      {
+        "s": "y",
+        "en": "Ah, okay. Nothing's coming out that I can see. And her hearing seems fine. She just says it hurts.",
+        "zh": "哦，明白了。我没看到有东西流出来。听力好像也没问题，她只是说疼。"
+      },
+      {
+        "s": "o",
+        "en": "Good. Has she got a temp? And if you give the outer bit of her ear a gentle tug, does that make it worse?",
+        "zh": "好。她发烧吗？你轻轻拉一下她外耳，会不会更疼？"
+      },
+      {
+        "s": "y",
+        "en": "Her temperature was thirty-seven point eight this morning. And yes, when I touched her ear she screamed. It's very tender.",
+        "zh": "今天早上体温 37.8 度。是的，我一碰她耳朵她就尖叫，碰一下就很疼。"
+      },
+      {
+        "s": "o",
+        "en": "Right. Is she eating and drinking okay, and is she her usual self otherwise — not super drowsy or floppy?",
+        "zh": "嗯。她吃喝正常吗？除此之外精神跟平时一样吗——不会特别昏昏欲睡、软绵绵的吧？"
+      },
+      {
+        "s": "y",
+        "en": "She had a bit of breakfast and she's drinking water. She's watching TV now, so she's okay, just a bit quiet.",
+        "zh": "早餐吃了一点，也在喝水。她现在在看电视，所以还好，就是有点没精神。"
+      },
+      {
+        "s": "o",
+        "en": "Okay, that's reassuring. So from what you're telling me, it sounds a lot like swimmer's ear — that's an infection in the ear canal, very common this time of year. What I'd recommend is she sees a GP within twenty-four hours. Not an emergency, but sooner rather than later, 'cause she might need some drops.",
+        "zh": "好，这让人放心一些。根据你说的，听起来很像游泳耳——就是外耳道感染，每年这个时候很常见。我的建议是她在 24 小时内看全科医生。不算急诊，但越早越好，因为她可能需要滴耳液。"
+      },
+      {
+        "s": "y",
+        "en": "Just to confirm, you mean she doesn't need to go to the hospital, but she should see a doctor by tomorrow? Our regular clinic's closed until the fifth of January, though.",
+        "zh": "确认一下，您的意思是她不用去医院，但最晚明天要看医生？不过我们常去的诊所关门到 1 月 5 日。"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. No dramas, you've got a couple of options. There's an after-hours GP clinic about ten minutes from you, and there's a home-visit service that's bulk billed. Or you could do a telehealth appointment — they can send a script straight to your phone. I'll text you the details.",
+        "zh": "完全正确。没关系，你有几个选择。离你们十分钟左右有一家下班后全科诊所，还有一个上门看诊服务，是 bulk bill 不用付钱的。或者可以约视频看诊——医生能把处方直接发到你手机上。我把详细信息发短信给你。"
+      },
+      {
+        "s": "y",
+        "en": "That's great, thank you. What should I do at home in the meantime?",
+        "zh": "太好了，谢谢。在这期间我在家该怎么做？"
+      },
+      {
+        "s": "o",
+        "en": "Keep the ear nice and dry — no swimmin' for now — and pop a bit of cotton wool with Vaseline in when she showers. You can give her children's paracetamol or ibuprofen for the pain, just follow the dose on the packet for her age and weight.",
+        "zh": "让耳朵保持干燥——暂时别游泳——洗澡时塞一点抹了凡士林的棉球。可以给她吃儿童扑热息痛或布洛芬止痛，按包装上她的年龄和体重的剂量吃就行。"
+      },
+      {
+        "s": "y",
+        "en": "Okay. And when should I take her straight to the hospital?",
+        "zh": "好。那什么情况下要直接带她去医院？"
+      },
+      {
+        "s": "o",
+        "en": "If she gets really drowsy or hard to wake, has a stiff neck, there's swelling or redness behind the ear, or the fever goes over thirty-nine and won't come down — go straight to ED or call triple zero.",
+        "zh": "如果她特别昏睡或叫不醒、脖子发硬、耳朵后面红肿，或者烧到 39 度以上退不下来——直接去急诊或打 000。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, that's a lot of information. Could you send that in the text message as well, please?",
+        "zh": "不好意思，信息有点多。能不能把这些也一起发在短信里？"
+      },
+      {
+        "s": "o",
+        "en": "Absolutely, I'll pop it all in. What's the best mobile number for you?",
+        "zh": "当然，我都放进去。你最方便的手机号是多少？"
+      },
+      {
+        "s": "y",
+        "en": "It's 0491 570 226. Thank you so much, Lisa. You've been really helpful.",
+        "zh": "0491 570 226。太感谢你了 Lisa，你帮了大忙。"
+      },
+      {
+        "s": "o",
+        "en": "My pleasure. Hope Mia's feelin' better soon. Give us a call back any time if you're worried.",
+        "zh": "不客气。希望 Mia 早点好起来。如果担心，随时再打过来。"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "抱歉，能说慢一点再说一遍吗？"
+    },
+    {
+      "en": "Sorry, what does \"discharge\" mean here?",
+      "zh": "抱歉，这里的 discharge 是什么意思？"
+    },
+    {
+      "en": "Just to confirm, you mean she should see a doctor within 24 hours?",
+      "zh": "确认一下，您的意思是她要在 24 小时内看医生？"
+    },
+    {
+      "en": "Could you spell the name of the clinic for me?",
+      "zh": "能帮我拼一下诊所的名字吗？"
+    },
+    {
+      "en": "Could you text me all of that, please? I want to make sure I don't miss anything.",
+      "zh": "能把这些都发短信给我吗？我想确保没有漏掉什么。"
+    }
+  ],
+  "checklist": [
+    "我能用一两句话说清孩子的年龄、哪里不舒服、从什么时候开始",
+    "我能听懂护士问的 discharge、muffled、tender、drowsy 是什么意思并回答",
+    "我听懂了建议是\"24 小时内看医生\"，并能复述确认",
+    "我知道假期诊所关门时可以选 after-hours GP、上门看诊或 telehealth",
+    "我能问出\"什么情况要直接去急诊\"，并请对方用短信发给我",
+    "通话中我至少礼貌地请对方重复或放慢了两次"
+  ]
+}
