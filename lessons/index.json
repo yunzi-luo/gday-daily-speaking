@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "lessons": [
+    {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "category": "社交",
+      "title": "跨年夜下午邻居上门邀请去后院聚会",
+      "titleEn": "Your neighbour invites you over for New Year's Eve"
+    },
     {
       "id": "2026-12-30",
       "date": "2026-12-30",

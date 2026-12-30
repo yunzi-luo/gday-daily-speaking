@@ -1,0 +1,326 @@
+{
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "category": "社交",
+  "title": "跨年夜下午邻居上门邀请去后院聚会",
+  "titleEn": "Your neighbour invites you over for New Year's Eve",
+  "scene": [
+    "12 月 31 日下午，阿德莱德 38 度高温。你正在家收拾，住隔壁的退休邻居 Bev 来敲门。她和老公 Bruce 今晚在后院办一个跨年小聚会，有她的儿女、孙子孙女和几个邻居，想邀请你们一家过去。Bev 很热情，说话像连珠炮，还满嘴澳洲口语：a stinker、yous、the barbie、the telly、littlies、conked out、bring a plate、esky、bathers、thongs。",
+    "你的目标：①听懂几点开始、九点的家庭场烟花和零点烟花怎么安排；②问清要带什么（bring a plate、BYO 是什么意思）、穿什么、孩子要准备什么；③说明孩子睡得早、确认可以提前回家，最后复述一遍确认，并和她闲聊一句新年计划。"
+  ],
+  "facts": [
+    {
+      "k": "Who",
+      "v": "隔壁退休邻居 Bev 和老公 Bruce（16 Wattle Street, Prospect，虚构）"
+    },
+    {
+      "k": "When",
+      "v": "今晚六点半开始烤肉；9 点早场烟花（给小孩）；12 点零点烟花"
+    },
+    {
+      "k": "Bring",
+      "v": "一个菜（沙拉/小吃）、自带饮料、孩子的泳衣和帽子；从侧门进"
+    },
+    {
+      "k": "Dress",
+      "v": "短裤 + 人字拖，很随意"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "sorry to bug you",
+      "zh": "不好意思打扰你",
+      "ex": "Sorry to bug you, have you got a sec?"
+    },
+    {
+      "en": "a stinker",
+      "zh": "大热天、热得要命的一天",
+      "ex": "It's a real stinker today — thirty-eight degrees."
+    },
+    {
+      "en": "a cool change",
+      "zh": "（热浪后）降温、凉风来了",
+      "ex": "There's a cool change coming through tonight."
+    },
+    {
+      "en": "have people round / come over to ours",
+      "zh": "请人来家里 / 来我们家",
+      "ex": "We're having a few people round — come over to ours."
+    },
+    {
+      "en": "fire up the barbie",
+      "zh": "开始烤肉（点燃烤炉）",
+      "ex": "We'll fire up the barbie around half six."
+    },
+    {
+      "en": "see the new year in",
+      "zh": "守岁、熬到零点跨年",
+      "ex": "The adults will stay up and see the new year in."
+    },
+    {
+      "en": "conked out",
+      "zh": "累得睡着了",
+      "ex": "The kids were conked out on the couch by ten."
+    },
+    {
+      "en": "duck home",
+      "zh": "溜回家一下、很快回家",
+      "ex": "We're only next door, so we can duck home whenever."
+    },
+    {
+      "en": "bring a plate",
+      "zh": "带一份吃的来分享（不是带空盘子）",
+      "ex": "If you want to bring a plate, a salad would be lovely."
+    },
+    {
+      "en": "BYO / esky",
+      "zh": "自带酒水 / 便携冰桶",
+      "ex": "It's BYO, so chuck your drinks in the esky."
+    },
+    {
+      "en": "bathers / thongs",
+      "zh": "泳衣 / 人字拖",
+      "ex": "Pack the kids' bathers, and wear thongs — it's casual."
+    },
+    {
+      "en": "I'll let you get on",
+      "zh": "不耽误你了（礼貌结束对话）",
+      "ex": "Anyway, I'll let you get on — see you tonight!"
+    }
+  ],
+  "listening": [
+    {
+      "en": "Ooh, it's a stinker. Thirty-eight, they reckon, but there's a cool change comin' through about tea time.",
+      "sound": "stinker＝热得要命的天；they reckon＝听说、预报说；comin' 吞 g；tea time 在澳洲指晚饭时间（五六点），不是下午茶。",
+      "zh": "哎呀热死了，说是 38 度，不过晚饭前后会降温。",
+      "reply": "Oh, good. I can't wait for the cool change!"
+    },
+    {
+      "en": "What are you lot up to tonight? Got anything on?",
+      "sound": "you lot＝你们（一家人）；up to 连读成 \"upta\"；Got anything on? 省略了 Have you，意思是\"有安排吗\"，on 不是\"穿上\"。",
+      "zh": "你们今晚干嘛？有什么安排吗？",
+      "reply": "Not really, we're just staying home tonight."
+    },
+    {
+      "en": "Why don't yous come over to ours? Nothin' flash.",
+      "sound": "yous＝you 的复数，很口语；ours＝我们家；Nothin' flash＝没什么讲究、不隆重。",
+      "zh": "你们干嘛不来我们家？没什么讲究的。",
+      "reply": "That's so kind of you. We'd love to!"
+    },
+    {
+      "en": "Then the little ones can watch the early fireworks at nine on the telly, and the diehards stay up and see the new year in.",
+      "sound": "little ones / littlies＝小孩；telly＝电视；diehards＝铁杆、熬得住的人；see the new year in＝守到零点。整句很长，抓住 \"nine\" 和 \"midnight\" 两个时间点就行。",
+      "zh": "九点小孩可以看电视上的早场烟花，熬得住的就守到零点跨年。",
+      "reply": "Sorry, so the early fireworks are at nine, and the main ones are at midnight?"
+    },
+    {
+      "en": "If you wanna bring a plate, that'd be lovely. And it's BYO, so chuck whatever you like in the esky.",
+      "sound": "wanna＝want to；that'd＝that would，读 \"thadd\"；BYO 读 \"B-Y-O\"＝Bring Your Own（饮料自带）；chuck＝扔、放。",
+      "zh": "想带个菜来就太好了。饮料自带，随便放进冰桶。",
+      "reply": "Sure, I'll bring a salad and some drinks."
+    },
+    {
+      "en": "Oh, they'll have a ball. Pop their bathers in a bag — they'll be in and out of the paddle pool all arvo.",
+      "sound": "have a ball＝玩得很开心（不是\"有个球\"）；pop … in＝放进去；bathers＝泳衣；paddle pool＝儿童充气水池；arvo＝下午。",
+      "zh": "哦，他们肯定玩疯了。把泳衣装包里——他们会整个下午在水池里进进出出。",
+      "reply": "Great idea. I'll pack their bathers and hats."
+    }
+  ],
+  "speech": {
+    "topic": "我在澳洲怎么过新年 / 我的新年计划",
+    "paragraphs": [
+      "In China, the biggest celebration of the year is Chinese New Year, not the first of January. So when I first moved to Australia, New Year's Eve felt a bit strange to me. It's in the middle of summer, it's often really hot, and people celebrate outside with barbecues, cold drinks and fireworks.",
+      "These days, I really enjoy it. We usually spend the evening with friends or neighbours. The adults chat in the backyard while the kids play in a paddle pool or run around with glow sticks. At nine o'clock, there are early fireworks for families, so the children can watch them before bed. Most of the time, my kids fall asleep before midnight, and so do I!",
+      "I also like the idea of New Year's resolutions. I know a lot of people give up after a week, so I try to keep mine small and realistic. This year, I have three goals. First, I want to practise speaking English for fifteen minutes every day. Second, I want to have a real conversation with at least one new person every week — maybe a neighbour, a parent at school or a colleague. Third, I want to stop saying \"sorry, my English isn't good\". Instead, I'll just say, \"Sorry, could you say that again?\" and keep going.",
+      "For me, the new year is a good time to start again. I don't need to be perfect. I just need to be a little bit better than last year."
+    ],
+    "zh": "在中国，一年里最大的节日是春节，不是 1 月 1 日，所以刚来澳洲时，跨年夜让我觉得有点怪：正值盛夏，经常很热，大家在户外烤肉、喝冷饮、看烟花。现在我很喜欢这样过节，通常和朋友或邻居一起，大人在后院聊天，孩子在充气水池里玩或拿着荧光棒跑来跑去。九点有给家庭看的早场烟花，孩子睡前就能看到，很多时候孩子和我都等不到零点就睡着了。我也喜欢定新年计划，但很多人一周就放弃，所以我尽量定得小而实际。今年我有三个目标：每天练 15 分钟英语口语；每周至少和一个新的人真正聊一次天；不再说\"不好意思我英语不好\"，而是直接说\"能再说一遍吗？\"然后继续聊。新年是重新开始的好时机，我不需要完美，只要比去年好一点点。",
+    "patterns": [
+      {
+        "en": "When I first moved to Australia, ___ felt a bit strange to me.",
+        "zh": "刚来澳洲时，___ 让我觉得有点不习惯。"
+      },
+      {
+        "en": "These days, I really enjoy ___.",
+        "zh": "现在我很喜欢 ___（表示态度变化）。"
+      },
+      {
+        "en": "This year, I have three goals. First, ___. Second, ___. Third, ___.",
+        "zh": "用 First/Second/Third 把要点说清楚。"
+      },
+      {
+        "en": "I don't need to be perfect. I just need to ___.",
+        "zh": "我不需要完美，只需要 ___（收尾句）。"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Bev",
+      "role": "隔壁退休邻居",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Knock knock! Oh, hiya — sorry to bug you, love. I know it's New Year's Eve and everyone's flat out. Have you got a sec?",
+        "zh": "敲敲门！嗨——不好意思打扰你。我知道今天跨年夜大家都忙。你有空说两句吗？"
+      },
+      {
+        "s": "y",
+        "en": "Hi Bev! Of course, no worries. How are you going? It's so hot today, isn't it?",
+        "zh": "嗨 Bev！当然，没事。你好吗？今天好热啊。"
+      },
+      {
+        "s": "o",
+        "en": "Ooh, it's a stinker. Thirty-eight, they reckon, but there's a cool change comin' through about tea time. Anyway, listen — what are you lot up to tonight? Got anything on?",
+        "zh": "哎呀，热死了。说是 38 度，不过傍晚吃饭前后会降温。对了，你们今晚干嘛？有安排吗？"
+      },
+      {
+        "s": "y",
+        "en": "Not really. We were just going to stay home and maybe watch the fireworks on TV.",
+        "zh": "没什么安排。我们本来打算在家，可能看电视上的烟花。"
+      },
+      {
+        "s": "o",
+        "en": "Well, why don't yous come over to ours? We're havin' a few people round — just a casual thing out the back. The kids, the grandkids, a couple of the neighbours. Nothin' flash.",
+        "zh": "那干嘛不来我们家呢？我们请了几个人来——就在后院随便聚聚。孩子、孙子孙女，还有几个邻居。没什么讲究的。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, that's so kind of you. We'd love to. What time should we come over?",
+        "zh": "哦，你真好。我们很乐意去。我们几点过去？"
+      },
+      {
+        "s": "o",
+        "en": "Whenever suits, really. We'll fire up the barbie around six-ish, half six, then the little ones can watch the early fireworks at nine on the telly, and the diehards stay up and see the new year in.",
+        "zh": "什么时候方便都行。我们大概六点、六点半开始烤肉，九点小朋友们可以看电视上的早场烟花，铁杆的就熬到零点跨年。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? The barbecue's at half six, and then what happens at nine?",
+        "zh": "不好意思，能说慢一点再说一遍吗？六点半烤肉，然后九点有什么？"
+      },
+      {
+        "s": "o",
+        "en": "Ha, sorry, I talk a mile a minute. Barbecue from about half six. At nine they do the early fireworks for the kiddies. You can just about see 'em from our back deck. Then the proper ones are at midnight.",
+        "zh": "哈，不好意思，我说话太快了。大概六点半开始烤肉。九点有给小孩看的早场烟花，站在我们后面的露台上差不多能看到。正式的烟花在零点。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, I see. So the nine o'clock fireworks are for families with young kids.",
+        "zh": "哦，明白了。所以九点的烟花是给有小孩的家庭看的。"
+      },
+      {
+        "s": "o",
+        "en": "Exactly. Most of the littlies are conked out by ten anyway. Don't feel like you've gotta stay till midnight — you're only next door, you can duck home whenever.",
+        "zh": "没错。反正大部分小家伙十点前就睡着了。别觉得一定要待到零点——你们就住隔壁，随时可以溜回家。"
+      },
+      {
+        "s": "y",
+        "en": "That's perfect, because our son usually goes to bed around eight. Should we bring anything?",
+        "zh": "太好了，因为我儿子一般八点左右睡觉。我们需要带什么吗？"
+      },
+      {
+        "s": "o",
+        "en": "Just yourselves, really. But if you wanna bring a plate, that'd be lovely — a salad or some nibbles. And it's BYO for drinks, so chuck whatever you like in the esky. We've got plenty of ice.",
+        "zh": "人来就行。不过如果想带个菜也很好——沙拉或者小零食。饮料自带，想喝什么就放进冰桶里。我们冰块多的是。"
+      },
+      {
+        "s": "y",
+        "en": "Sure, I'll make a noodle salad and we'll bring some drinks. Just to confirm, \"bring a plate\" means bring some food to share, right?",
+        "zh": "好，我做个凉拌面沙拉，再带些饮料。确认一下，\"bring a plate\" 是指带一份吃的大家分享，对吧？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. Not an empty plate! A friend of mine from overseas did that once, bless her.",
+        "zh": "完全正确。可不是带个空盘子！我一个外国朋友就干过一次，真可爱。"
+      },
+      {
+        "s": "y",
+        "en": "Ha! Good to know. Is there anything the kids should bring? They'll probably want to play with your grandkids.",
+        "zh": "哈！还好问了。孩子们要带什么吗？他们应该会想和你的孙子孙女一起玩。"
+      },
+      {
+        "s": "o",
+        "en": "Oh, they'll have a ball. Pop their bathers in a bag — Bruce has blown up the paddle pool, and with this heat they'll be in and out of it all arvo. And a hat, 'cause the sun's still pretty fierce at six.",
+        "zh": "哦，他们肯定玩得很开心。把泳衣装包里带上——Bruce 已经把充气水池吹好了，这么热的天他们整个下午会进进出出。再带顶帽子，六点太阳还挺毒的。"
+      },
+      {
+        "s": "y",
+        "en": "Great. And what should we wear? Is it a dress-up kind of party?",
+        "zh": "好的。那我们穿什么？是要打扮的那种聚会吗？"
+      },
+      {
+        "s": "o",
+        "en": "Nah, nah, nothin' like that. Shorts and thongs. It's dead relaxed. And it won't be too loud — just a few party poppers at midnight — so it won't wake the neighbours' bubs.",
+        "zh": "不不，完全不是。短裤人字拖就行，特别随意。而且不会太吵——零点就放几个拉炮——不会吵醒邻居家的小宝宝。"
+      },
+      {
+        "s": "y",
+        "en": "Sounds great. So — half six, a plate to share, drinks, bathers and hats. Is that right?",
+        "zh": "听起来很棒。那就是——六点半，带个菜分享，饮料，泳衣和帽子。对吗？"
+      },
+      {
+        "s": "o",
+        "en": "You've got it. Oh, and don't bother with the front door, we won't hear you over the music. Just come round the side — the gate'll be open.",
+        "zh": "没错。哦对了，别走前门，放着音乐我们听不见。直接从侧面绕过来——侧门会开着。"
+      },
+      {
+        "s": "y",
+        "en": "The side gate, got it. Bev, can I ask — do Aussies usually make New Year's resolutions?",
+        "zh": "走侧门，记住了。Bev，我能问一下吗——澳洲人一般会定新年计划吗？"
+      },
+      {
+        "s": "o",
+        "en": "Some do, some don't. Bruce makes the same one every year — \"lose a few kilos\" — and it lasts till about the third of January! What about you? Got one?",
+        "zh": "有的定，有的不定。Bruce 每年都定同一个——\"减几公斤\"——坚持到 1 月 3 号左右就结束了！你呢？有新年计划吗？"
+      },
+      {
+        "s": "y",
+        "en": "I want to practise my English more, so I can chat with people like you without asking you to repeat everything!",
+        "zh": "我想多练练英语，这样和你们聊天就不用老让你们重复了！"
+      },
+      {
+        "s": "o",
+        "en": "Oh, go on, your English is ace! Anyway, I'll let you get on — I've still got a mountain of spuds to peel. See you at half six, love!",
+        "zh": "哎呀，得了吧，你英语很棒！好啦，不耽误你了——我还有一大堆土豆要削。六点半见！"
+      },
+      {
+        "s": "y",
+        "en": "See you tonight, Bev. Thanks again for inviting us!",
+        "zh": "今晚见，Bev。再次谢谢你邀请我们！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能说慢一点再说一遍吗？"
+    },
+    {
+      "en": "Sorry, what does \"bring a plate\" mean exactly?",
+      "zh": "不好意思，\"bring a plate\" 具体是什么意思？"
+    },
+    {
+      "en": "Just to confirm, you mean ___, right?",
+      "zh": "确认一下，你的意思是 ___，对吧？"
+    },
+    {
+      "en": "So — half six, a plate to share and drinks. Have I got that right?",
+      "zh": "那就是——六点半，带个菜和饮料。我理解得对吗？"
+    },
+    {
+      "en": "Could you text me the details? My number's 0491 570 318.",
+      "zh": "能把细节发短信给我吗？我的号码是 0491 570 318（虚构）。"
+    }
+  ],
+  "checklist": [
+    "我听懂了 Bev 说的时间安排：六点半烤肉、九点早场烟花、零点正式烟花",
+    "我知道 bring a plate、BYO、esky、bathers、thongs 分别是什么意思",
+    "我至少用了一次 \"Sorry, could you say that again a bit slower?\" 或 \"Just to confirm…\"",
+    "我说明了孩子睡得早，并确认了可以提前回家",
+    "我在结束前把要带的东西完整复述了一遍",
+    "我能用两三句英语聊聊自己的新年计划"
+  ]
+}
