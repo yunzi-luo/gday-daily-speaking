@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "lessons": [
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "category": "日常",
+      "title": "元旦去商场退换坏掉的圣诞礼物空气炸锅",
+      "titleEn": "Returning a faulty Christmas present with a gift receipt"
+    },
     {
       "id": "2026-12-31",
       "date": "2026-12-31",

@@ -1,0 +1,327 @@
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "category": "日常",
+  "title": "元旦去商场退换坏掉的圣诞礼物空气炸锅",
+  "titleEn": "Returning a faulty Christmas present with a gift receipt",
+  "scene": [
+    "1 月 1 日元旦，公众假期，商场照常营业但人山人海——大家都来退换圣诞礼物、赶新年大促。朋友圣诞节送了你一台 5.5 升空气炸锅，才用了两次就不加热了：灯亮、风扇转，可就是不热。朋友给了你一张 gift receipt（礼品小票，上面没有价格）。你把空气炸锅装回原包装盒，到店里的客服柜台（service desk）找店员 Kayla。她很友好，但语速快、一边忙一边说，还夹着 carked it、yeah nah、dearer、up for、pop it through 这类说法。",
+    "你的目标：①说清楚东西怎么坏了、什么时候收到的、你有什么凭证；②听懂礼品小票为什么不能退现金，只能换货或拿商店积分（store credit），以及同款缺货时有什么选择；③选一个方案，问清差价、保修从哪天算、新机器坏了怎么办，最后复述确认。"
+  ],
+  "facts": [
+    {
+      "k": "What",
+      "v": "5.5 升空气炸锅，圣诞礼物，用两次后不加热"
+    },
+    {
+      "k": "Have",
+      "v": "礼品小票（gift receipt）+ 原包装盒和配件"
+    },
+    {
+      "k": "Options",
+      "v": "同款换新 / 商店积分；不能退钱到你的卡上"
+    },
+    {
+      "k": "Result",
+      "v": "同款缺货，经理批准同价换 6 升款，保修从今天重新算"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "gift receipt",
+      "zh": "礼品小票（不显示价格，方便收礼人退换）",
+      "ex": "My friend gave me a gift receipt with it."
+    },
+    {
+      "en": "faulty",
+      "zh": "有质量问题的、坏的",
+      "ex": "It's faulty — it stopped heating after two goes."
+    },
+    {
+      "en": "it's carked it",
+      "zh": "（东西）坏掉了、报废了（口语）",
+      "ex": "The air fryer's carked it already."
+    },
+    {
+      "en": "change of mind",
+      "zh": "改变主意（非质量问题的退货）",
+      "ex": "Is it a change of mind, or is something wrong with it?"
+    },
+    {
+      "en": "store credit",
+      "zh": "商店积分/代金券（只能在本店消费）",
+      "ex": "I can give you store credit for the full amount."
+    },
+    {
+      "en": "swap it like for like",
+      "zh": "换一台一模一样的",
+      "ex": "Normally we'd just swap it like for like."
+    },
+    {
+      "en": "none on the floor / out of stock",
+      "zh": "店面没货 / 缺货",
+      "ex": "We've got none on the floor, and it's out of stock till mid-January."
+    },
+    {
+      "en": "dearer",
+      "zh": "更贵（澳洲常用，= more expensive）",
+      "ex": "The six-litre one is a bit dearer."
+    },
+    {
+      "en": "be up for (+钱)",
+      "zh": "要付（多少钱）",
+      "ex": "You'd be up for another forty bucks."
+    },
+    {
+      "en": "sign off on",
+      "zh": "批准、签字同意",
+      "ex": "My manager can sign off on the swap."
+    },
+    {
+      "en": "the warranty starts from today",
+      "zh": "保修从今天开始算",
+      "ex": "It's a new unit, so the warranty starts from today."
+    },
+    {
+      "en": "pop it through",
+      "zh": "（在系统里）处理一下、结账",
+      "ex": "I'll just pop it through for you."
+    }
+  ],
+  "listening": [
+    {
+      "en": "Happy New Year! Bit of a madhouse today, sorry. What can I do for ya?",
+      "sound": "madhouse＝乱成一锅粥、人超多；What can I do for ya 连读成 \"whatcan-I-do-fya\"，就是\"有什么可以帮你\"。",
+      "zh": "新年快乐！今天乱成一团，不好意思。有什么可以帮你？",
+      "reply": "Happy New Year! I'd like to return this air fryer, please. It's faulty."
+    },
+    {
+      "en": "Oh no, it's carked it already, has it? Have you got the box an' all the bits?",
+      "sound": "carked it＝坏掉、报废；has it? 是反问尾巴，不用回答 yes/no；an' all the bits＝还有所有配件，an' 是 and 的吞音。",
+      "zh": "啊，这么快就坏了？盒子和配件都在吗？",
+      "reply": "Yes, everything's in the box — the basket, the tray and the manual."
+    },
+    {
+      "en": "Is it a change of mind, or is it actually playin' up?",
+      "sound": "change of mind＝不想要了（非质量问题）；playin' up＝出毛病、不正常工作。店员要分清是哪种，因为规则不一样。",
+      "zh": "是你改主意不想要了，还是它真的有毛病？",
+      "reply": "It's actually faulty. The light comes on and the fan works, but it doesn't heat up."
+    },
+    {
+      "en": "So with a gift receipt I can't refund it to you — the money'd have to go back on the card it was bought on — but I can do an exchange or store credit, no worries.",
+      "sound": "信息量大的一句。抓关键：can't refund it to you（不能退钱给你）、back on the card it was bought on（只能退回买的人的卡）、exchange or store credit（换货或商店积分）。money'd＝money would。",
+      "zh": "礼品小票我没法把钱退给你——钱只能退回当初付款的那张卡——不过可以换货或者给你商店积分，没问题。",
+      "reply": "Sorry, just to confirm — I can swap it or get store credit, but not cash?"
+    },
+    {
+      "en": "Yeah, nah, we've got none on the floor, and the system's sayin' nothin' till mid-Jan.",
+      "sound": "Yeah, nah＝不（重点在 nah）；on the floor＝店面货架上；mid-Jan＝一月中旬。nothin' till 吞 g，听起来像 \"nuthin-til\"。",
+      "zh": "呃，没有，店里没货了，系统显示一月中旬前都没有。",
+      "reply": "Oh, that's a shame. What are my other options?"
+    },
+    {
+      "en": "Since we can't do like for like, I'll see if my manager'll sign off on swappin' you to the six-litre for the same price.",
+      "sound": "like for like＝同款对换；manager'll＝manager will；sign off on＝批准。意思是：经理同意的话，你不用补差价就能换更大的那款。",
+      "zh": "既然没法换同款，我去问问经理能不能批准你同价换成 6 升的那款。",
+      "reply": "That would be great, thank you. So I wouldn't need to pay the difference?"
+    }
+  ],
+  "speech": {
+    "topic": "讲一次你在澳洲退换东西的经历",
+    "paragraphs": [
+      "I want to talk about a time I returned something in a shop in Australia. Last Christmas, a friend gave me an air fryer. I was really happy, because I wanted one for a long time. But after I used it twice, it stopped heating up. The light came on and the fan was working, but the food stayed cold.",
+      "On New Year's Day, I took it back to the store. I put it back in the box with all the parts, and I brought the gift receipt my friend gave me. I was a bit nervous, because I didn't know the rules here, and the shop was very busy.",
+      "The staff member was really friendly, but she spoke very fast. She explained that with a gift receipt, they couldn't give me cash. They could only give me a new one or store credit. At first I didn't understand, so I asked her to say it again more slowly. Then it made sense, because the money belongs to the person who paid for it.",
+      "The same model was out of stock, so her manager let me swap it for a bigger one for the same price. I was very happy with that. She also told me the warranty starts again from the day of the exchange, so I kept the new receipt.",
+      "I learned two things that day. First, in Australia, if something is faulty, you have the right to a repair, a replacement or a refund. Second, it's always okay to ask people to repeat things. Most people are happy to help, even on a busy day."
+    ],
+    "zh": "我想讲一次在澳洲退换东西的经历。去年圣诞朋友送了我一台空气炸锅，用了两次就不加热了。元旦那天我把它装回原包装，带着朋友给的礼品小票去店里。店员很友好但说话很快，她解释说礼品小票不能退现金，只能换新或拿商店积分。我一开始没听懂，请她放慢再说一遍，才明白钱属于当初付款的人。同款缺货，经理同意我同价换了一台更大的，她还提醒保修从换货当天重新算。那天我学到两点：在澳洲东西有质量问题，你有权要求维修、换货或退款；还有，请别人重复一遍永远没问题，大多数人都很乐意帮忙。",
+    "patterns": [
+      {
+        "en": "After I used it ___, it stopped ___.",
+        "zh": "描述东西怎么坏的：用了多久之后，哪个功能不行了"
+      },
+      {
+        "en": "She explained that with ___, they couldn't ___. They could only ___.",
+        "zh": "转述别人解释的规则"
+      },
+      {
+        "en": "At first I didn't understand, so I asked her to ___.",
+        "zh": "讲自己听不懂时怎么处理"
+      },
+      {
+        "en": "I learned two things that day. First, ___. Second, ___.",
+        "zh": "总结经验，结构清楚"
+      }
+    ]
+  },
+  "dialogue": {
+    "other": {
+      "name": "Kayla",
+      "role": "商场客服柜台店员",
+      "voice": "f"
+    },
+    "lines": [
+      {
+        "s": "o",
+        "en": "Happy New Year! Sorry about the wait — bit of a madhouse today. What can I do for ya?",
+        "zh": "新年快乐！不好意思久等了——今天乱成一团。有什么可以帮你？"
+      },
+      {
+        "s": "y",
+        "en": "Happy New Year! No worries. I'd like to return this air fryer, please. It was a Christmas present, and it's stopped working.",
+        "zh": "新年快乐！没关系。我想退这台空气炸锅。是圣诞礼物，已经不能用了。"
+      },
+      {
+        "s": "o",
+        "en": "Oh no, it's carked it already, has it? Have you got the box an' all the bits?",
+        "zh": "啊，这么快就坏了？盒子和配件都在吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, everything's in the box — the basket, the tray and the manual. And I've got a gift receipt.",
+        "zh": "在的，都在盒子里——炸篮、托盘和说明书。我还有礼品小票。"
+      },
+      {
+        "s": "o",
+        "en": "Beautiful. Is it a change of mind, or is it actually playin' up?",
+        "zh": "很好。是你改主意了，还是它真的有毛病？"
+      },
+      {
+        "s": "y",
+        "en": "It's actually faulty. I've only used it twice. The light comes on and the fan works, but it doesn't heat up at all. The chips just stayed cold.",
+        "zh": "真的有毛病。我只用了两次。灯会亮、风扇也转，可就是完全不热，薯条一直是凉的。"
+      },
+      {
+        "s": "o",
+        "en": "Ah, yeah, that's no good. We've had a couple of those come back, actually. Righto, so — with a gift receipt I can't refund it to you, 'cause the money'd have to go back on the card it was bought on. But I can do an exchange or store credit, no worries.",
+        "zh": "啊，那确实不行。其实已经退回来好几台这样的了。好，是这样——礼品小票我没法把钱退给你，因为钱得退回当初付款的那张卡。不过我可以给你换货或者商店积分，没问题。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, could you say that again a bit slower? I didn't quite catch the part about the card.",
+        "zh": "不好意思，能稍微慢一点再说一遍吗？关于卡的那部分我没太听清。"
+      },
+      {
+        "s": "o",
+        "en": "Yeah, course. So, a refund can only go back to whoever paid for it — your mate, in this case. Because you've got the gift receipt, I can give you a new one, or store credit for the full price. Does that make sense?",
+        "zh": "好的。就是说，退款只能退给付钱的人——这里就是你朋友。因为你拿的是礼品小票，我可以给你换一台新的，或者给你全额的商店积分。明白吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, that makes sense. Just to confirm — I can swap it or get store credit, but not cash, right?",
+        "zh": "明白了。确认一下——我可以换货或者拿积分，但不能拿现金，对吧？"
+      },
+      {
+        "s": "o",
+        "en": "Spot on. I'd rather not send your mate's money back to her card without her knowing, anyway. So, d'you wanna swap it like for like?",
+        "zh": "完全正确。反正我也不想在你朋友不知道的情况下把钱退回她卡上。那你想换一台一模一样的吗？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, please. The same one would be great.",
+        "zh": "好的，换同款就很好。"
+      },
+      {
+        "s": "o",
+        "en": "Let me have a look... Yeah, nah, we've got none on the floor, and the system's sayin' nothin' till mid-Jan. Sorry about that.",
+        "zh": "我看看……呃，没有，店里没货了，系统显示一月中旬之前都没有。不好意思。"
+      },
+      {
+        "s": "y",
+        "en": "Oh, that's a shame. What are my other options?",
+        "zh": "哦，太可惜了。那我还有什么选择？"
+      },
+      {
+        "s": "o",
+        "en": "Well, there's the six-litre one from the same brand. It's a bit dearer — normally you'd be up for another forty bucks. But since we can't do like for like, I'll see if my manager'll sign off on swappin' you to that one for the same price. Hang on a tick.",
+        "zh": "嗯，有同一个牌子的 6 升款，稍微贵一点——正常你要多付 40 块。不过既然没法换同款，我去问问经理能不能批准你同价换那一款。稍等一下。"
+      },
+      {
+        "s": "y",
+        "en": "Sure, thank you.",
+        "zh": "好的，谢谢。"
+      },
+      {
+        "s": "o",
+        "en": "Good news — she's happy with that. So you'll walk out with the six-litre, and you won't pay a cent more.",
+        "zh": "好消息——她同意了。所以你可以拿走那台 6 升的，一分钱都不用多付。"
+      },
+      {
+        "s": "y",
+        "en": "That's fantastic, thank you so much. Can I ask about the warranty? Does it start from Christmas, or from today?",
+        "zh": "太好了，非常感谢。我能问一下保修吗？是从圣诞节开始算，还是从今天？"
+      },
+      {
+        "s": "o",
+        "en": "It's a brand-new unit, so the warranty starts from today. Twelve months from the manufacturer. And on top of that, you're covered under consumer law if anything's not right.",
+        "zh": "这是全新的机器，所以保修从今天开始算。厂家保修十二个月。除此之外，如果有什么问题，你还受消费者法保护。"
+      },
+      {
+        "s": "y",
+        "en": "Sorry, you mean if it breaks again, I just bring it back here?",
+        "zh": "不好意思，您是说如果它又坏了，我直接拿回这里就行？"
+      },
+      {
+        "s": "o",
+        "en": "Yep, bring it back with the new receipt and we'll sort it out. Don't chuck the receipt — that's the main thing. Want me to email you a copy as well?",
+        "zh": "对，带着新小票拿回来，我们会处理。别把小票扔了——这个最重要。要不要我再给你发一份电子版到邮箱？"
+      },
+      {
+        "s": "y",
+        "en": "Yes, please. That would be really helpful. Could you spell back the email address after I tell you, just to make sure?",
+        "zh": "好的，那太有帮助了。我说完邮箱之后，您能拼读一遍确认一下吗？"
+      },
+      {
+        "s": "o",
+        "en": "Course I can. Okay, I'll just pop it through... and that's done. I'll grab the new one from out the back — won't be a tick.",
+        "zh": "当然可以。好，我在系统里处理一下……好了。我去后面库房拿新的——马上就好。"
+      },
+      {
+        "s": "y",
+        "en": "Great. So just to check: I'm swapping the faulty one for the six-litre, no extra cost, the warranty starts today, and the receipt comes by email.",
+        "zh": "好的。我确认一下：我把坏的换成 6 升款，不用加钱，保修从今天开始，小票发到邮箱。"
+      },
+      {
+        "s": "o",
+        "en": "You've got it. Enjoy your chips — hot ones this time! Have a good one.",
+        "zh": "没错。好好享用你的薯条吧——这次是热的！祝你今天愉快。"
+      },
+      {
+        "s": "y",
+        "en": "Thanks, Kayla. You too, and Happy New Year!",
+        "zh": "谢谢你，Kayla。你也是，新年快乐！"
+      }
+    ]
+  },
+  "rescue": [
+    {
+      "en": "Sorry, could you say that again a bit slower?",
+      "zh": "不好意思，能慢一点再说一遍吗？"
+    },
+    {
+      "en": "I didn't quite catch the part about ___.",
+      "zh": "关于___的那部分我没听清。"
+    },
+    {
+      "en": "Just to confirm, you mean ___?",
+      "zh": "确认一下，您的意思是___？"
+    },
+    {
+      "en": "Could you write that down for me, please?",
+      "zh": "能帮我写下来吗？"
+    },
+    {
+      "en": "Could you email me the receipt, please?",
+      "zh": "能把小票发到我邮箱吗？"
+    }
+  ],
+  "checklist": [
+    "我能用两三句话说清东西怎么坏了、用了几次、有什么凭证",
+    "我听懂了 gift receipt 为什么不能退现金，只能换货或拿 store credit",
+    "我听懂了 none on the floor、dearer、be up for、sign off on 的意思",
+    "我至少礼貌追问了一次（请对方放慢或确认意思）",
+    "我问清了保修从哪天开始、再坏了怎么办",
+    "结束前我把方案、费用、保修和小票复述了一遍"
+  ]
+}
