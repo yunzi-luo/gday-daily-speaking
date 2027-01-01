@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "lessons": [
+    {
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "category": "房屋",
+      "title": "热浪天电源老跳闸，电工上门查原因",
+      "titleEn": "An electrician comes round to fix a safety switch that keeps tripping"
+    },
     {
       "id": "2027-01-01",
       "date": "2027-01-01",
