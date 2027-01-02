@@ -1,0 +1,130 @@
+{
+  "id": "2027-01-03",
+  "date": "2027-01-03",
+  "category": "工作",
+  "title": "新来的产品经理约你喝咖啡互相认识",
+  "titleEn": "A coffee catch-up with the new product manager",
+  "scene": [
+    "新年第一周上班。你们项目组来了一位新的产品经理 Jordan，之前在悉尼一家银行做了好几年。她在 Teams 上约你周一上午十点半去楼下咖啡店 “grab a coffee”，半小时左右，想先认识一下团队里的 BA。她人很热情，语速快，喜欢用澳洲口语，聊着聊着就会从假期闲聊转到工作：项目现在什么情况、谁是关键的人、你喜欢怎么沟通。",
+    "你的目标：① 自然地完成寒暄（假期过得怎样、她从哪里来、怎么适应阿德莱德）；② 用两三句话说清楚你负责什么、项目现在到哪一步、最大的难点；③ 听懂她想怎么合作（每周一对一、消息 vs 邮件、学校接送时间），并约好下一步。"
+  ],
+  "facts": [
+    {"k": "When", "v": "周一上午 10:30，大约 30 分钟"},
+    {"k": "Where", "v": "公司楼下的咖啡店"},
+    {"k": "Who", "v": "新来的产品经理 Jordan，从悉尼搬来"},
+    {"k": "Project", "v": "客户门户网站改版，二月底 UAT，三月上线"}
+  ],
+  "vocab": [
+    {"en": "grab a coffee", "zh": "（一起）去喝杯咖啡，非正式地聊聊", "ex": "Do you want to grab a coffee on Monday and have a quick chat?"},
+    {"en": "catch-up", "zh": "碰头聊聊、叙一叙（名词）", "ex": "It's just an informal catch-up, nothing formal."},
+    {"en": "get the lay of the land", "zh": "先摸清情况、了解全局", "ex": "I'm spending my first week trying to get the lay of the land."},
+    {"en": "settle in", "zh": "安顿下来、适应新环境", "ex": "How are you settling in to Adelaide?"},
+    {"en": "a big change of pace", "zh": "节奏完全不一样", "ex": "Adelaide is a big change of pace after Sydney."},
+    {"en": "where things are at", "zh": "事情进展到哪一步了", "ex": "Can you give me a quick rundown of where things are at?"},
+    {"en": "key players", "zh": "关键人物、说了算的人", "ex": "Who are the key players I should meet first?"},
+    {"en": "the sticking point", "zh": "卡住的地方、主要难点", "ex": "The sticking point is the data from the old system."},
+    {"en": "keep someone in the loop", "zh": "让某人随时知道进展", "ex": "Just keep me in the loop if the dates change."},
+    {"en": "a quick ping", "zh": "（在 Teams 上）发条短消息", "ex": "If it's urgent, just give me a quick ping on Teams."},
+    {"en": "hit the ground running", "zh": "一上手就进入状态", "ex": "She wants to hit the ground running this year."},
+    {"en": "lock in a time", "zh": "把时间定下来", "ex": "Let's lock in a time for a weekly one-on-one."}
+  ],
+  "listening": [
+    {
+      "en": "Hey! You must be the BA. I'm Jordan — how're you goin'? Good break?",
+      "sound": "how're you goin' 连成 \"HOW-ya-GO-in\"，就是 How are you；Good break? 省掉了 Did you have a，意思是假期过得好吗。",
+      "zh": "嘿！你就是 BA 吧。我是 Jordan，你好吗？假期过得好吗？",
+      "reply": "Hi Jordan, nice to meet you. Yeah, good thanks. It was nice and quiet. How about you?"
+    },
+    {
+      "en": "What're you havin'? My shout — it's the least I can do for draggin' you away from your desk.",
+      "sound": "What're you havin' 读 \"WOT-a-ya-HAV-in\"；My shout = 我请客；draggin' 吞掉 g。",
+      "zh": "你喝什么？我请——把你从座位上拉出来，这是我起码该做的。",
+      "reply": "Oh, thanks, that's kind of you. I'll have a flat white, please."
+    },
+    {
+      "en": "I'm still gettin' the lay of the land, to be honest — it's a bit of a firehose at the mo.",
+      "sound": "gettin' the 连读；firehose 比喻信息像消防水管一样猛灌过来；at the mo = at the moment。",
+      "zh": "说实话我还在摸情况——现在信息一下子涌进来太多了。",
+      "reply": "That makes sense. It's a lot to take in during the first week."
+    },
+    {
+      "en": "So, in a nutshell, where're we at with the portal — are we on track or is it a bit of a worry?",
+      "sound": "in a nutshell = 简单说；where're we at 连成 \"WAIR-we-AT\"；a bit of a worry = 有点让人担心。",
+      "zh": "那简单说，门户网站现在到哪一步了？进度正常，还是有点让人担心？",
+      "reply": "Mostly on track. Design is done, and we're in build now. The sticking point is the data migration."
+    },
+    {
+      "en": "Who do I need to get onside early? Like, who's gonna kick up a stink if we don't loop 'em in?",
+      "sound": "get onside = 争取支持；kick up a stink = 大吵大闹、强烈不满；loop 'em in = 把他们拉进来，'em 读 \"em\"。",
+      "zh": "我得早点争取谁的支持？比如说，要是不拉上谁，谁会闹意见？",
+      "reply": "Definitely the customer service manager. Her team will use the portal every day, so she wants a say."
+    },
+    {
+      "en": "Reckon a weekly half-hour would work? I'm easy on the day — whatever suits you.",
+      "sound": "Reckon 开头省掉了 Do you；I'm easy = 我都行；whatever suits you 读 \"WOT-ev-a-SOOTS-ya\"。",
+      "zh": "你觉得每周半小时可以吗？哪天我都行，看你方便。",
+      "reply": "Yes, that would be great. Tuesday mornings work best for me, because I leave at three on some days for school pick-up."
+    }
+  ],
+  "speech": {
+    "topic": "向新同事介绍你自己和你的工作",
+    "paragraphs": [
+      "Hi everyone, I'd like to introduce myself, especially to the new people who joined us this month. I'm a business analyst, and I've been with the company for about three years. Before that, I worked in a bank for five years, so I know a bit about how busy a big organisation can be.",
+      "At the moment, I'm working on the new customer portal. My job is to sit between the business and the developers. I talk to the people who will use the system, find out what they really need, and write it down clearly so the team can build it. I also help with testing, and I try to make sure nothing important slips through the cracks.",
+      "The part of my job I enjoy most is talking to users. Sometimes a small change, like moving one button or removing one step, can save a team hours every week. That feels really good. The hardest part is when two teams want different things. Then I need to listen carefully, explain the trade-offs, and help people agree.",
+      "About how I like to work: I'm happy to answer questions any time. For quick things, just send me a message on Teams. For bigger decisions, I prefer an email, so we have a record. I usually start early and finish around three on some days because I pick up my kids from school, but I always check messages later in the evening.",
+      "Outside work, I like walking by the beach and trying new cafes on the weekend. So if you have a favourite coffee place, please tell me. I'm really looking forward to working with all of you this year."
+    ],
+    "zh": "大家好，我想做个自我介绍，特别是给这个月新来的同事。我是业务分析师，在公司大约三年，之前在银行工作了五年，所以知道大机构有多忙。目前我在做新的客户门户网站，我的工作是在业务部门和开发之间搭桥：和用户聊，弄清他们真正需要什么，清楚地写下来让团队去做，也帮忙测试，确保重要的东西不被漏掉。我最喜欢的是和用户交流，有时挪一个按钮或少一个步骤，就能为一个团队每周省下好几个小时。最难的是两个团队想要不同的东西，这时我要认真听、讲清取舍、帮大家达成一致。关于合作方式：随时欢迎提问，小事在 Teams 上发消息，大的决定我更喜欢邮件，方便留记录。我通常很早开始，有几天三点左右下班去接孩子，但晚上都会看消息。工作之外，我喜欢周末去海边散步、试新咖啡店，有喜欢的咖啡店请告诉我。很期待今年和大家一起工作。",
+    "patterns": [
+      {"en": "At the moment, I'm working on ___. My job is to ___.", "zh": "介绍自己现在做什么、负责什么"},
+      {"en": "In a nutshell, we're ___, but the sticking point is ___.", "zh": "一两句话讲清项目现状和难点"},
+      {"en": "For quick things, ___. For bigger things, I prefer ___.", "zh": "说明自己喜欢的沟通方式"},
+      {"en": "Would ___ work for you? I'm a bit tied up on ___.", "zh": "约时间，同时说明哪天不方便"}
+    ]
+  },
+  "dialogue": {
+    "other": {"name": "Jordan", "role": "新来的产品经理", "voice": "f"},
+    "lines": [
+      {"s": "o", "en": "Hey! You must be the BA everyone keeps mentioning. I'm Jordan. How're you goin'? Good break?", "zh": "嘿！你就是大家一直提到的那位 BA 吧。我是 Jordan。你好吗？假期过得好吗？"},
+      {"s": "y", "en": "Hi Jordan, nice to meet you. Yeah, good thanks. It was nice and quiet, mostly at home with the kids. How about you?", "zh": "你好 Jordan，很高兴认识你。挺好的，谢谢。很安静，主要在家陪孩子。你呢？"},
+      {"s": "o", "en": "Ah, not quiet at all, to be honest. We moved over from Sydney the week before Christmas, so it was boxes everywhere. Anyway, what're you havin'? My shout — least I can do for draggin' you away from your desk.", "zh": "哈，一点都不安静，说实话。我们圣诞前一周从悉尼搬过来，家里到处是箱子。好了，你喝什么？我请——把你从座位上拉出来，这是我起码该做的。"},
+      {"s": "y", "en": "Oh, thanks, that's very kind. I'll have a flat white, please. So how are you settling in to Adelaide?", "zh": "噢，谢谢，你太好了。我要一杯 flat white。那你在阿德莱德适应得怎么样？"},
+      {"s": "o", "en": "Yeah, loving it so far. It's a big change of pace after Sydney, in a good way. I can get to work in fifteen minutes, which is unheard of back home. The kids reckon the beach here is heaps better, too.", "zh": "挺喜欢的。和悉尼比节奏完全不一样，是好的那种。我十五分钟就能到公司，在悉尼想都不敢想。孩子们也觉得这里的海滩好太多了。"},
+      {"s": "y", "en": "That's great to hear. Fifteen minutes is pretty normal here. So, is this your first week in the office?", "zh": "真好。在这边十五分钟挺正常的。那这是你在办公室的第一周吗？"},
+      {"s": "o", "en": "Yep, first proper week. I'm still gettin' the lay of the land — it's a bit of a firehose at the mo. Which is why I wanted to pick your brain. So, in a nutshell, where're we at with the portal? Are we on track, or is it a bit of a worry?", "zh": "对，第一个正式的周。我还在摸情况——现在信息一下子涌进来太多了，所以想向你请教一下。简单说，门户网站现在到哪一步了？进度正常，还是有点让人担心？"},
+      {"s": "y", "en": "Sorry, could you say the first part again a bit slower? I didn't quite catch the word after \"a bit of a\".", "zh": "抱歉，前面那部分能说慢一点吗？“a bit of a”后面那个词我没听清。"},
+      {"s": "o", "en": "Oh, sorry — firehose. Like a fire hose, where the water just blasts out. I mean there's so much information coming at me. Basically: is the project okay?", "zh": "哦，不好意思——firehose，就是消防水管，水一下子喷出来那种。我是说信息一下子朝我涌过来太多。简单说就是：项目还好吗？"},
+      {"s": "y", "en": "Got it, thanks. Mostly on track, I'd say. The design is finished, and the developers are in the middle of building it. UAT is planned for the end of February, and go-live is in March. The sticking point is data migration. The data from the old system is messy, so it's taking longer than we planned.", "zh": "明白了，谢谢。我觉得大体正常。设计已经完成，开发正在做。UAT 计划在二月底，三月上线。卡住的地方是数据迁移，旧系统的数据很乱，所以比计划花的时间长。"},
+      {"s": "o", "en": "Righto. How much longer are we talkin'? Like, a couple of days or a couple of weeks?", "zh": "好的。要多花多久？几天还是几周？"},
+      {"s": "y", "en": "Probably about two weeks. We still have some buffer before UAT, but not much. I'd like to talk to the data team about it this week.", "zh": "大概两周。UAT 之前我们还有一点缓冲，但不多。我想这周跟数据组谈一下。"},
+      {"s": "o", "en": "Good, yeah, let's not let that one sneak up on us. And who do I need to get onside early? Like, who's gonna kick up a stink if we don't loop 'em in?", "zh": "好，这个别让它不知不觉地出问题。那我得早点争取谁的支持？比如说，要是不拉上谁，谁会闹意见？"},
+      {"s": "y", "en": "Just to confirm, you mean who are the key people who could be unhappy if we don't include them?", "zh": "我确认一下，你是说如果我们不拉上，哪些关键人物可能会不高兴？"},
+      {"s": "o", "en": "Exactly. Who are the key players?", "zh": "没错。关键人物是谁？"},
+      {"s": "y", "en": "Definitely Helen, the customer service manager. Her team will use the portal every day, so she wants a say in everything. And the IT security team, because they need to sign off before go-live. I can set up a short meeting with Helen for you, if that helps.", "zh": "肯定是客服经理 Helen。她的团队每天都要用这个门户，所以她什么都想参与意见。还有 IT 安全组，上线前要他们签字批准。如果有帮助，我可以帮你约 Helen 开个短会。"},
+      {"s": "o", "en": "Legend, that'd be ace. Now, how do you like to work? Some people love a quick ping on Teams, some hate it. What's your go?", "zh": "太好了，那就太棒了。那你喜欢怎么合作？有人喜欢在 Teams 上随手发消息，有人很讨厌。你是哪种？"},
+      {"s": "y", "en": "For quick questions, Teams is perfect. For bigger decisions, I prefer an email, so we have a record. Also, on Mondays and Thursdays I leave at three for school pick-up, but I check messages again in the evening.", "zh": "小问题用 Teams 就很好。大的决定我更喜欢邮件，有个记录。还有，周一和周四我三点下班去接孩子，不过晚上会再看消息。"},
+      {"s": "o", "en": "No worries at all, I've got two little ones myself, so I totally get it. Reckon a weekly half-hour catch-up would work? I'm easy on the day — whatever suits you.", "zh": "完全没问题，我自己也有两个小孩，非常理解。你觉得每周半小时碰一次可以吗？哪天我都行，看你方便。"},
+      {"s": "y", "en": "Yes, that would be really useful. Would Tuesday mornings work for you? Maybe nine thirty?", "zh": "好的，那会很有用。周二上午你方便吗？九点半怎么样？"},
+      {"s": "o", "en": "Tuesdee, half nine — perfect, let's lock it in. I'll chuck an invite in your calendar this arvo. Oh, and if you could flick me the latest project plan, that'd be a massive help.", "zh": "周二九点半——很好，就这么定了。我今天下午把会议邀请发到你日历上。哦，如果你能把最新的项目计划发给我，那就帮大忙了。"},
+      {"s": "y", "en": "Sure. I'll send you the project plan and the latest status report today, and I'll set up the meeting with Helen for later this week.", "zh": "没问题。我今天把项目计划和最新的进度报告发给你，再约 Helen 这周晚些时候见面。"},
+      {"s": "o", "en": "Brilliant. This has been really handy, thanks. I reckon we're gonna work well together. Shall we head back up before they send a search party?", "zh": "太好了。这次聊得很有用，谢谢。我觉得我们会合作得很好。我们回楼上吧，免得他们派人来找我们？"},
+      {"s": "y", "en": "Ha, yes, let's go. Thanks for the coffee, Jordan, and welcome to the team.", "zh": "哈哈，好，走吧。谢谢你的咖啡，Jordan，欢迎加入团队。"}
+    ]
+  },
+  "rescue": [
+    {"en": "Sorry, could you say that again a bit slower?", "zh": "抱歉，能慢一点再说一遍吗？"},
+    {"en": "Sorry, I didn't quite catch that word. What does it mean?", "zh": "抱歉，那个词我没听清，是什么意思？"},
+    {"en": "Just to confirm, you mean ___?", "zh": "我确认一下，你的意思是 ___？"},
+    {"en": "Could you spell her name for me? I'll look her up on Teams.", "zh": "能帮我拼一下她的名字吗？我在 Teams 上找她。"},
+    {"en": "Could you send me a quick message with that, so I don't forget?", "zh": "能发条消息给我写一下吗？免得我忘了。"}
+  ],
+  "checklist": [
+    "我能自然地回答 “Good break?” 并反问对方的假期和搬家情况",
+    "我能用两三句话说清项目现状：进度、上线时间、卡在哪里",
+    "我听懂了 firehose、get onside、kick up a stink、loop them in 这些说法",
+    "我至少礼貌追问了一次（请对方慢点说，或 “Just to confirm…”）",
+    "我能说清自己喜欢的沟通方式和接孩子的时间，而且不觉得不好意思",
+    "我能把下一步约定好：每周一对一的时间、要发什么文件、帮忙约谁"
+  ]
+}

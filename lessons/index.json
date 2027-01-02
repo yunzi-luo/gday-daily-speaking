@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-02",
+  "updated": "2027-01-03",
   "lessons": [
+    {
+      "id": "2027-01-03",
+      "date": "2027-01-03",
+      "category": "工作",
+      "title": "新来的产品经理约你喝咖啡互相认识",
+      "titleEn": "A coffee catch-up with the new product manager"
+    },
     {
       "id": "2027-01-02",
       "date": "2027-01-02",
